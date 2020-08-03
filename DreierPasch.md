@@ -9,4 +9,6 @@ Durchgänge die Bereiche wechseln. An diesen Durchgängen stehen große Schilder
 für das PVP und PVE Gebiet findet ihr auch unter der Rubrik Serverregeln. Falls ihr euch nicht sicher seid in welchem Bereich ihr
 euch gerade befindet könnt ihr über den nachstehenden Link zu unserer Servermap aufrufen.
 
+![](https://prnt.sc/s4x2nm)
+
 
