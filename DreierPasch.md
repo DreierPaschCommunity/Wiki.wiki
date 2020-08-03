@@ -1,5 +1,6 @@
 ![](https://s12.directupload.net/images/200803/ft7rjbwk.png)
 
+**# Server **
 Unser Serverkonzept erlaubt euch alle Aspekte von DayZ zu spielen und zu erleben. Hierfür haben wir die Map in genau 2 Teile
 getrennt und eine reale Mauer zur Trennung der Bereiche von Nord nach Süd gebaut. Westlich der Mauer befindet sich der PVP-Bereich
 und der östlich Teil der Karte ist ganz den PVE-Spielern gewidmet. Wer möchte kann jederzeit durch die eingerichteten
