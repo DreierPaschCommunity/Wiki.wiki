@@ -1,1 +1,1 @@
-Welcome to the Wiki wiki
+![]([URL=https://www.directupload.net][IMG]https://s12.directupload.net/images/200803/ft7rjbwk.png[/IMG][/URL])
