@@ -1,6 +1,6 @@
 # Allgemeine Serverregeln
 
-Basebau ist auf der gesamten Map erlaubt ausgenommen folgender Bereiche:
+### Basebau ist auf der gesamten Map erlaubt ausgenommen folgender Bereiche:
 - kein Basebau im Umkreis von 1500m um den PVE und PVP Trader!
 - kein Basebau im Umkreis von 500m um den Cartrader!
 - kein Basebau in Militaerbereichen,Feriencamps,Firestation,Policestation,Krankenhäusern oder Loothotspots!
