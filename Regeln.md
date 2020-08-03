@@ -14,7 +14,8 @@
 - das Zubauen von Wegen und Durchfahrtsstraßen ist nicht erlaubt!
 
 ### Regelung zu den Speichermedien!
-### Die Vorgaben zu den Speichermedien pro Spieler gelten für die GESAMTE Karte und das umgehen dieser
+ Die Vorgaben zu den Speichermedien pro Spieler gelten für die GESAMTE Karte und das umgehen dieser
+
 ### Regelung incl. der Fahrzeugregelung mittels mehrfachen Accounts ist verboten!
 - pro Spieler sind 1 Zelt (blau oder grün) und 2 Fässer erlaubt!
 - pro Spieler ist eine craftbare Waffenwand erlaubt!
