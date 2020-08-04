@@ -1,1 +1,1 @@
-#                          Play your game as you want !
+# Play your game as you want !
