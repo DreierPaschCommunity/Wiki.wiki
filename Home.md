@@ -1,4 +1,4 @@
-![](https://www.directupload.net/file/d/5901/g5pkthh2_png)
+![](https://s12.directupload.net/images/200804/g5pkthh2.png)
 
 # DreierPasch Community Chernarus Server PVE/PVP/RP
 
