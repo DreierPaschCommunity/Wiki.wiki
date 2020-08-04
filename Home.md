@@ -11,3 +11,7 @@ euch gerade befindet könnt ihr über den nachstehenden Link zu unserer Serverma
 
 ![](https://s12.directupload.net/images/200803/4vaa8cy8.png)
 
+* [Steamgruppe](https://steamcommunity.com/profiles/76561198967909657/)
+* [Discord](https://discord.gg/Sfzfmut)
+* [Facebook](https://steamcommunity.com/linkfilter/?url=https://www.facebook.com/DreierPasch-Community-109406667126984/)
+
