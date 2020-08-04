@@ -1,13 +1,28 @@
-![](https://s12.directupload.net/images/200803/ft7rjbwk.png)
+# Allgemeine Serverregeln
 
-# Server 
+### Basebau ist auf der gesamten Map erlaubt ausgenommen folgender Bereiche:
+- kein Basebau im Umkreis von 1500m um den PVE und PVP Trader!
+- kein Basebau im Umkreis von 500m um den Cartrader!
+- kein Basebau in Militaerbereichen,Feriencamps,Firestation,Policestation,Krankenhäusern oder Loothotspots!
+- das Anlegen von Feldern und Plantagen im Umkreis von 500m um die Trader ist nicht erwünscht!
+- die Bauverbotszonen sind auf der Karte "Serverzonen" eingezeichnet.
 
-Unser Serverkonzept erlaubt euch alle Aspekte von DayZ zu spielen und zu erleben. Hierfür haben wir die Map in genau 2 Teile
-getrennt und eine reale Mauer zur Trennung der Bereiche von Nord nach Süd gebaut. Westlich der Mauer befindet sich der PVP-Bereich
-und der östlich Teil der Karte ist ganz den PVE-Spielern gewidmet. Wer möchte kann jederzeit durch die eingerichteten
-Durchgänge die Bereiche wechseln. An diesen Durchgängen stehen große Schilder mit den Regeln für die jeweiligen Gebiete. Die Regeln
-für das PVP und PVE Gebiet findet ihr auch unter der Rubrik Serverregeln. Falls ihr euch nicht sicher seid in welchem Bereich ihr
-euch gerade befindet könnt ihr über den nachstehenden Link zu unserer Servermap aufrufen.
+### Beim Basebau beachtet bitte folgende Basebauregeln!
+- überdimensionale und übertriebene Basen schaden der Performance des Servers!
+- Zäune dürfen maximal 2 Elemente hoch sein und doppelte Zäune um Basen sind verboten!
+- Gebäude aus "Simple Base Elementen" dürfen maximal 2 Etagen hoch sein!
+- das Zubauen von Wegen und Durchfahrtsstraßen ist nicht erlaubt!
 
-![](https://s12.directupload.net/images/200803/4vaa8cy8.png)
+### Regelung zu den Speichermedien!
+ Die Vorgaben zu den Speichermedien pro Spieler gelten für die GESAMTE Karte und das umgehen dieser
 
+### Regelung incl. der Fahrzeugregelung mittels mehrfachen Accounts ist verboten!
+- pro Spieler sind 1 Zelt (blau oder grün) und 2 Fässer erlaubt!
+- pro Spieler ist eine craftbare Waffenwand erlaubt!
+- zusätzlich sind 5 Basegestaltungselement aus der verfügbaren Gesamtauswahl pro Spieler erlaubt!
+- pro Base sind 1 Gewächshaus, 1 Pavillon sowie 1 Steinkamin erlaubt! ( https://prnt.sc/s5939e )
+
+### Als Speichermedium gelten derzeit:
+- das große gruene Militärzelt,das kleine blaue Campingzelt,Fässer aller Art und Farben!
+- Protectorboxen und Munitionskisten gelten auch als Speichermedium!
+- Basegestaltungselement und Basedekorationen gelten auch als Speichermedium!
