@@ -2,7 +2,7 @@
 
 # DreierPasch Community Chernarus Server PVE/PVP/RP
 
-Unser Serverkonzept erlaubt euch alle Aspekte von DayZ zu spielen und zu erleben. Hierfür haben wir die Map in genau 2 Teile
+Unser Serverkonzept erlaubt euch alle Aspekte von DayZ zu spielen und zu erleben. Hierfür haben wir die Map in genau zwei Teile
 getrennt und eine reale Mauer zur Trennung der Bereiche von Nord nach Süd gebaut. Westlich der Mauer befindet sich der PVP-Bereich
 und der östlich Teil der Karte ist ganz den PVE-Spielern gewidmet. Wer möchte kann jederzeit durch die eingerichteten
 Durchgänge die Bereiche wechseln. An diesen Durchgängen stehen große Schilder mit den Regeln für die jeweiligen Gebiete. Die Regeln
