@@ -156,4 +156,4 @@ Stick + metalwire : tripwiretrap (can attach a grenade)
 Wolfpelt + knife : Wolf-fur cowl
 Bearpelt + knife : Bearfur cowl
 
-+LIFETIMES
++LIFETIMES (45d)
