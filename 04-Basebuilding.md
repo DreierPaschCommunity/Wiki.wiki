@@ -63,3 +63,97 @@ So dieser Schritt ist sehr wichtig um mögliche Baufehler auszuschließen.
 
 7. Nimm deinen Hammer und Baue dein Hologramm!
 
+
+Simple Base includes all the items from Simple Roof mod and also adds a wall, half wall, half pillar, door, window and staircase. The door is lockable with vanilla 3-pin and 4-pin combination locks and it works with Code Lock mod.
+
+SNAPPING
+Press B while holding a kit to toggle snap mode.
+Press F to cycle through the snap points.
+Press K to focus on an object.
+
+CRAFTING:
+SIMPLE WALL KIT: 10 planks and 30 nails.
+SIMPLE HALF WALL KIT: 5 planks and 15 nails.
+SIMPLE WINDOW KIT: 10 planks and 2 metal hinges.
+SIMPLE DOOR KIT: 10 planks and 2 metal hinges.
+SIMPLE FLOOR KIT: 10 planks and 30 nails.
+SIMPLE ROOF KIT: 10 planks and 30 nails.
+SIMPLE WOOD PILLAR KIT: 1 log and 10 nails.
+SIMPLE HALF PILLAR KIT (x2): 1 log and 10 nails.
+SIMPLE STAIRCASE KIT: 1 staircase attachment and 1 simple floor kit.
+SIMPLE STAIRCASE ATTACHMENT: 10 planks and 10 wall brackets.
+
+*NOTE: After placing a kit, you need to build the part with a hammer or hatchet.
+
+REINFORCEMENTS / ATTACHMENTS:
+Parts can be upgraded with reinforcements to add an extra layer of defense. Barbed wire, camonets, flashlights and xmas lights can also be attached to certain parts.
+
+WALL:
+Log Wall Reinforcements = 2 logs and 20 nails.
+Metal Wall Reinforcements = 6 sheet metal and 40 nails.
+Attachments = Camonet / Barbed wire / Flashlight / Xmas lights.
+
+HALF WALL:
+Log Wall Reinforcements = 1 log and 10 nails.
+Metal Wall Reinforcements = 3 sheet metal and 20 nails.
+Attachments = Barbed wire / Flashlight / Xmas lights.
+
+WINDOW FRAME:
+Shutter = 6 planks and 10 nails.
+Log Wall Reinforcements = 2 logs and 20 nails.
+Metal Wall Reinforcements = 4 sheet metal and 30 nails.
+Attachments = Camonet / Barbed wire / Flashlight / Xmas lights.
+
+WINDOW:
+Metal Shutter Reinforcements = 2 sheet metal and 20 nails.
+Window Bars = 2 sheet metal and 20 nails.
+
+DOOR FRAME:
+Door = 6 planks and 10 nails.
+Log Wall Reinforcements = 2 logs and 20 nails.
+Metal Wall Reinforcements = 4 sheet metal and 30 nails.
+Attachments = Camonet / Flashlight / Xmas lights.
+
+DOOR:
+Log Door Reinforcements = 1 log and 20 nails.
+Metal Door Reinforcements = 2 sheet metal and 20 nails.
+
+FLOOR:
+No reinforcements.
+Attachments = Camonet.
+
+ROOF:
+Metal Roof Reinforcements = 6 sheet metal and 40 nails.
+Attachments = Camonet / Barbed wire(x2).
+
+You get all the resources back if you dismantle the item.
+
+The roof and floor can only be dismantled from inside the base, but all the other parts now use vanilla DayZ destruction. They should work with any other mods that adjust or disable raid tools and times, such as BaseRaidToolsV2, RaidBuff or DisableBaseDestruction.
+
+Code Lock
+
+ActionRateLimit - Time client must wait before requesting action data from server. (in seconds)
+UIRateLimit - Time client must wait before requesting UI data from server. (in seconds)
+PermissionReloadTime - Interval for permissions to be reloaded (in seconds)
+RaidIncrements - How many increments raiding will be broken up into. This is now a continuous action, like mag loading.
+GateRaidTime - Time required to raid gates (in minutes)
+TentRaidTime - Time required to raid tents (in minutes)
+CanAttachToGates - Whether or not code locks can be attached to gates. (true or false)
+CanAttachToTents - Whether or not code locks can be attached to tents. (true or false)
+CanRaidGates - Whether or not gates can be raided. (true or false)
+CanRaidTents - Whether or not tents can be raided. (true or false)
+DestroyLock - Whether or not to delete codelock after being cut off. (true or false)
+DestroyTool - Whether or not to destroy raid tool after cutting off a lock. (true or false)
+
+10 planks + 5 metalplates : Gunwall wood&metal
+sticks + longsticks : Makeshifttent 1&2
+cannabis + zizla : Joint
+baseballbat + barbwire : Barbwire baseballbat
+Camonet + knife : poncho ghillie
+sodacan + bullet : decoygrenade
+Jests wonderbread + any food item : sandwich
+Stick + metalwire : tripwiretrap (can attach a grenade)
+Wolfpelt + knife : Wolf-fur cowl
+Bearpelt + knife : Bearfur cowl
+
++LIFETIMES
