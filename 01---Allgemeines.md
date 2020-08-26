@@ -1,1 +1,5 @@
 2
+
+Chatkürzel
+
+Tastenkommandos
