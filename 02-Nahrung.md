@@ -4,7 +4,9 @@ Nahrung ist ein fundamentaler Bestandteil des Überlebens. Nachdem die Infektion
 
 # Nahrungsmittel
 
-Dosen und andere industriell hergestellte Nahrungsmittel können mit etwas Glück überall in Chernarus gefunden werden. Diese Lebensmittel wurden in der Zeit *davor* produziert und sind anscheinend ewig haltbar.
+Dosen und andere industriell hergestellte Nahrungsmittel können mit etwas Glück überall in Chernarus gefunden werden. 
+
+Diese Lebensmittel wurden in der Zeit *davor* produziert und sind anscheinend ewig haltbar.
 
 ## Gartenbau
 
