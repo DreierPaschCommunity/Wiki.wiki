@@ -23,3 +23,10 @@ Dabei trägt der ambitionierte Fischer von Welt dieses Jahr professionelle Angle
 * Angelruten: Vanilla Angelrute, gecraftete Angelrute, Camo Angelrute 
 * Angelhaken aus Tierknochen schnitzbar oder mit Kombizange aus Metalldraht
 * Angelrucksack mit Slots für Kochutensilien, Lampe, Fernglas, FlachmFeldflasche, Fischreuse sowie reparierbarer Angelkasten
+
+
+***
+
+**Mods**
+* **PerishableFood** by Lucian - https://steamcommunity.com/sharedfiles/filedetails/?id=2001339014
+* **Zeroy-FishingZ** by ZeRoY - https://steamcommunity.com/sharedfiles/filedetails/?id=1850623448
