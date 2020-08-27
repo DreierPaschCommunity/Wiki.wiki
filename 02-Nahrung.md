@@ -1,4 +1,4 @@
-<img src="https://i.imgur.com/GbFIcQO.jpg" width="500" align="right" style="vertical-align:middle;margin:100px 50px">
+<img src="https://i.imgur.com/GbFIcQO.jpg" width="400" align="right" style="vertical-align:middle;margin:100px 50px">
 
 Nahrung ist ein fundamentaler Bestandteil des Überlebens. Nachdem die Infektion schon seit einigen Jahren wütet, ist industriell hergestellte Nahrung mittlerweile selten geworden und es muss daher regelmäßig gesammelt, gejagt, gefischt und/oder Gartenbau betrieben werden. 
 
