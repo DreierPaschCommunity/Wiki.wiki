@@ -34,7 +34,7 @@ Ist die Körpertemperatur für länger als 20 Minuten zu niedrig bzw. schläft m
 ## Gebrochene Knochen
 Knochen können durch kritische Nahkampftreffer, großkalibrige Geschoße oder Explosionen brechen. Zusätzlich können Beinbrüche durch Bärenfallen oder Stürze aus großen Höhen ausgelöst werden.
 * Symptome: bei Beinbruch Unfähigkeit zu sprinten und oftmaliges Hinfallen; bei Armbruch zittern Hände während des Zielens.
-* Behandlung: Selbstheilung innhalb von 15 (Beine) bzw. 10 Minuten (Arme). Eine Verabreichung von Morphium erlaubt kurzzeitiges Gehen bzw. ruhiges Zielen. Einen Splint aus kurzen Stöcken und Stoffetzen herzustellen und anzuwenden ermöglicht es bis zur vollständigen Genesung zu gehen, hat bei Armbruch jedoch keine Wirkung. 
+* Behandlung: Selbstheilung innhalb von 15 (Beine) bzw. 10 Minuten (Arme). Eine Verabreichung von Morphium erlaubt kurzzeitiges Gehen bzw. ruhiges Zielen. Einen Splint aus kurzen Stöcken und Stoffetzen herzustellen und anzuwenden ermöglicht es bis zur vollständigen Genesung zu gehen, hat bei Armbruch jedoch keinerlei Wirkung. 
 
 ## Hemolytische Reaktion
 Transfusionen mit Blut einer inkompatiblen Blutgruppe führt zu einer lebensbedrohlichen hemolytischen Reaktion.
@@ -42,15 +42,15 @@ Transfusionen mit Blut einer inkompatiblen Blutgruppe führt zu einer lebensbedr
 * Behandlung: die Nutzung von Salzlösungen wirkt dem Blutverlust entgegen, und somit dem negativen Effekt der hemolytischen Reaktion und führt sogar zu einer geringen Zunahme der Blutmenge. Selbstverständlich kann diese Situation vermieden werden, indem man (sich) Blut der korrekten Blutgruppe verabreicht.
 
 ## Schlaf/Müdigkeit
-Spielercharaktere müssen regelmäßig "schlafen". Die Müdigkeitsanzeige (Halbmondsymbol links unten) nimmt über Zeit stetig ab und man sollte ca. alle 3,5 Stunden ruhen um zufälligen Sekundenschlaf und etwaige Bewusstlosigkeit zu vermeiden.
+Spielercharaktere müssen regelmäßig "schlafen". Die Müdigkeitsanzeige (Halbmondsymbol links unten) nimmt über Zeit stetig ab und man sollte ca. alle 3,5 Stunden ruhen, um zufälligen Sekundenschlaf und etwaige Bewusstlosigkeit zu vermeiden.
 
-* Symptome: ist die Müdigkeitsanzeige niedrig, beginnen einem die Augen zuzufallen. Sinkt die Anzeige weiter steigt das Risiko plötzlich bewusstlos zu werden.
+* Symptome: ist die Müdigkeitsanzeige niedrig, beginnen einem die Augen zuzufallen. Sinkt die Anzeige weiter, steigt das Risiko plötzlich bewusstlos zu werden.
 * Behandlung: akuter Schlafmangel lässt sich mit koffeinhältigen Getränken kurzfristig entgegenwirken. Langfristig hilft nur Ausruhen. Diese Aktion kann über das Mausrad-Emote "Sonstiges > hinlegen" ("Misc > lie down") ausgeführt werden. Die Müdigkeitsanzeige steigt schneller je länger man ununterbrochen ausruht. Erreicht die Anzeige 100%, ist der Charakter vollständig ausgeruht.
 
 ## Rausch
 Konsumiert man alkoholische Getränke wird der Charakter berauscht.
 * Symptome: verschwommene Sicht, unkontrolliertes Lachen, und mitunter auch Bewusstlosigkeit. Der Rauschzustand bringt jedoch auch eine reduzierte Schmerzschwelle mit sich, wodurch der Charakter bei Verletzung schneller gehen/laufen kann. 
-* Behandlung: keine. Die Symptome nehmen erwartungsgemäßüber über die Zeit ab.
+* Behandlung: keine. Die Symptome nehmen erwartungsgemäß über über die Zeit ab.
 
 # Wichtige Hinweise
 
