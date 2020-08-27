@@ -7,22 +7,22 @@
 - das Anlegen von Feldern und Plantagen im Umkreis von 500m um die Trader ist nicht erwünscht!
 - die Bauverbotszonen sind auf der Karte "Serverzonen" eingezeichnet.
 
-### Beim Basebau beachtet bitte folgende Basebauregeln!
+## Beim Basebau beachtet bitte folgende Basebauregeln!
 - überdimensionale und übertriebene Basen schaden der Performance des Servers!
 - Zäune dürfen maximal 2 Elemente hoch sein und doppelte Zäune um Basen sind verboten!
 - Gebäude aus "Simple Base Elementen" dürfen maximal 2 Etagen hoch sein!
 - das Zubauen von Wegen und Durchfahrtsstraßen ist nicht erlaubt!
 
-### Regelung zu den Speichermedien!
+## Regelung zu den Speichermedien!
  Die Vorgaben zu den Speichermedien pro Spieler gelten für die GESAMTE Karte und das umgehen dieser
 
-### Regelung incl. der Fahrzeugregelung mittels mehrfachen Accounts ist verboten!
+## Regelung incl. der Fahrzeugregelung mittels mehrfachen Accounts ist verboten!
 - pro Spieler sind 1 Zelt (blau oder grün) und 2 Fässer erlaubt!
 - pro Spieler ist eine craftbare Waffenwand erlaubt!
 - zusätzlich sind 5 Basegestaltungselement aus der verfügbaren Gesamtauswahl pro Spieler erlaubt!
 - pro Base sind 1 Gewächshaus, 1 Pavillon sowie 1 Steinkamin erlaubt! ( https://prnt.sc/s5939e )
 
-### Als Speichermedium gelten derzeit:
+## Als Speichermedium gelten derzeit:
 - das große gruene Militärzelt,das kleine blaue Campingzelt,Fässer aller Art und Farben!
 - Protectorboxen und Munitionskisten gelten auch als Speichermedium!
 - Basegestaltungselement und Basedekorationen gelten auch als Speichermedium!
@@ -35,6 +35,41 @@ Roof Kit			10	30
 Floor Kit			10	30		
 Staircase Attachment			10			10
 Staircase Kit	1	1				
+
+***
+
+Element              | Bretter       | Logs          | Nägel         | Metall        | Hinges        | Wall Brackets | FloorKit      | Staircase Attachment
+-------------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | -------------
+Wall Kit             | 10            | -             | 30            | -             | -             | -             | -             | - 
+Half Wall Kit        | 5             | -             | 15            | -             | -             | -             | -             | - 
+Window Kit           | 10            | -             | -             | -             | 2             | -             | -             | - 
+Door Kit             | 10            | -             | -             | -             | 2             | -             | -             | - 
+Floor Kit            | 10            | -             | 30            | -             | -             | -             | -             | - 
+Roof Kit             | 10            | -             | 30            | -             | -             | -             | -             | - 
+Wood Pillar Kit      | -             | 1             | 10            | -             | -             | -             | -             | - 
+Half Pillar Kit (x2) | -             | 1             | 10            | -             | -             | -             | -             | - 
+Staircase Kit        | -             | -             | -             | -             | -             | -             | 1             | 1 
+Staircase Attachment | 10            | -             | -             | -             | -             | 10            | -             | - 
+
+
+
+Element                             | Bretter       | Logs          | Nägel           | Metall        | Hinges        | Wall Brackets | FloorKit      | Staircase Attachment
+----------------------------------- | ------------- | ------------- | --------------- | ------------- | ------------- | ------------- | ------------- | -------------
+**Wall Kit** +LogWall RF ++Metal RF | **10**        | +2            | **30** +20 ++40 | ++6           | -             | -             | -             | - 
+**Half Wall Kit**    | **5**             | -             | **15**            | -             | -             | -             | -             | - 
+Window Kit           | 10            | -             | -             | -             | 2             | -             | -             | - 
+Door Kit             | 10            | -             | -             | -             | 2             | -             | -             | - 
+Floor Kit            | 10            | -             | 30            | -             | -             | -             | -             | - 
+Roof Kit             | 10            | -             | 30            | -             | -             | -             | -             | - 
+Wood Pillar Kit      | -             | 1             | 10            | -             | -             | -             | -             | - 
+Half Pillar Kit (x2) | -             | 1             | 10            | -             | -             | -             | -             | - 
+Staircase Kit        | -             | -             | -             | -             | -             | -             | 1             | 1 
+Staircase Attachment | 10            | -             | -             | -             | -             | 10            | -             | - 
+
+***Tabellenfunktionalität in GH zu rudimentär für die erforderliche Komplexität und Ergebnis zu unübersichtlich***
+
+***
+
 
 
 Hiermit wisst ihr schon mal was ihr alles basteln könnt, jetzt müsst ihr nur noch wissen wie:
