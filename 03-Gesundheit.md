@@ -8,9 +8,6 @@ Nahrungslevel, Flüssigkeit und Krankheitsverlauf sollten stets im Auge behalten
 
 # Grundlegende Tipps zur medizinischen Behandlung
 
-## Grundsätzliches
-Verschwende keine Medizin - mehrere Pillen des selben Typs kurz hintereinander zu nehmen bringt keine Wirkungssteigerung. Es wird daher empfohlen abzuwarten, bis das Pillensymbol nach Einnahme verschwindet, bevor man ggfs. eine weitere Pille nimmt.
-
 ## Immunität
 Die Immunität wird laufend im Hintergrund berechnet und primär von den vier Stats (Flüssigkeit, Nahrung, Blut, Gesundheit) beeinflusst. Sie bestimmt wie schwer eine Krankheit verläuft, daher sollten diese Stats stets so hoch wie möglich sein. Bei ausreichend hohem Immunitätslevel können sogar einige von Krankheiten verursachte Symptome von selbst abklingen.
 
@@ -20,7 +17,7 @@ Cholera wird durch Trinken aus schmutzigen Wasserquellen oder durch Trinken mit 
 * Behandlung: Essen in kleinen Mengen verringert die Wahrscheinlichkeit des Erbrechens und Antbiotika heilen diese Krankheit.
 
 ## Salmonellen
-Salmonella kann man durch Essen von rohem Fleisch oder Treffern von Zombies bekommen, falls der Immunitätslevel unter 'hoch' ist.
+Salmonellen kann man durch Essen von rohem Fleisch oder Treffern von Zombies bekommen, falls der Immunitätslevel unter 'hoch' ist.
 * Symptome: zeitweises Erbrechen unabhängig von Nahrungs- oder Flüssigkeitszufuhr und erhebliche Dehydrierung. In späteren Stadien nimmt die Erbrechensrate zu und die Dehydrierung wird lebensbedrohend.
 * Behandlung: Vorbeugung durch konstant hohes Nahrungs-, Flüssigkeits- und Immunitätsniveau. Vitamine helfen dabei die Immunität zu stärken und können ein Abklingen dieser Krankheit begünstigen. Die einzig wirksame Behandlung ist mit Aktivkohle, Kochsalzlösungen unterstützen die Kompensierung des extremen Flüssigkeitsverlustes.
 
@@ -40,22 +37,29 @@ Knochen können durch kritische Nahkampftreffer, großkalibrige Geschoße oder E
 * Behandlung: Selbstheilung innhalb von 15 (Beine) bzw. 10 Minuten (Arme). Eine Verabreichung von Morphium erlaubt kurzzeitiges Gehen bzw. ruhiges Zielen. Einen Splint aus kurzen Stöcken und Stoffetzen herzustellen und anzuwenden ermöglicht es bis zur vollständigen Genesung zu gehen, hat bei Armbruch jedoch keine Wirkung. 
 
 ## Hemolytische Reaktion
-Transfusing blood with the incorrect blood type will create a hazardous hemolytic reaction. However, unlike vanilla DayZ, this mod allows for the bonus transfusion amount, but blood loss will still occur, you will still fall unconscious so take care.
-* Symptome: Unconsciousness, decreasing blood levels, and likely death.
-* Behandlung: Utilizing saline bags will counter the blood loss, and therefore the negative effect of the hemolytic transfusion, leaving only its positive effect. Naturally, using the correct blood type for transfusion will avoid being in this situation.
+Transfusionen mit Blut einer inkompatiblen Blutgruppe führt zu einer lebensbedrohlichen hemolytischen Reaktion.
+* Symptome: Bewusstlosigkeit, abnehmende Blutmenge und wahrscheinlich Tod.
+* Behandlung: die Nutzung von Salzlösungen wirkt dem Blutverlust entgegen, und somit dem negativen Effekt der hemolytischen Reaktion und führt sogar zu einer geringen Zunahme der Blutmenge. Selbstverständlich kann diese Situation vermieden werden, indem man (sich) Blut der korrekten Blutgruppe verabreicht.
 
 ## Schlaf/Müdigkeit
-This mod heightens immersion by requiring the player to periodically "sleep". Your fatigue (rest) meter will slowly decrease over time and in approximately 3.5 hours you will need to rest, or risk random ‘eyes closing’ and possible unconsciousness.
-To "sleep" you will need to use the wheel emote ‘Misc>lie down’.
+Spielercharaktere müssen regelmäßig "schlafen". Die Müdigkeitsanzeige (Halbmondsymbol links unten) nimmt über Zeit stetig ab und man sollte ca. alle 3,5 Stunden ruhen um zufälligen Sekundenschlaf und etwaige Bewusstlosigkeit zu vermeiden.
 
-* Symptome: Eyes closing will commence at approximately 18% (configurable). At approximately 15% you also run the increasing risk of suddenly falling unconscious.
-* Helpful hints: Sleep near a fire or inside tent (medium tent). With no fire nearby you will recover to a maximum 50% of your fatigue meter, regardless of time of day or night. With a fire, during the day, you will recover a maximum of 75%, while sleeping at night near a fire will enable you to regain the full 100% of your fatigue meter. Same applies for sleeping inside tent. Beware....if you sleep without a fire or outside tent, you will likely catch a cold or flu…
-Raising your fatigue meter from 0-100% will take approximately 5 minutes with an uninterrupted sleep, and your fatigue meter will raise incrementally the longer you sleep. Drinking energizing drinks or caffeine (any drink can be configured for this use) can boost your fatigue meter for a moderate amount of time.
+* Symptome: ist die Müdigkeitsanzeige niedrig, beginnen einem die Augen zuzufallen. Sinkt die Anzeige weiter steigt das Risiko plötzlich bewusstlos zu werden.
+* Behandlung: akuter Schlafmangel lässt sich mit koffeinhältigen Getränken kurzfristig entgegenwirken. Langfristig hilft nur Ausruhen. Diese Aktion kann über das Mausrad-Emote "Sonstiges > hinlegen" ("Misc > lie down") ausgeführt werden. Die Müdigkeitsanzeige steigt schneller je länger man ununterbrochen ausruht. Erreicht die Anzeige 100%, ist der Charakter vollständig ausgeruht.
 
 ## Rausch
-Configure your server to serve your favorite alcoholic drinks.
-* Symptome: Expect the negative effect of blurry vision, but the positive effect of reduced pain: the ability to walk/run faster when injured (similar to pain medications but with longer effects). But beware....the dangers of overindulgence are increasing laughter and potentially falling unconscious in the streets.
-* Behandlung: As you would expect, over time, these effects will subside.
+Konsumiert man alkoholische Getränke wird der Charakter berauscht.
+* Symptome: verschwommene Sicht, unkontrolliertes Lachen, und mitunter auch Bewusstlosigkeit. Der Rauschzustand bringt jedoch auch eine reduzierte Schmerzschwelle mit sich, wodurch der Charakter bei Verletzung schneller gehen/laufen kann. 
+* Behandlung: keine. Die Symptome nehmen erwartungsgemäßüber über die Zeit ab.
+
+## Wichtige Hinweise
+
+* Keine Medizin verschwenden - mehrere Pillen des selben Typs kurz hintereinander zu nehmen bringt keine Wirkungssteigerung. Es wird daher empfohlen abzuwarten, bis das Pillensymbol nach Einnahme verschwindet, bevor man bei Bedarf eine weitere Pille nimmt.
+* Schlaf ist am erholsamsten an einem warmen Feuer in der Nacht - damit ist eine 100%-Erholung möglich. Schläft man tagsüber in der Nähe eines Feuers, erreicht man eine 75%-Erholung - fehlt unabhängig von der Tageszeit das Feuer ganz, ist maximal eine 50%-Erholung möglich. Zusätzlich besteht die Gefahr einer Erkältung/Grippe.
+```diff
+- WICHTIG VOR SERVER-RESTART: der CHARAKTER sollte beim Restart NICHT OHNMÄCHTIG ODER SCHLAFEND sein!
+- Bzw eine BLUTMENGE von mindestens 3000 haben SONST erwacht der Charakter als neuer BAMBI/Freshspawn!
+```
 
 ***
 
