@@ -52,7 +52,7 @@ Konsumiert man alkoholische Getränke wird der Charakter berauscht.
 * Symptome: verschwommene Sicht, unkontrolliertes Lachen, und mitunter auch Bewusstlosigkeit. Der Rauschzustand bringt jedoch auch eine reduzierte Schmerzschwelle mit sich, wodurch der Charakter bei Verletzung schneller gehen/laufen kann. 
 * Behandlung: keine. Die Symptome nehmen erwartungsgemäßüber über die Zeit ab.
 
-## Wichtige Hinweise
+# Wichtige Hinweise
 
 * Keine Medizin verschwenden - mehrere Pillen des selben Typs kurz hintereinander zu nehmen bringt keine Wirkungssteigerung. Es wird daher empfohlen abzuwarten, bis das Pillensymbol nach Einnahme verschwindet, bevor man bei Bedarf eine weitere Pille nimmt.
 * Schlaf ist am erholsamsten an einem warmen Feuer in der Nacht - damit ist eine 100%-Erholung möglich. Schläft man tagsüber in der Nähe eines Feuers, erreicht man eine 75%-Erholung - fehlt unabhängig von der Tageszeit das Feuer ganz, ist maximal eine 50%-Erholung möglich. Zusätzlich besteht die Gefahr einer Erkältung/Grippe.
