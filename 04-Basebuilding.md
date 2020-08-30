@@ -5,7 +5,7 @@
 ### Basebau ist auf der gesamten Map erlaubt, ausgenommen
 * im Umkreis von 1500m um den PVE und PVP Trader
 * im Umkreis von 500m um den Cartrader
-* in Militärbereichen, Feriencamps, Feuerwachen, Polizeistationen, Krankenhäusern oder Loothotspots
+* in Militärbereichen, Feriencamps, Feuerwachen, Polizeistationen, Krankenhäusern oder Loot-Hotspots
 * ebenfalls nicht gestattet ist das Anlegen von Feldern und Plantagen im Umkreis von 500m um die Trader
 
 Die Bauverbotszonen sind auf der Karte "Serverzonen" eingezeichnet. (https://prnt.sc/s4x2nm)
@@ -22,6 +22,7 @@ Diese Vorgaben gelten für die GESAMTE Karte und das Umgehen dieser Regelung ink
 * **pro Spieler** sind 1 Zelt, 2 Fässer und eine craftbare Waffenwand erlaubt
 * zusätzlich sind **pro Spieler** 5 beliebige Basegestaltungselemente (Kühlschranke, Mülltonnen, Gunracks, Militärschränke, Werkbänke, Spinde, Wasserfässer) erlaubt (https://prnt.sc/s59285)
 * **pro Base** sind 1 Gewächshaus, 1 Pavillon sowie 1 Steinkamin erlaubt (https://prnt.sc/s5939e)
+
 
 
 # Simple Base Bau
@@ -52,7 +53,7 @@ Window Bars                      | -      | -         | 2        | 20      | -  
 **Half Pillar Kit** x2           | 1      | -         | -        | 10      | -         | -             | -           | - 
 **Wood Pillar Kit**              | 1      | -         | -        | 10      | -         | -             | -           | - 
 
-### Schrittweise Bauanleitung
+## Schrittweise Bauanleitung
 
 1. Craften des Elements (z.B. ein Fenster)
    - Komponente 1 in die Hand nehmen, per Drag&Drop Komponente 2 auf "Kombinieren" ziehen
@@ -72,7 +73,7 @@ Window Bars                      | -      | -         | 2        | 20      | -  
    - jede Verstärkung eines Elements muß bei Abbau seperat demontiert werden
    - etwa 30% der verwendeten Ressourcen gehen bei Demontage verloren
 
-### Weitere Rezepte
+## Weitere Rezepte
 
 * Gunwall wood&metal: 10 planks + 5 metalplates
 * Makeshifttent 1&2: sticks + longsticks
@@ -98,11 +99,4 @@ Window Bars                      | -      | -         | 2        | 20      | -  
 * **BuildAnywhere_v3** by [G.P.]NOlZZ(MC2) - https://steamcommunity.com/sharedfiles/filedetails/?id=1854626456
 * **MunghardsItempack** by Munghard - https://steamcommunity.com/sharedfiles/filedetails/?id=1734713776
 * **MuchStuffPack** by Helkhiana - https://steamcommunity.com/sharedfiles/filedetails/?id=1991570984
-
-
-
-
-
-
-
 
