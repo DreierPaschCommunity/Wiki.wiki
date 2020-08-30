@@ -1,42 +1,33 @@
-# Allgemeine Serverregeln
+<img src="https://s12.directupload.net/images/200803/4vaa8cy8.png" width="400" align="right" style="vertical-align:middle;margin:100px 50px">
 
-### Basebau ist auf der gesamten Map erlaubt ausgenommen folgender Bereiche:
-- kein Basebau im Umkreis von 1500m um den PVE und PVP Trader!
-- kein Basebau im Umkreis von 500m um den Cartrader!
-- kein Basebau in Militaerbereichen,Feriencamps,Firestation,Policestation,Krankenhäusern oder Loothotspots!
-- das Anlegen von Feldern und Plantagen im Umkreis von 500m um die Trader ist nicht erwünscht!
-- die Bauverbotszonen sind auf der Karte "Serverzonen" eingezeichnet.
+# Basebauregeln
 
-## Beim Basebau beachtet bitte folgende Basebauregeln!
-- überdimensionale und übertriebene Basen schaden der Performance des Servers!
-- Zäune dürfen maximal 2 Elemente hoch sein und doppelte Zäune um Basen sind verboten!
-- Gebäude aus "Simple Base Elementen" dürfen maximal 2 Etagen hoch sein!
-- das Zubauen von Wegen und Durchfahrtsstraßen ist nicht erlaubt!
+### Basebau ist auf der gesamten Map erlaubt, ausgenommen
+* im Umkreis von 1500m um den PVE und PVP Trader
+* im Umkreis von 500m um den Cartrader
+* in Militärbereichen, Feriencamps, Feuerwachen, Polizeistationen, Krankenhäusern oder Loothotspots
+* ebenfalls nicht gestattet ist das Anlegen von Feldern und Plantagen im Umkreis von 500m um die Trader
 
-## Regelung zu den Speichermedien!
- Die Vorgaben zu den Speichermedien pro Spieler gelten für die GESAMTE Karte und das umgehen dieser
+Die Bauverbotszonen sind auf der Karte "Serverzonen" eingezeichnet. (https://prnt.sc/s4x2nm)
 
-## Regelung incl. der Fahrzeugregelung mittels mehrfachen Accounts ist verboten!
-- pro Spieler sind 1 Zelt (blau oder grün) und 2 Fässer erlaubt!
-- pro Spieler ist eine craftbare Waffenwand erlaubt!
-- zusätzlich sind 5 Basegestaltungselement aus der verfügbaren Gesamtauswahl pro Spieler erlaubt!
-- pro Base sind 1 Gewächshaus, 1 Pavillon sowie 1 Steinkamin erlaubt! ( https://prnt.sc/s5939e )
+### Beachtet bitte
+* überdimensionale Basen schaden der Performance des Servers
+* Zäune dürfen maximal 2 Elemente hoch sein und doppelte Zäune um Basen sind verboten
+* Gebäude aus "Simple Base" Elementen dürfen maximal 2 Etagen hoch sein
+* das Zubauen von Wegen und Durchfahrtsstraßen ist nicht erlaubt
 
-## Als Speichermedium gelten derzeit:
-- das große gruene Militärzelt,das kleine blaue Campingzelt,Fässer aller Art und Farben!
-- Protectorboxen und Munitionskisten gelten auch als Speichermedium!
-- Basegestaltungselement und Basedekorationen gelten auch als Speichermedium!
+### Speichermedien
+Diese Vorgaben gelten für die GESAMTE Karte und das Umgehen dieser Regelung inkl. der Fahrzeugregelung mittels mehrfachen Accounts ist verboten!
+ 
+* **pro Spieler** sind 1 Zelt, 2 Fässer und eine craftbare Waffenwand erlaubt
+* zusätzlich sind **pro Spieler** 5 beliebige Basegestaltungselemente (Kühlschranke, Mülltonnen, Gunracks, Militärschränke, Werkbänke, Spinde, Wasserfässer) erlaubt (https://prnt.sc/s59285)
+* **pro Base** sind 1 Gewächshaus, 1 Pavillon sowie 1 Steinkamin erlaubt (https://prnt.sc/s5939e)
 
-Element:	Staircase Attachment	FloorKit	Bretter	Nägel	Metall Hinges	Wall Brackets
-Wall Kit			10	30		
-Window Kit			10		2	
-Door Kit			10		2	
-Roof Kit			10	30		
-Floor Kit			10	30		
-Staircase Attachment			10			10
-Staircase Kit	1	1				
 
-***
+# Simple Base Bau
+
+Simple Base erweitert das normale Basebuilding von DayZ (Vanilla) um einige zusätzliche Elemente: 
+
 
 SIMPLE BASE Bau Element          | Logs   | Bretter   | Metall   | Nägel   | Hinges    | Wall Brackets | Floor Kit   | Staircase Attachment
 -------------------------------- | ------ | --------- | -------- | ------- | --------- | ------------- | ----------- | --------------------
@@ -61,48 +52,57 @@ Window Bars                      | -      | -         | 2        | 20      | -  
 **Half Pillar Kit** x2           | 1      | -         | -        | 10      | -         | -             | -           | - 
 **Wood Pillar Kit**              | 1      | -         | -        | 10      | -         | -             | -           | - 
 
+### Schrittweise Bauanleitung
 
-*NOTE: After placing a kit, you need to build the part with a hammer or hatchet.
+1. Craften des Elements (z.B. ein Fenster)
+   - Komponente 1 in die Hand nehmen, per Drag&Drop Komponente 2 auf "Kombinieren" ziehen
+   - Gecraftete Simple Base Elemente sehen immer aus wie Sägen und lassen sich in Rucksäcken oder anderen Containern verstauen
+2. Platzieren
+   - Element in die Hand nehmen und auf der Tastatur die Taste "K" drücken, um auf das Element zu fokussieren
+   - in den Snapping-Modus mit der Taste "B" wechseln, um das Element lückenlos an einem bereits vorhandenen Objekt anzudocken 
+   - mit der Taste "F" mögliche Andockpunkte durchschalten
+   - ggfs. mit dem Mausrad feinjustieren
+3. Bauen
+   - zum Bauen von Simple Base Elementen benötigt man ausschließlich Hammer oder Beil
+   - das Bauen von DayZ Vanilla-Elementen wie z.B. einem Tor ist selbstverständlich weiterhin möglich und ändert sich durch Simple Base nicht
+4. Verstärken/Aufwerten
+   - das Element lässt sich nun über dessen eigene Itemslots mehrfach verstärken und/oder mit Attachments (bspw. Stacheldraht) ergänzen
+5. Abbauen
+   - herkömmlich mit Beil, Axt oder Brecheisen 
+   - jede Verstärkung eines Elements muß bei Abbau seperat demontiert werden
+   - etwa 30% der verwendeten Ressourcen gehen bei Demontage verloren
 
-Hiermit wisst ihr schon mal was ihr alles basteln könnt, jetzt müsst ihr nur noch wissen wie:
+### Weitere Rezepte
 
-(Kommt drauf an was ihr bauen wollt ich nehme jetzt zB: die Simple Wall Bitte schaut oben in der Liste!)
+* Gunwall wood&metal: 10 planks + 5 metalplates
+* Makeshifttent 1&2: sticks + longsticks
+* Joint: cannabis + zizla
+* Barbwire baseballbat: baseballbat + barbwire
+* Poncho Ghillie: Camonet + knife
+* Decoygrenade: sodacan + bullet
+* Sandwich: Jests wonderbread + any food item
+* Tripwiretrap: Stick + metalwire (can attach a grenade)
+* Wolf-fur cowl: Wolfpelt + knife
+* Bearfur cowl: Bearpelt + knife
 
-Ihr nehmt 10 Bretter in die Hand und zieht dann mit Kombinieren 30 Nägel drauf, so nun steht dort Baue: xxxxxxx ihr drückt kurz die linke Maustaste um auf das gewünschte Element zu kommen ich skippe das jetzt bis zur Simple Wall, dort bleibt ihr dann und lässt die Maustaste gedrückt. Wenn ihr diesen Schritt beendet habt liegt vor euch eine Säge und das ist dann euer Element also ab in die Hand damit!
+***+LIFETIMES (45d)***
 
-Snapping/Anbinden an ein Element:
 
-So dieser Schritt ist sehr wichtig um mögliche Baufehler auszuschließen.
 
-1. Ihr Nehmt eure Säge in die Hand.
-2. Ihr schaut auf das Element wo ihr das gesnapt haben wollt (Achte drauf das du das Element rein bekommst)
-3. Drücke auf der Tastatur die Taste "K".
-4. Wechsle in den Snapp Modus der mod mit der Taste "B"
-5. Bringe dein Objekt an die richtige Position mit der Taste "F".
-6. Justiere dein Objekt noch feinfühlig ein mit dem Mausrad.
-7. Nimm deinen Hammer und Baue dein Hologramm!
+***
 
-Simple Base includes all the items from Simple Roof mod and also adds a wall, half wall, half pillar, door, window and staircase. The door is lockable with vanilla 3-pin and 4-pin combination locks and it works with Code Lock mod.
+**Mods**
+* **VanillaPlusPlusMap** by DaOne - https://steamcommunity.com/sharedfiles/filedetails/?id=1623711988
+* **Simple Base** by Chopper - https://steamcommunity.com/sharedfiles/filedetails/?id=1814422822
+* **Code Lock** by Room Service - https://steamcommunity.com/sharedfiles/filedetails/?id=1646187754
+* **BuildAnywhere_v3** by [G.P.]NOlZZ(MC2) - https://steamcommunity.com/sharedfiles/filedetails/?id=1854626456
+* **MunghardsItempack** by Munghard - https://steamcommunity.com/sharedfiles/filedetails/?id=1734713776
+* **MuchStuffPack** by Helkhiana - https://steamcommunity.com/sharedfiles/filedetails/?id=1991570984
 
-SNAPPING
-Press B while holding a kit to toggle snap mode.
-Press F to cycle through the snap points.
-Press K to focus on an object.
 
-REINFORCEMENTS / ATTACHMENTS:
-Parts can be upgraded with reinforcements to add an extra layer of defense. Barbed wire, camonets, flashlights and xmas lights can also be attached to certain parts.
 
-You get all the resources back if you dismantle the item.
 
-10 planks + 5 metalplates : Gunwall wood&metal
-sticks + longsticks : Makeshifttent 1&2
-cannabis + zizla : Joint
-baseballbat + barbwire : Barbwire baseballbat
-Camonet + knife : poncho ghillie
-sodacan + bullet : decoygrenade
-Jests wonderbread + any food item : sandwich
-Stick + metalwire : tripwiretrap (can attach a grenade)
-Wolfpelt + knife : Wolf-fur cowl
-Bearpelt + knife : Bearfur cowl
 
-+LIFETIMES (45d)
+
+
+
