@@ -38,26 +38,26 @@ Staircase Kit	1	1
 
 ***
 
-Element                          | Logs   | Bretter   | Metall   | Nägel   | Hinges    | Wall Brackets | Floor Kit   | Staircase Attachment
+SIMPLE BASE Bau Element          | Logs   | Bretter   | Metall   | Nägel   | Hinges    | Wall Brackets | Floor Kit   | Staircase Attachment
 -------------------------------- | ------ | --------- | -------- | ------- | --------- | ------------- | ----------- | --------------------
 **Half Wall Kit**                | -      | 5         | -        | 15      | -         | -             | -           | - 
-+Log Reinforcement               | 1      | -         | -        | 10      | -         | -             | -           | - 
-+Metal Reinf.                    | -      | -         | 3        | 20      | -         | -             | -           | -
++Log Reinforcements              | 1      | -         | -        | 10      | -         | -             | -           | - 
++Metal Reinforcements            | -      | -         | 3        | 20      | -         | -             | -           | -
 **Wall Kit**                     | -      | 10        | -        | 30      | -         | -             | -           | - 
-+Log Reinforcement               | 2      | -         | -        | 20      | -         | -             | -           | - 
-+Metal Reinf.                    | -      | -         | 6        | 40      | -         | -             | -           | - 
++Log Reinforcements              | 2      | -         | -        | 20      | -         | -             | -           | - 
++Metal Reinforcements            | -      | -         | 6        | 40      | -         | -             | -           | - 
 **Floor Kit**                    | -      | 10        | -        | 30      | -         | -             | -           | - 
 **Staircase Attachment**         | -      | 10        | -        | -       | -         | 10            | -           | - 
 **Staircase Kit**                | -      | -         | -        | -       | -         | -             | 1           | 1 
 **Door/Window Kit**              | -      | 10        | -        | -       | 2         | -             | -           | - 
 +Log Reinforcements              | 2      | -         | -        | 20      | -         | -             | -           | - 
-+Metal Reinf.                    | -      | -         | 4        | 30      | -         | -             | -           | - 
++Metal Reinforcements            | -      | -         | 4        | 30      | -         | -             | -           | - 
 Door/Shutter                     | -      | 6         | -        | 10      | -         | -             | -           | - 
 +Log Reinforcements              | 1      | -         | -        | 20      | -         | -             | -           | - 
-+Metal Reinf.                    | -      | -         | 2        | 20      | -         | -             | -           | - 
++Metal Reinforcements            | -      | -         | 2        | 20      | -         | -             | -           | - 
 Window Bars                      | -      | -         | 2        | 20      | -         | -             | -           | -
 **Roof Kit**                     | -      | 10        | -        | 30      | -         | -             | -           | - 
-+Metal Reinf.                    | -      | -         | 6        | 40      | -         | -             | -           | - 
++Metal Reinforcements            | -      | -         | 6        | 40      | -         | -             | -           | - 
 **Half Pillar Kit** x2           | 1      | -         | -        | 10      | -         | -             | -           | - 
 **Wood Pillar Kit**              | 1      | -         | -        | 10      | -         | -             | -           | - 
 
