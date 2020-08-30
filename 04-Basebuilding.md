@@ -49,15 +49,15 @@ Element                     | Logs   | Bretter   | Metall   | Nägel   | Hinges 
 **Floor Kit**               | -      | 10        | -        | 30      | -         | -             | -           | - 
 **Staircase Attachment**    | -      | 10        | -        | -       | -         | 10            | -           | - 
 **Staircase Kit**           | -      | -         | -        | -       | -         | -             | 1           | 1 
-**Door/Window Kit** = Frame | -      | 10        | -        | -       | 2         | -             | -           | - 
-+Frame Log Reinforcements   | 2      | -         | -        | 20      | -         | -             | -           | - 
-+Frame Metal Reinforcements | -      | -         | 4        | 30      | -         | -             | -           | - 
+**Door/Window Kit**         | -      | 10        | -        | -       | 2         | -             | -           | - 
++Log Reinforcements         | 2      | -         | -        | 20      | -         | -             | -           | - 
++Metal Reinforcements       | -      | -         | 4        | 30      | -         | -             | -           | - 
 Door/Shutter                | -      | 6         | -        | 10      | -         | -             | -           | - 
 +Log Reinforcements         | 1      | -         | -        | 20      | -         | -             | -           | - 
 +Metal Reinforcements       | -      | -         | 2        | 20      | -         | -             | -           | - 
 Window Bars                 | -      | -         | 2        | 20      | -         | -             | -           | -
 **Roof Kit**                | -      | 10        | -        | 30      | -         | -             | -           | - 
-Roof Metal Reinforcement    | -      | -         | 6        | 40      | -         | -             | -           | - 
++Metal Reinforcement        | -      | -         | 6        | 40      | -         | -             | -           | - 
 **Half Pillar Kit** x2      | 1      | -         | -        | 10      | -         | -             | -           | - 
 **Wood Pillar Kit**         | 1      | -         | -        | 10      | -         | -             | -           | - 
 
