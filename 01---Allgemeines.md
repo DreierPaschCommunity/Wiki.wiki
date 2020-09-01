@@ -48,7 +48,8 @@ folgenden Einschränkungen:
 * Während des Purge Day dürfen innerhalb einer Base **maximal 5 Tore mit angebrachten Codelocks** vorhanden sein, weitere gebaute Tore dürfen keine Codelocks oder Combinationsschlösser haben. Codelocks an Zelten fallen nicht unter diese Regelung.
 * Blockiert keine Eingänge mit nicht entfernbaren Gegenständen z.B. Autos, Zelte etc. und baut keine Zelte ineinander.
 
-***Wichtig!*** Nur weil eine Regel hier nicht aufgeführt ist, heißt das nicht, dass es grundsätzlich erlaubt ist! **FairPlay zu jeder Zeit und andere Spieler so behandeln, wie man auch selbst behandelt werden möchte.** Benutzt bitte gesunden Menschenverstand!
+***Wichtig!*** 
+<table border="2"><tr><td>Nur weil eine Regel hier nicht angeführt ist, heißt das nicht, dass es grundsätzlich erlaubt ist! <b>FairPlay zu jeder Zeit und andere Spieler so behandeln, wie man auch selbst behandelt werden möchte.</b> Benutzt bitte gesunden Menschenverstand!</td></tr></table>
 
 Ansonsten gilt natürlich: raidet und kämpft so, dass es allen Spaß macht!
 
