@@ -86,13 +86,14 @@ Wir wünschen Euch viel Spaß am Survival Day!
 
 | Taste | Beschreibung |
 | --- | --- |
-| **pause/untbr** | Ingame Information Panel: Charakter Stats, Serverinfos & Regeln |
-| **?** | Wechseln in Local Chat (weisse Schriftfarbe) |
-| **?** | Wechseln in Global Chat (blaue Schriftfarbe) |
+| **Pause/Untbr** | Ingame Information Panel: Charakter Stats, Serverinfos & Regeln |
+| **Z** | Wechseln von Global Chat (blaue Schriftfarbe) in Local Chat (weisse Schriftfarbe) und umgekeht |
 | **CapsLock** | VoiceChat ein/aus |
 | **K** | blendet Mapmarker ein/aus |
 | **L** | kurz: Licht ein/aus, lang: Nachtsicht ein/aus |
+| **V** | Wechsel 1st/3rd Person |
 | **Ü** | Schriftgröße Chat verkleinern |
 | **+** | Schriftgröße Chat vergrößern |
 | **.** | Emote Rad |
+
 
