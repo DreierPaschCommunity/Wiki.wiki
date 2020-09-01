@@ -3,7 +3,8 @@ TEMPORÄRE HINWEISE:
 + Erledigt: Einfügen & Rewording Texte, Gliederung & Formatierung, Illustrationsbild rechts oben
 + Artikelstatus: fast fertig (80%)
 - FRAGE: Nur geparkte, unbesetzte Fahrzeuge dürfen nicht beschädigt werden, oder? Sobald jemand drin sitzt und/oder das Auto bewegt, darf es beschossen werden, richtig??
-- FEHLT: RegelTEXT aus Server_Information_Panel (@Forrie), Verfassen EinleitungsTEXT (@l0ki)
+- @Forrie: RegelTEXT aus Server_Information_Panel direkt an l0ki (Teamspeak oder Direktnachricht in Steam bzw. Discord)
+- @all: Ergänzung von Tastaturkommandos direkt an l0ki (Teamspeak oder Direktnachricht in Steam bzw. Discord)
 - FEHLT: abschließender REVIEW (@all) und ANPASSUNG gem. Feedback (@l0ki)
 ```
 
@@ -11,24 +12,28 @@ TEMPORÄRE HINWEISE:
 
 # Über dieses Wiki
 
-* Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum.
-* Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum.
+Dieses Wiki dient primär der **serverspezifischen Dokumentation der Regeln, Einstellungen und Mods der DreierPasch DayZ Standalone Server** und ist **für Spieler wie Mods der Community** ein Hilfsmittel und Nachschlagewerk sein. 
+* Allgemeine Infos und Spielmechaniken der ursprünglichen unmodifizierten DayZ Standalone ("Vanilla") werden größtenteils vorausgesetzt und können im Bedarfsfall gegoogelt oder bspw. bei [Gamepedia Wiki](https://dayz.gamepedia.com) nachgelesen werden.
 
 # Allgemeine Serverregeln
+
+Kurz: axtschwingende Bambi-KillerZ wirst Du bei uns nicht finden. Und falls doch, dann nur für seehr kurze Zeit. ;-)
+
+So sympathisch und erwachsen unsere Community auch ist: ein gewisses Set an Regeln stellt sicher, dass das auch so bleibt. Einige Regeln sind selbstverständlich und "logisch", andere auf den ersten Blick nicht ganz so selbsterklärende Regeln betreffen bestimmte mögliche Spielmechaniken und beeinflussen die Dynamik auf unserem Server. Bei Fragen oder Unklarkeiten einfach im Chat oder auf Teamspeak nachfragen! 
 
 ```diff
 - @Forrie: Text aus Server_Information_Panel an l0ki
 ```
 
-## PurgeDay
+## Purge Day
 
-Für etwas Abwechslung mit Spannung und Adrenalin sorgen unsere regelmäßigen PurgeDays.
+Für etwas Abwechslung mit Spannung und Adrenalin sorgen unsere regelmäßigen Purge Days.
 
-PurgeDay ist an jedem ZWEITEN und LETZTEN Samstag im Monat in der Zeit von 16.00 Uhr bis 24.00 Uhr. In dieser Zeit gelten ausnahmslos folgende Regeln für den gesamten Server:
+PurgeDay ist an jedem **ZWEITEN und LETZTEN Samstag im Monat in der Zeit von 16.00 Uhr bis 24.00 Uhr**. In dieser Zeit gelten ausnahmslos folgende Regeln für den gesamten Server:
 * auf der gesamten Map ist in dieser Zeit PVP erlaubt!
 * Baseraiden ist auf der gesamten Map erlaubt jedoch mit
 
-folgenden Einschränkungen:
+folgenden **Einschränkungen**:
 
 * Zum Raiden von Basen dürfen **keine Bugs oder Glitches** genutzt werden wie z.B. das Anlegen von Feldern!
 * Elemente aus dem "Simple Base" Mod sind zum Raiden von Basen verboten!
@@ -48,23 +53,24 @@ folgenden Einschränkungen:
 * Während des Purge Day dürfen innerhalb einer Base **maximal 5 Tore mit angebrachten Codelocks** vorhanden sein, weitere gebaute Tore dürfen keine Codelocks oder Combinationsschlösser haben. Codelocks an Zelten fallen nicht unter diese Regelung.
 * Blockiert keine Eingänge mit nicht entfernbaren Gegenständen z.B. Autos, Zelte etc. und baut keine Zelte ineinander.
 
-***Wichtig!*** 
-<table border="2"><tr><td>Nur weil eine Regel hier nicht angeführt ist, heißt das nicht, dass es grundsätzlich erlaubt ist! <b>FairPlay zu jeder Zeit und andere Spieler so behandeln, wie man auch selbst behandelt werden möchte.</b> Benutzt bitte gesunden Menschenverstand!</td></tr></table>
+<table border="2"><tr><td><b>WICHTIG!</b><br />
+<br />
+Nur weil eine Regel hier nicht angeführt ist, heißt das nicht, dass es grundsätzlich erlaubt ist! <b>FairPlay zu jeder Zeit und andere Spieler so behandeln, wie man auch selbst behandelt werden möchte.</b> Benutzt bitte gesunden Menschenverstand!<br />
+&nbsp;<br />
+Ansonsten gilt natürlich: <b>raidet und kämpft so, dass es allen Spaß macht!</b></td></tr></table>
 
-Ansonsten gilt natürlich: raidet und kämpft so, dass es allen Spaß macht!
 
-
-## SurvivalDay
+## Survival Day
 
 Damit PVE-bevorzugende Spieler auch regelmäßig gefahrlos in den PVP Bereich gehen können, haben wir den Survival Day eingeführt.
 
-Der Survival Day findet an jedem ERSTEN Samstag eines Monats in der Zeit von 12.00 Uhr bis 24.00 Uhr statt. Während dieses Zeitraums gelten die hier nachstehend angeführten Regeln:
+Der Survival Day findet an jedem **ERSTEN Samstag eines Monats in der Zeit von 12.00 Uhr bis 24.00 Uhr** statt. Während dieses Zeitraums gelten die hier nachstehend angeführten Regeln:
 
-*  Ohne Ausnahme gelten am Survival Day auf der gesamten Karte PVE-Regeln! Das Verletzen anderer Spieler ist komplett untersagt.
-*  Auch im PVP-Bereich der Karte ist das Raiden oder Betreten fremder Basen in dieser Zeit verboten!
-*  Fahrzeuge im PVP-Bereich dürfen in dieser Zeit nicht zerstört, geplündert oder entwendet werden!
+*  Ohne Ausnahme gelten am Survival Day **auf der gesamten Karte PVE**-Regeln! Das Verletzen anderer Spieler ist komplett untersagt.
+*  Auch im PVP-Bereich der Karte gilt: **kein Betreten oder Raiden fremder Basen** in dieser Zeit!
+*  **Fahrzeuge** im PVP-Bereich dürfen in dieser Zeit **nicht zerstört, geplündert oder entwendet** werden!
 *  Das Legen von Landminen ist am Survival Day  ebenfalls verboten!
-*  Roleplay darf wie gewohnt auch in dieser Zeit auf der gesamten Map betrieben werden!
+*  **Roleplay** darf vwie gewohnt** auch in dieser Zeit auf der gesamten Map betrieben werden!
 
 Da in dieser Zeit viele Spieler bei den Militär-Hotspots, Airdrops oder dem PVP-Trader anzutreffen sind, verhaltet Euch bitte umsichtig und freundlich... so wie Ihr es aus dem PVE-Bereich gewohnt seid!
 Lootcycling bzw. Powerlooten ist auch in dieser Zeit komplett verboten!
@@ -86,7 +92,7 @@ Wir wünschen Euch viel Spaß am Survival Day!
 | **CapsLock** | VoiceChat ein/aus |
 | **K** | blendet Mapmarker ein/aus |
 | **L** | kurz: Licht ein/aus, lang: Nachtsicht ein/aus |
-| **Ü** | Chat Schrift kleiner |
-| **+** | Chat Schrift größer |
+| **Ü** | Schriftgröße Chat verkleinern |
+| **+** | Schriftgröße Chat vergrößern |
 | **.** | Emote Rad |
 
