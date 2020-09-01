@@ -1,14 +1,14 @@
 ```diff
 TEMPORÄRE HINWEISE:
 + Erledigt: Einfügen & Rewording Texte, Gliederung & Formatierung, Illustrationsbild rechts oben
-+ Artikelstatus: fast fertig (80%)
++ Artikelstatus: fast fertig (90%)
 - FRAGE: Nur geparkte, unbesetzte Fahrzeuge dürfen nicht beschädigt werden, oder? Sobald jemand drin sitzt, darf es beschossen werden, richtig?
 - @Forrie: RegelTEXT aus Server_Information_Panel direkt an l0ki (Teamspeak oder Direktnachricht in Steam bzw. Discord)
 - @all: Ergänzung von Tastaturkommandos direkt an l0ki (Teamspeak oder Direktnachricht in Steam bzw. Discord)
 - FEHLT: abschließender REVIEW (@all) und ANPASSUNG gem. Feedback (@l0ki)
 ```
 
-<img src="https://i.imgur.com/dnpK0XX.jpg" width="400" align="right" style="vertical-align:middle;margin:100px 50px">
+<img src="https://imgur.com/hu8UOQ2.png" width="400" align="right" style="vertical-align:middle;margin:100px 50px">
 
 # Über dieses Wiki
 
@@ -87,11 +87,12 @@ Wir wünschen Euch viel Spaß am Survival Day!
 | Taste | Beschreibung |
 | --- | --- |
 | **Pause/Untbr** | Ingame Information Panel: Charakter Stats, Serverinfos & Regeln |
-| **Z** | Wechseln von Global Chat (blaue Schriftfarbe) in Local Chat (weisse Schriftfarbe) und umgekeht |
 | **CapsLock** | VoiceChat ein/aus |
 | **K** | blendet Mapmarker ein/aus |
 | **L** | kurz: Licht ein/aus, lang: Nachtsicht ein/aus |
 | **V** | Wechsel 1st/3rd Person |
+| **X** | Wechsel Schußmodus Automatik/Halbautomatik |
+| **Z** | Wechseln von Global Chat (blaue Schriftfarbe) in Local Chat (weisse Schriftfarbe) und umgekeht |
 | **Ü** | Schriftgröße Chat verkleinern |
 | **+** | Schriftgröße Chat vergrößern |
 | **.** | Emote Rad |
