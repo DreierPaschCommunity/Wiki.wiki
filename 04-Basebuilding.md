@@ -1,4 +1,4 @@
-<img src="https://s12.directupload.net/images/200803/4vaa8cy8.png" width="400" align="right" style="vertical-align:middle;margin:100px 50px">
+<img src="https://imgur.com/j5G69gF.png" width="400" align="right" style="vertical-align:middle;margin:100px 50px">
 
 # Basebauregeln
 
