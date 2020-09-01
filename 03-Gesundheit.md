@@ -1,4 +1,4 @@
-<img src="https://i.imgur.com/oHkiOXu.jpg" width="400" align="right" style="vertical-align:middle;margin:100px 50px">
+<img src="https://imgur.com/sg7faZc.png" width="400" align="right" style="vertical-align:middle;margin:100px 50px">
 
 Müdigkeit, Trunkenheit, Cholera, Salmonellen, Wundinfektion, Erkältung/Grippe, hemolytische Reaktionen, Blutkrankheiten und eine wahrhaftige Quarantäne bieten neue Herausforderungen. Zusätzlich droht eine erhöhte Infektionsgefahr durch Zombies, sodass Extramaßnahmen ergriffen werden sollten, um nicht von ihnen verletzt zu werden und eine Infektion zu vermeiden.
 
