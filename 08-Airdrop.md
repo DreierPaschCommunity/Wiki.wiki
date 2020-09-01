@@ -1,4 +1,4 @@
-<img src="https://i.imgur.com/H4AYj3l.jpg" width="400" align="right" style="vertical-align:middle;margin:100px 50px">
+<img src="https://imgur.com/v1bdvar.png" width="400" align="right" style="vertical-align:middle;margin:100px 50px">
 
 ```diff
 - mehr Infos erforderlich
