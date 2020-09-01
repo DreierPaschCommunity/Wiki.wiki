@@ -12,7 +12,7 @@ TEMPORÄRE HINWEISE:
 
 # Über dieses Wiki
 
-Dieses Wiki dient primär der **serverspezifischen Dokumentation der Regeln, Einstellungen und Mods der DreierPasch DayZ Standalone Server** und ist **für Spieler wie Mods der Community** ein Hilfsmittel und Nachschlagewerk sein. 
+Dieses Wiki dient primär als **serverspezifische Dokumentation der Regeln, Einstellungen und Mods der DreierPasch DayZ Standalone Server** und als Hilfsmittel und Nachschlagewerk **für Spieler wie Mods der Community**. 
 * Allgemeine Infos und Spielmechaniken der ursprünglichen unmodifizierten DayZ Standalone ("Vanilla") werden größtenteils vorausgesetzt und können im Bedarfsfall gegoogelt oder bspw. bei [Gamepedia Wiki](https://dayz.gamepedia.com) nachgelesen werden.
 
 # Allgemeine Serverregeln
