@@ -10,7 +10,8 @@ Diese Lebensmittel wurden in der Zeit *davor* produziert und sind anscheinend ew
 
 ## Gartenbau
 
-Obst und Gemüse ist nicht nur gesund und durstlöschend, sondern kann auch nahezu überall in Chernarus gefunden oder angebaut werden. Allerdings sollte es aufgrund der recht begrenzten Haltbarkeit rasch verzehrt werden.
+Obst und Gemüse ist nicht nur gesund und durstlöschend, <br />
+sondern kann auch nahezu überall in Chernarus gefunden oder angebaut werden. Allerdings sollte es aufgrund der recht begrenzten Haltbarkeit rasch verzehrt werden.
 
 #### Obst-, Gemüse- und Pilzarten
 * Obst: Äpfel, Birnen, Pflaumen, 
