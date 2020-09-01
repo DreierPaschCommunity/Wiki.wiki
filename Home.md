@@ -1,8 +1,9 @@
 ```diff
 TEMPORÄRE HINWEISE:
-+ Erledigt: Formatierung, minimales Rewording
-+ Artikel soweit fertig
-- Bitte um REVIEW & FEEDBACK direkt an l0ki (Teamspeak oder Direktnachricht in Steam bzw. Discord)
++ Erledigt: Gliederung & Formatierung, minimales Rewording
++ Artikelstatus: so gut wie fertig (95%)
+- FEHLT: abschließender REVIEW (@all) und ANPASSUNG gem. Feedback (@l0ki)
+- @all: Bitte um REVIEW & FEEDBACK direkt an l0ki (Teamspeak oder Direktnachricht in Steam bzw. Discord)
   Ist etwas falsch? Fehlt etwas? Ist etwas besser/klarer formulierbar oder darstellbar?
 ```
 
