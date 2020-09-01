@@ -1,4 +1,4 @@
-<img src="https://i.imgur.com/GbFIcQO.jpg" width="400" align="right" style="vertical-align:middle;margin:100px 50px">
+<img src="https://imgur.com/r7wIeMQ.png" width="400" align="right" style="vertical-align:middle;margin:100px 50px">
 
 Nahrung ist ein fundamentaler Bestandteil des Überlebens. Nachdem die Infektion schon seit einigen Jahren wütet, ist industriell hergestellte Nahrung mittlerweile selten geworden und es muss daher regelmäßig gesammelt, gejagt, gefischt und/oder Gartenbau betrieben werden. 
 
@@ -12,10 +12,11 @@ Diese Lebensmittel wurden in der Zeit *davor* produziert und sind anscheinend ew
 
 Obst und Gemüse ist nicht nur gesund und durstlöschend, sondern kann auch nahezu überall in Chernarus gefunden oder angebaut werden. Allerdings sollte es aufgrund der recht begrenzten Haltbarkeit rasch verzehrt werden.
 
-#### Obst- und Gemüsearten
-* Obst: Äpfel, Birnen, Pflaumen, ?
-* Beeren: Holunder?, Hagebutten?, ?
-* Gemüse: Kartoffeln, Zucchinis, Kürbisse, ?
+#### Obst-, Gemüse- und Pilzarten
+* Obst: Äpfel, Birnen, Pflaumen, 
+* Beeren: Holunder, Hagebutten
+* Gemüse: Tomate, Paprika, Kartoffeln, Zucchinis, Kürbisse
+* Pilze: Wiesenchampignons, Steinpilze, Freiheitskappen, Pfifferlinge, Spitzkegelige Kahlköpfe, Parasole, Fliegenpilze
 * Wie genau anbauen?
 
 ***INFOs zum Anbauen ergänzen***
