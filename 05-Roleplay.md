@@ -1,4 +1,4 @@
-<img src="https://i.imgur.com/RVlJOEe.jpg" width="400" align="right" style="vertical-align:middle;margin:100px 50px">
+<img src="https://imgur.com/f7e1bgH.png" width="400" align="right" style="vertical-align:middle;margin:100px 50px">
 
 ```diff
 - Texte von @Future - vielen Dank!
