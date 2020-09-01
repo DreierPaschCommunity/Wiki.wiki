@@ -1,13 +1,14 @@
+```diff
+TEMPORÄRE HINWEISE:
++ Erledigt: Formatierung, minimales Rewording
++ Artikel soweit fertig
+- Bitte um REVIEW & FEEDBACK direkt an l0ki (Teamspeak oder Direktnachricht in Steam bzw. Discord)
+  Ist etwas falsch? Fehlt etwas? Ist etwas besser/klarer formulierbar oder darstellbar?
+```
+
 ![](https://i.imgur.com/vJSXq84.png)
 
 # DreierPasch Community Chernarus Server PVE/PVP/RP
-
-**Temporäre Hinweise:**
-```diff
-  Erledigt: Formatierung, minimales Rewording
-- Bitte um Review direkt an l0ki (Teamspeak oder Direktnachricht in Steam bzw. Discord)
-  Ist etwas falsch? Fehlt etwas? Ist etwas besser/klarer formulierbar?
-```
 
 Unser Serverkonzept erlaubt Euch alle Aspekte von DayZ zu spielen und zu erleben. 
 
