@@ -1,8 +1,7 @@
-<img src="https://i.imgur.com/8VLxtH8.jpg" width="400" align="right" style="vertical-align:middle;margin:100px 50px">
+<img src="https://imgur.com/Ebj2tmN.png" width="400" align="right" style="vertical-align:middle;margin:100px 50px">
 
 ```diff
 - Infos erforderlich
-- zweites Bild direkt von der Steam Workshopseite -> in Ordnung?
 ```
 
 # Allgemeine Infos zu Trader
