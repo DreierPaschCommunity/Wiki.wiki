@@ -3,6 +3,7 @@ TEMPORÄRE HINWEISE:
 + Erledigt: Rewording vorhandener Texte, Verfassen neuer Texte, Gliederung, Formatierung, alle Grafiken: imgur
 + Artikelstatus: Grundstock da, Erweiterung ausständig (65%)
 - FEHLT: erweiterte Texte von @Future - vielen Dank!
+- FEHLT: INFOS zu verwendeten MODS
 - @Forrie - bitte noch um Beschreibung zum Fight Club Pub & Check Radio Chernarus Text
 - ABSCHLUSS: REVIEW (@all) und ANPASSUNG gem. Feedback (@l0ki)
 ```
@@ -41,4 +42,10 @@ Es gibt auf DreierPasch vorgefertigte dezidierte Rollen, die Spieler **auf Wunsc
 
 * Selbstverständlich verfügen wir auch über einen voll funktionalen Radiosender, wo **musikkundige Disc Jockeys** ihres Amtes walten und die manchmal doch aufs Gemüt schlagende Zombieapokalypse mit den Klängen allerfeinster Musikstücke aus der Zeit *davor* auflockern. Natürlich werden auch immer wieder **Musikwünsche** erfüllt und dadurch wohl auch die eine oder andere versteckte Botschaft übermittelt. Zum Empfang von Radio Chernarus wird lediglich ein intaktes **Funkgerät/Walkie Talkie** benötigt - und vergesst nicht, Euch mit **ausreichend Batterien** einzudecken! :-)
 
+
+***
+
+**Mods**
+* **????** by ???? - https://steamcommunity.com/sharedfiles/filedetails/?id=????
+* **????** by ???? - https://steamcommunity.com/sharedfiles/filedetails/?id=????
 
