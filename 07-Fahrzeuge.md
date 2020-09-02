@@ -1,8 +1,13 @@
-<img src="https://imgur.com/FOlJtBN.png" width="400" align="right" style="vertical-align:middle;margin:100px 50px">
-
 ```diff
-- Infos & Screenshots erforderlich
+TEMPORÄRE HINWEISE:
++ Erledigt: Gerüst, alle Grafiken: imgur
++ Artikelstatus: begonnen (10%)
+- FEHLT: INFOS und SCREENSHOTS zu einzelnen Fahrzeugen
+- FEHLT: INFOS zu verwendeten MODS
+- FEHLT: abschließender REVIEW (@all) und ANPASSUNG gem. Feedback (@l0ki)
 ```
+
+<img src="https://imgur.com/FOlJtBN.png" width="400" align="right" style="vertical-align:middle;margin:100px 50px">
 
 # Allgemeine Infos zu Fahrzeugen
 
@@ -52,5 +57,8 @@
 **Mods**
 * **????** by ???? - https://steamcommunity.com/sharedfiles/filedetails/?id=????
 * **????** by ???? - https://steamcommunity.com/sharedfiles/filedetails/?id=????
+
+
+
 
 
