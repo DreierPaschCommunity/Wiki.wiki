@@ -1,9 +1,9 @@
 ```diff
 TEMPORÄRE HINWEISE:
 + Erledigt: Einfügen & Rewording Texte, Gliederung & Formatierung, Illustrationsbild rechts oben
-+ Artikelstatus: fast fertig (80%)
++ Artikelstatus: fast fertig (90%)
 - FRAGE: Nur geparkte, unbesetzte Fahrzeuge dürfen nicht beschädigt werden, oder? Sobald jemand drin sitzt, darf es beschossen werden, richtig?
-- @Forrie: RegelTEXT aus Server_Information_Panel direkt an l0ki (Teamspeak oder Direktnachricht in Steam bzw. Discord)
+- @l0ki: Konsolidierung Regeltexte
 - @all: Ergänzung von Tastaturkommandos direkt an l0ki (Teamspeak oder Direktnachricht in Steam bzw. Discord)
 - FEHLT: abschließender REVIEW (@all) und ANPASSUNG gem. Feedback (@l0ki)
 ```
