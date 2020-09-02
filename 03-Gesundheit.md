@@ -1,65 +1,77 @@
+```diff
+TEMPORÄRE HINWEISE:
++ Erledigt: Übersetzung Modtexte, Verfassen neuer Texte, Gliederung, Formatierung, alle Grafiken: imgur
++ Artikelstatus: so gut wie fertig (95%)
+- FEHLT: abschließender REVIEW (@all) und ANPASSUNG gem. Feedback (@l0ki)
+- @all: Bitte um REVIEW & FEEDBACK direkt an l0ki (Teamspeak oder Direktnachricht in Steam bzw. Discord)
+  Ist etwas falsch? Fehlt etwas? Ist etwas besser/klarer formulierbar oder darstellbar?
+```
+
 <img src="https://imgur.com/sg7faZc.png" width="400" align="right" style="vertical-align:middle;margin:100px 50px">
 
-Müdigkeit, Trunkenheit, Cholera, Salmonellen, Wundinfektion, Erkältung/Grippe, hemolytische Reaktionen, Blutkrankheiten und eine wahrhaftige Quarantäne bieten neue Herausforderungen. Zusätzlich droht eine erhöhte Infektionsgefahr durch Zombies, sodass Extramaßnahmen ergriffen werden sollten, um nicht von ihnen verletzt zu werden und eine Infektion zu vermeiden.
-
-Krankheit und Gebrechen (oft mit verzögertem Ausbruch) und zunehmende Schweregrade einer Erkrankung erfordern stetige Aufmerksamkeit und Behandlung um bei guter Gesundheit zu bleiben. Verschwommene Sicht, Müdigkeit, Erbrechen, Flüssigkeitsverlust, Blutverlust und Ohnmacht etwa sind Symptome verschiedener krankheitsbedingter Zustände, und helfen dabei eine Diagnose zu erstellen und eine wirksame Behandlung zu finden. 
-
-Nahrungslevel, Flüssigkeit und Krankheitsverlauf sollten stets im Auge behalten werden, und die Verwendung von Blutschnelltests, Kochsalzlösungen (saline bags), Tetracyclin, Vitaminen, Aktivkohle, Schlaf und Bluttransfusionen wird dabei helfen, diese gefährlichen Zustände zu überstehen.
+Müdigkeit, Trunkenheit, Cholera, Salmonellen, Wundinfektion, Erkältung/Grippe, hemolytische Reaktionen, Blutkrankheiten und eine wahrhaftige Quarantäne bieten **neue Herausforderungen**. Zusätzlich droht eine erhöhte Infektionsgefahr durch Infizierte, sodass Extramaßnahmen ergriffen werden sollten, um nicht von ihnen verletzt zu werden und eine Infektion zu vermeiden.
 
 # Grundlegende Tipps zur medizinischen Behandlung
 
+Krankheit und Gebrechen (oft mit verzögertem Ausbruch) und zunehmende Schweregrade einer Erkrankung erfordern **stetige Aufmerksamkeit und Behandlung** um bei guter Gesundheit zu bleiben. Verschwommene Sicht, Müdigkeit, Erbrechen, Flüssigkeitsverlust, Blutverlust und Ohnmacht etwa sind Symptome verschiedener krankheitsbedingter Zustände, und helfen dabei eine Diagnose zu erstellen und eine wirksame Behandlung zu finden. 
+
+Nahrungslevel, Flüssigkeit und Krankheitsverlauf sollten stets im Auge behalten werden, und die Verwendung von **Blutschnelltests**, Kochsalzlösungen (saline bags), Tetracyclin, Vitaminen, Aktivkohle, Schlaf und Bluttransfusionen wird dabei helfen, diese gefährlichen Zustände zu überstehen.
+
 ## Immunität
-Die Immunität wird laufend im Hintergrund berechnet und primär von den vier Stats (Flüssigkeit, Nahrung, Blut, Gesundheit) beeinflusst. Sie bestimmt wie schwer eine Krankheit verläuft, daher sollten diese Stats stets so hoch wie möglich sein. Bei ausreichend hohem Immunitätslevel können sogar einige von Krankheiten verursachte Symptome von selbst abklingen.
+Die Immunität wird **laufend im Hintergrund** berechnet und primär von den vier Stats (Flüssigkeit, Nahrung, Blut, Gesundheit) beeinflusst. Sie bestimmt wie schwer eine Krankheit verläuft, daher sollten diese Stats stets so hoch wie möglich sein. Bei ausreichend hohem Immunitätslevel können sogar einige von Krankheiten verursachte Symptome von selbst abklingen.
 
 ## Cholera
-Cholera wird durch Trinken aus schmutzigen Wasserquellen oder durch Trinken mit blutigen/schmutzigen Händen zugezogen.
-* Symptome: Erbrechen während des Essens. Dabei wird nur der Magen geleert, ein Flüssigkeitsverlust findet nicht statt. Die Wahrscheinlichkeit zu erbrechen erhöht sich dabei in den späteren Stadien dieser Krankheit.
-* Behandlung: Essen in kleinen Mengen verringert die Wahrscheinlichkeit des Erbrechens und Antbiotika heilen diese Krankheit.
+Cholera wird durch **Trinken aus schmutzigen Wasserquellen** oder durch Trinken mit blutigen/schmutzigen Händen zugezogen.
+* **Symptome**: Erbrechen während des Essens. Dabei wird nur der Magen geleert, ein Flüssigkeitsverlust findet nicht statt. Die Wahrscheinlichkeit zu erbrechen erhöht sich dabei in den späteren Stadien dieser Krankheit.
+* **Behandlung**: Essen in kleinen Mengen verringert die Wahrscheinlichkeit des Erbrechens und Antbiotika heilen diese Krankheit.
 
 ## Salmonellen
-Salmonellen kann man durch Essen von rohem Fleisch oder Treffern von Zombies bekommen, falls der Immunitätslevel unter 'hoch' ist.
-* Symptome: zeitweises Erbrechen unabhängig von Nahrungs- oder Flüssigkeitszufuhr und erhebliche Dehydrierung. In späteren Stadien nimmt die Erbrechensrate zu und die Dehydrierung wird lebensbedrohend.
-* Behandlung: Vorbeugung durch konstant hohes Nahrungs-, Flüssigkeits- und Immunitätsniveau. Vitamine helfen dabei die Immunität zu stärken und können ein Abklingen dieser Krankheit begünstigen. Die einzig wirksame Behandlung ist mit Aktivkohle, Kochsalzlösungen unterstützen die Kompensierung des extremen Flüssigkeitsverlustes.
+Salmonellen kann man durch **Essen von rohem Fleisch oder Treffer von Infizierten** bekommen, falls der Immunitätslevel unter 'hoch' ist.
+* **Symptome**: zeitweises Erbrechen unabhängig von Nahrungs- oder Flüssigkeitszufuhr und erhebliche Dehydrierung. In späteren Stadien nimmt die Erbrechensrate zu und die Dehydrierung wird lebensbedrohend.
+* **Behandlung**: Vorbeugung durch konstant hohes Nahrungs-, Flüssigkeits- und Immunitätsniveau. Vitamine helfen dabei die Immunität zu stärken und können ein Abklingen dieser Krankheit begünstigen. Die einzig wirksame Behandlung ist mit Aktivkohle, Kochsalzlösungen unterstützen die Kompensierung des extremen Flüssigkeitsverlustes.
 
 ## Wundinfektion
-Je verunreinigter/beschädigter Verbandsmaterial ist, desto höher die Wahrscheinlichkeit einer Wundinfektion.
-* Symptome: Fieber (verschwommene Sicht und konstanter Flüssigkeitsverlust).
-* Behandlung: wiederholte Einnahme von Antibiotika. Vorbeugung durch Verwendung von mit Alkohohl gereinigten Stoffetzen oder sterilen Bandagen.
+Je **verunreinigter/beschädigter Verbandsmaterial** ist, desto höher die Wahrscheinlichkeit einer Wundinfektion.
+* **Symptome**: Fieber (verschwommene Sicht und konstanter Flüssigkeitsverlust).
+* **Behandlung**: wiederholte Einnahme von Antibiotika. Vorbeugung durch Verwendung von mit Alkohohl gereinigten Stoffetzen oder sterilen Bandagen.
 
 ## Erkältung/Grippe
-Ist die Körpertemperatur für länger als 20 Minuten zu niedrig bzw. schläft man ohne ein wärmendes Feuer kann man sich eine Erkältung oder Grippe zuziehen.
-* Symptome: das Niesen der gemeinen Erkältung kann zu Husten und Fieber führen, wenn es nicht behandelt wird.
-* Behandlung: Prävention mittels hoher Immunität. Vitamine helfen dabei die Immunität zu stärken und können ein Abklingen dieser Krankheit begünstigen. Auch Antibiotika helfen bei einer Behandlung. Eine Ansteckung kann durch Tragen von Masken vermieden werden.
+Ist die **Körpertemperatur zu niedrig** für länger als 20 Minuten bzw. schläft man ohne ein wärmendes Feuer kann man sich eine Erkältung oder Grippe zuziehen.
+* **Symptome**: das Niesen der gemeinen Erkältung kann zu Husten und Fieber führen, wenn es nicht behandelt wird.
+* **Behandlung**: Prävention mittels hoher Immunität. Vitamine helfen dabei die Immunität zu stärken und können ein Abklingen dieser Krankheit begünstigen. Auch Antibiotika helfen bei einer Behandlung. Eine Ansteckung kann durch Tragen von Masken vermieden werden.
 
 ## Gebrochene Knochen
-Knochen können durch kritische Nahkampftreffer, großkalibrige Geschoße oder Explosionen brechen. Zusätzlich können Beinbrüche durch Bärenfallen oder Stürze aus großen Höhen ausgelöst werden.
-* Symptome: bei Beinbruch Unfähigkeit zu sprinten und oftmaliges Hinfallen; bei Armbruch zittern Hände während des Zielens.
-* Behandlung: Selbstheilung innhalb von 15 (Beine) bzw. 10 Minuten (Arme). Eine Verabreichung von Morphium erlaubt kurzzeitiges Gehen bzw. ruhiges Zielen. Einen Splint aus kurzen Stöcken und Stoffetzen herzustellen und anzuwenden ermöglicht es bis zur vollständigen Genesung zu gehen, hat bei Armbruch jedoch keinerlei Wirkung. 
+Knochen können **durch kritische Nahkampftreffer, großkalibrige Geschoße oder Explosionen** brechen. Zusätzlich können Beinbrüche durch Bärenfallen oder Stürze aus großen Höhen ausgelöst werden.
+* **Symptome**: bei Beinbruch Unfähigkeit zu sprinten und oftmaliges Hinfallen; bei Armbruch zittern Hände während des Zielens.
+* **Behandlung**: Selbstheilung innhalb von 15 (Beine) bzw. 10 Minuten (Arme). Eine Verabreichung von Morphium erlaubt kurzzeitiges Gehen bzw. ruhiges Zielen. Einen Splint aus kurzen Stöcken und Stoffetzen herzustellen und anzuwenden ermöglicht es bis zur vollständigen Genesung zu gehen, hat bei Armbruch jedoch keine Wirkung. 
 
 ## Hemolytische Reaktion
-Transfusionen mit Blut einer inkompatiblen Blutgruppe führt zu einer lebensbedrohlichen hemolytischen Reaktion.
-* Symptome: Bewusstlosigkeit, abnehmende Blutmenge und wahrscheinlich Tod.
-* Behandlung: die Nutzung von Salzlösungen wirkt dem Blutverlust entgegen, und somit dem negativen Effekt der hemolytischen Reaktion und führt sogar zu einer geringen Zunahme der Blutmenge. Selbstverständlich kann diese Situation vermieden werden, indem man (sich) Blut der korrekten Blutgruppe verabreicht.
+Transfusionen mit **Blut einer inkompatiblen Blutgruppe** führt zu einer lebensbedrohlichen hemolytischen Reaktion (Blutvergiftung).
+* **Symptome**: Bewusstlosigkeit, abnehmende Blutmenge und wahrscheinlich Tod.
+* **Behandlung**: die Nutzung von Salzlösungen wirkt dem Blutverlust entgegen, und somit dem negativen Effekt der hemolytischen Reaktion und führt sogar zu einer geringen Zunahme der Blutmenge. Selbstverständlich kann diese Situation vermieden werden, indem man (sich) Blut der korrekten Blutgruppe verabreicht.
 
 ## Schlaf/Müdigkeit
-Spielercharaktere müssen regelmäßig "schlafen". Die Müdigkeitsanzeige (Halbmondsymbol links unten) nimmt über Zeit stetig ab und man sollte ca. alle 3,5 Stunden ruhen, um zufälligen Sekundenschlaf und etwaige Bewusstlosigkeit zu vermeiden.
+Spielercharaktere müssen regelmäßig "schlafen". Die Müdigkeitsanzeige (Halbmondsymbol links unten) nimmt über Zeit stetig ab und man sollte ca. alle 3,5 Stunden ruhen um zufälligen Sekundenschlaf und **etwaige Bewusstlosigkeit** zu vermeiden.
 
-* Symptome: ist die Müdigkeitsanzeige niedrig, beginnen einem die Augen zuzufallen. Sinkt die Anzeige weiter, steigt das Risiko plötzlich bewusstlos zu werden.
-* Behandlung: akuter Schlafmangel lässt sich mit koffeinhältigen Getränken kurzfristig entgegenwirken. Langfristig hilft nur Ausruhen. Diese Aktion kann über das Mausrad-Emote "Sonstiges > hinlegen" ("Misc > lie down") ausgeführt werden. Die Müdigkeitsanzeige steigt schneller je länger man ununterbrochen ausruht. Erreicht die Anzeige 100%, ist der Charakter vollständig ausgeruht.
+* **Symptome**: ist die Müdigkeitsanzeige niedrig, beginnen einem die Augen zuzufallen. Sinkt die Anzeige weiter steigt das Risiko plötzlich bewusstlos zu werden.
+* **Behandlung**: akuter Schlafmangel lässt sich mit koffeinhältigen Getränken kurzfristig entgegenwirken. Langfristig hilft nur Ausruhen. Diese Aktion kann über das Mausrad-Emote "Sonstiges > hinlegen" ("Misc > lie down") ausgeführt werden. Die Müdigkeitsanzeige steigt schneller je länger man ununterbrochen ausruht. Erreicht die Anzeige 100%, ist der Charakter vollständig ausgeruht.
 
 ## Rausch
-Konsumiert man alkoholische Getränke wird der Charakter berauscht.
-* Symptome: verschwommene Sicht, unkontrolliertes Lachen, und mitunter auch Bewusstlosigkeit. Der Rauschzustand bringt jedoch auch eine reduzierte Schmerzschwelle mit sich, wodurch der Charakter bei Verletzung schneller gehen/laufen kann. 
-* Behandlung: keine. Die Symptome nehmen erwartungsgemäß über über die Zeit ab.
+Konsumiert man **alkoholische Getränke** wird der Charakter berauscht.
+* **Symptome**: verschwommene Sicht, unkontrolliertes Lachen, und mitunter auch Bewusstlosigkeit. Der Rauschzustand bringt jedoch auch eine reduzierte Schmerzschwelle mit sich, wodurch der Charakter bei Verletzung schneller gehen/laufen kann. 
+* **Behandlung**: keine. Die Symptome nehmen erwartungsgemäßüber über die Zeit ab.
 
 # Wichtige Hinweise
 
-* Keine Medizin verschwenden - mehrere Pillen des selben Typs kurz hintereinander zu nehmen bringt keine Wirkungssteigerung. Es wird daher empfohlen abzuwarten, bis das Pillensymbol nach Einnahme verschwindet, bevor man bei Bedarf eine weitere Pille nimmt.
-* Schlaf ist am erholsamsten an einem warmen Feuer in der Nacht - damit ist eine 100%-Erholung möglich. Schläft man tagsüber in der Nähe eines Feuers, erreicht man eine 75%-Erholung - fehlt unabhängig von der Tageszeit das Feuer ganz, ist maximal eine 50%-Erholung möglich. Zusätzlich besteht die Gefahr einer Erkältung/Grippe.
-```diff
-- WICHTIG VOR SERVER-RESTART: der CHARAKTER sollte beim Restart NICHT OHNMÄCHTIG ODER SCHLAFEND sein!
-- Bzw eine BLUTMENGE von mindestens 3000 haben SONST erwacht der Charakter als neuer BAMBI/Freshspawn!
-```
+* Blutschnelltests geben nicht nur Klarheit über die genaue Blutgruppe des Getesteten inkl. Rhesusfaktor, sondern auch über den **aktuellen körperlichen Zustand** (Infekte, Krankheiten udgl.).
+* Keine Medizin verschwenden - **mehrere Pillen** des selben Typs kurz hintereinander zu nehmen bringt **keine Wirkungssteigerung**. Es wird daher empfohlen abzuwarten, bis das Pillensymbol nach Einnahme verschwindet, bevor man bei Bedarf eine weitere Pille nimmt.
+* Am erholsamsten ist **Schlaf an einem warmen Feuer in der Nacht** - damit ist eine 100%-Erholung möglich. Schläft man tagsüber in der Nähe eines Feuers, erreicht man eine 75%-Erholung - fehlt unabhängig von der Tageszeit das Feuer ganz, ist maximal eine 50%-Erholung möglich. Zusätzlich besteht die Gefahr einer Erkältung/Grippe.
+
+<table border="2"><tr><td><b>WICHTIG VOR SERVER-RESTART</b><br />
+<br />
+Behaltet die Uhrzeit im Auge bzw. die Restart-Benachrichtigungen des Servers! Der Charakter sollte <b>beim Server-Restart nicht ohnmächtig/bewußtlos</b>, und eine <b>Blutmenge von mindestens 3000</b> haben (Blut-Symbol blinkt nicht), <br />
+<b>sonst</b> erwacht der Charakter erst wieder als <b>neuer BAMBI/Freshspawn</b>!</td></tr></table>
+
 
 ***
 
