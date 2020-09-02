@@ -1,39 +1,45 @@
+```diff
+TEMPORÄRE HINWEISE:
++ Erledigt: Übersetzung Modtexte, Verfassen neuer Texte, Gliederung, Formatierung, alle Grafiken: imgur
++ Artikelstatus: fast fertig (90%)
+- FEHLT: genauere Infos zum Anbau
+- FEHLT: abschließender REVIEW (@all) und ANPASSUNG gem. Feedback (@l0ki)
+```
+
 <img src="https://imgur.com/r7wIeMQ.png" width="400" align="right" style="vertical-align:middle;margin:100px 50px">
 
-Nahrung ist ein fundamentaler Bestandteil des Überlebens. Nachdem die Infektion schon seit einigen Jahren wütet, ist industriell hergestellte Nahrung mittlerweile selten geworden und es muss daher regelmäßig gesammelt, gejagt, gefischt und/oder Gartenbau betrieben werden. 
+Nahrung ist ein fundamentaler Bestandteil des Überlebens. Nachdem die Infektion schon seit einigen Jahren wütet, ist **industriell hergestellte Nahrung selten** geworden und daher muss **regelmäßig gesammelt, gejagt, gefischt und/oder Gartenbau betrieben** werden. 
 
 # Nahrungsmittel
 
-Dosen und andere industriell hergestellte Nahrungsmittel können mit etwas Glück überall in Chernarus gefunden werden. 
+**Dosen und andere industriell hergestellte Nahrungsmittel** können mit etwas Glück überall in Chernarus gefunden werden. 
 
-Diese Lebensmittel wurden in der Zeit *davor* produziert und sind anscheinend ewig haltbar.
+Diese Lebensmittel wurden in der Zeit *davor* produziert und sind anscheinend **ewig haltbar**.
 
 ## Gartenbau
 
-Obst und Gemüse ist nicht nur gesund und durstlöschend, <br />
-sondern kann auch nahezu überall in Chernarus gefunden oder angebaut werden. Allerdings sollte es aufgrund der recht begrenzten Haltbarkeit rasch verzehrt werden.
+Obst und Gemüse ist nicht nur **gesund und durstlöschend**, sondern kann auch nahezu überall in Chernarus gefunden oder angebaut werden. Allerdings sollte es aufgrund **begrenzter Haltbarkeit** rasch verzehrt werden. Vorsicht geboten ist bei manchen Pilzarten: nicht alle sind bekömmlich oder ungiftig.
 
-#### Obst-, Gemüse- und Pilzarten
-* Obst: Äpfel, Birnen, Pflaumen, 
-* Beeren: Holunder, Hagebutten
-* Gemüse: Tomate, Paprika, Kartoffeln, Zucchinis, Kürbisse
-* Pilze: Wiesenchampignons, Steinpilze, Freiheitskappen, Pfifferlinge, Spitzkegelige Kahlköpfe, Parasole, Fliegenpilze
-* Wie genau anbauen?
+#### Obst- und Gemüsearten
+* Obst: Apfel, Birne, Pflaume
+* Beeren: Holunder, Hagebutte
+* Gemüse: Tomate, Paprika, Kartoffel, Zucchini, Kürbis
+* Pilze: Wiesenchampignon, Steinpilz, Freiheitskappe, Pfifferling, Spitzkegeliger Kahlkopf, Parasol, Fliegenpilz
 
-***INFOs zum Anbauen ergänzen***
+**INFOs zum Anbauen folgen**
 
 ## Jagd
 
-Tiere stellen eine hervorragende Nahrungsquelle dar, und sollten nach dem Erlegen mit einem möglichst scharfen Messer verwertet werden. 
+Tiere stellen eine hervorragende Nahrungsquelle dar, und sollten **nach dem Erlegen** mit einem möglichst **scharfen Messer** verwertet werden. 
 
 #### Tierarten
-* Vieh: Hühner, Ziegen, Schafe, Rinder
+* Vieh: Huhn, Ziege, Schaf, Rind
 * Wild: Rotwild, Damwild, Schwarzwild
-* Raubtiere: Wölfe, Bären
+* Raubtiere: Wolf, Bär
 
 ## Fischen/Angeln 
 
-Gefischt werden kann mithilfe von Angelruten (Vanilla/Camo Angelrute, gecraftete Angelrute) und Angelhaken aus Metalldraht oder Tierknochen. 
+Gefischt werden kann mithilfe von **Angelruten** (Vanilla/Camo Angelrute, gecraftete Angelrute) **und Angelhaken** aus Metalldraht oder Tierknochen. 
 
 #### Fischarten
 * Meeresküste: Muscheln (ausgraben)
@@ -41,13 +47,13 @@ Gefischt werden kann mithilfe von Angelruten (Vanilla/Camo Angelrute, gecraftete
 * Binnengewässer: Karpfen, Hecht
 
 # Verderblichkeit
-* Rohe Nahrung fängt nach 2 Echtzeit-Stunden zu verderben an und erhält den Status "getrocknet", nach 2 weiteren Stunden ist die Nahrung "verrottet" und somit vollkommen ungenießbar.
+* Rohe Nahrung fängt **nach 2 Echtzeit-Stunden zu verderben an** und erhält den Status "getrocknet", nach 2 weiteren Stunden ist die Nahrung "verrottet" und somit vollkommen ungenießbar.
 * Gebratene oder gekochte Nahrung ist für 8 Echtzeit-Stunden haltbar.
-* Nahrung im Spielerinventar verdirbt nicht solange dieser offline ist. Das trifft jedoch nicht auf Nahrung zu, die in stationären Behältern wie Zelte, Spinde udgl. aufbewahrt wird.
+* Im Spielerinventar **verdirbt Nahrung nicht solange dieser offline** ist. Das trifft jedoch nicht auf Nahrung zu, die in stationären Behältern wie Zelte, Spinde udgl. aufbewahrt wird.
 * "Getrocknetes" Fleisch kann gekocht werden, um es noch zu retten - wird es gebraten, verbrennt es.
 
 # Haltbarmachung von Nahrung
-mit Salzkristallen (crystals) oder Salz Packungen (Pack).
+mit Salzkristallen (crystals) oder **Salz** Packungen (Pack).
 
 * Fülle einen Topf vollständig (100%) mit Wasser.
 * Lege rohe oder gekochte Nahrung in den Topf zusammen mit einem oder mehreren Salzkristallen.
