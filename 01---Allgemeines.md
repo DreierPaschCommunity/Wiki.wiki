@@ -1,7 +1,7 @@
 ```diff
 TEMPORÄRE HINWEISE:
 + Erledigt: Einfügen & Rewording Texte, Gliederung & Formatierung, Illustrationsbild rechts oben
-+ Artikelstatus: fast fertig (90%)
++ Artikelstatus: fast fertig (80%)
 - FRAGE: Nur geparkte, unbesetzte Fahrzeuge dürfen nicht beschädigt werden, oder? Sobald jemand drin sitzt, darf es beschossen werden, richtig?
 - @Forrie: RegelTEXT aus Server_Information_Panel direkt an l0ki (Teamspeak oder Direktnachricht in Steam bzw. Discord)
 - @all: Ergänzung von Tastaturkommandos direkt an l0ki (Teamspeak oder Direktnachricht in Steam bzw. Discord)
@@ -14,12 +14,13 @@ TEMPORÄRE HINWEISE:
 
 Dieses Wiki dient primär als **serverspezifische Dokumentation der Regeln, Einstellungen und Mods der DreierPasch DayZ Standalone Server** und als Hilfsmittel und Nachschlagewerk **für Spieler wie Mods der Community**. 
 * Allgemeine Infos und Spielmechaniken der ursprünglichen unmodifizierten DayZ Standalone ("Vanilla") werden größtenteils vorausgesetzt und können im Bedarfsfall gegoogelt oder bspw. bei [Gamepedia Wiki](https://dayz.gamepedia.com) nachgelesen werden.
+* Das Wiki befindet sich aktuell (September 2020) in Erstellung/Überarbeitung und wird laufend erweitert.
 
 # Allgemeine Serverregeln
 
-Kurz: axtschwingende Bambi-KillerZ wirst Du bei uns nicht finden. Und falls doch, dann nur für seehr kurze Zeit. ;-)
+Kurz: axtschwingende Bambi-KillerZ wirst Du bei uns nicht finden. Und falls doch, dann nur für eine recht begrenzte Zeit. ;-)
 
-So sympathisch und erwachsen unsere Community auch ist: ein gewisses Set an Regeln stellt sicher, dass das auch so bleibt. Die meisten Regeln sind selbstverständlich und "logisch", andere auf den ersten Blick nicht ganz so selbsterklärend. Diese betreffen bestimmte mögliche Spielmechaniken und beeinflussen die Dynamik und Performance auf unserem Server. Oberstes Gebot ist dabei für möglichst jeden Einzelnen ein gleichsam angenehmes wie spannendes Spielerlebnis zu ermöglichen. Bei Fragen oder Unklarkeiten einfach im Chat oder auf Teamspeak nachfragen! 
+So sympathisch und erwachsen unsere Community auch ist: ein gewisses Set an Regeln stellt sicher, dass das auch so bleibt. Die meisten Regeln sind selbstverständlich und "logisch", andere auf den ersten Blick nicht ganz so selbsterklärend. Diese betreffen bestimmte mögliche Spielmechaniken und beeinflussen die Dynamik und Performance auf unserem Server. **Oberstes Gebot** ist dabei **für möglichst jeden Einzelnen ein gleichsam angenehmes wie spannendes Spielerlebnis zu ermöglichen**. Bei Fragen oder Unklarkeiten einfach im Chat oder auf Teamspeak nachfragen! 
 
 ```diff
 - @Forrie: Text aus Server_Information_Panel an l0ki
@@ -70,7 +71,7 @@ Der Survival Day findet an jedem **ERSTEN Samstag eines Monats in der Zeit von 1
 *  Auch im PVP-Bereich der Karte gilt: **kein Betreten oder Raiden fremder Basen** in dieser Zeit!
 *  **Fahrzeuge** im PVP-Bereich dürfen in dieser Zeit **nicht zerstört, geplündert oder entwendet** werden!
 *  Das Legen von Landminen ist am Survival Day  ebenfalls verboten!
-*  **Roleplay** darf vwie gewohnt** auch in dieser Zeit auf der gesamten Map betrieben werden!
+*  **Roleplay** darf **wie gewohnt** auch in dieser Zeit auf der gesamten Map betrieben werden!
 
 Da in dieser Zeit viele Spieler bei den Militär-Hotspots, Airdrops oder dem PVP-Trader anzutreffen sind, verhaltet Euch bitte umsichtig und freundlich... so wie Ihr es aus dem PVE-Bereich gewohnt seid!
 Lootcycling bzw. Powerlooten ist auch in dieser Zeit komplett verboten!
@@ -87,7 +88,8 @@ Wir wünschen Euch viel Spaß am Survival Day!
 | Taste | Beschreibung |
 | --- | --- |
 | **Pause/Untbr** | Ingame Information Panel: Charakter Stats, Serverinfos & Regeln |
-| **CapsLock** | VoiceChat ein/aus |
+| **CapsLock** | Voice Chat ein/aus |
+| **^** | blendet Schnellzugriffsleiste ein/aus |
 | **K** | blendet Mapmarker ein/aus |
 | **L** | kurz: Licht ein/aus, lang: Nachtsicht ein/aus |
 | **V** | Wechsel 1st/3rd Person |
@@ -96,5 +98,3 @@ Wir wünschen Euch viel Spaß am Survival Day!
 | **Ü** | Schriftgröße Chat verkleinern |
 | **+** | Schriftgröße Chat vergrößern |
 | **.** | Emote Rad |
-
-
