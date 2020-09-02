@@ -23,7 +23,7 @@ Kurz: axtschwingende Bambi-KillerZ wirst Du bei uns nicht finden. Und falls doch
 So sympathisch und erwachsen unsere Community auch ist: ein gewisses Set an Regeln stellt sicher, dass das auch so bleibt. Die meisten Regeln sind selbstverständlich und "logisch", andere auf den ersten Blick nicht ganz so selbsterklärend. Diese betreffen bestimmte mögliche Spielmechaniken und beeinflussen die Dynamik und Performance auf unserem Server. **Oberstes Gebot** ist dabei **für möglichst jeden Einzelnen ein gleichsam angenehmes wie spannendes Spielerlebnis zu ermöglichen**. Bei Fragen oder Unklarkeiten einfach im Chat oder auf Teamspeak nachfragen! 
 
 ```diff
-- @Forrie: Text aus Server_Information_Panel an l0ki
+- Konsolidierung Regeltexte ongoing
 ```
 
 ## Purge Day
