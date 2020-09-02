@@ -1,8 +1,12 @@
-<img src="https://imgur.com/v1bdvar.png" width="400" align="right" style="vertical-align:middle;margin:100px 50px">
-
 ```diff
-- mehr Infos erforderlich
+TEMPORÄRE HINWEISE:
++ Erledigt: alle Grafiken: imgur
++ Artikelstatus: begonnen (5%)
+- FEHLT: INFOS zu Airdrops
+- FEHLT: abschließender REVIEW (@all) und ANPASSUNG gem. Feedback (@l0ki)
 ```
+
+<img src="https://imgur.com/v1bdvar.png" width="400" align="right" style="vertical-align:middle;margin:100px 50px">
 
 # Allgemeine Infos zu Airdrops
 
@@ -19,4 +23,3 @@ Server administrators can configure the frequency of airdrops, the type of loot 
 
 **Mods**
 * **Airdrop-Upgraded** by DiGiaComTech - https://steamcommunity.com/sharedfiles/filedetails/?id=1870524790
-
