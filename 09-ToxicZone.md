@@ -1,8 +1,8 @@
 ```diff
 TEMPORÄRE HINWEISE:
-+ Erledigt: Gliederung, alle Grafiken: imgur
++ Erledigt: tw. Rewording vorhandener Text, Verfassen neuer Texte, Gliederung, alle Grafiken: imgur
 + Artikelstatus: Grundstock da, Erweiterung ausständig (75%)
-- FEHLT: Rewording vorhandener Text, Verfassen neuer Texte, Formatierung (ongoing @l0ki)
+- FEHLT: tw. Rewording vorhandener Text, Verfassen neuer Texte, Formatierung (ongoing @l0ki)
 - ABSCHLUSS: REVIEW (@all) und ANPASSUNG gem. Feedback (@l0ki)
 ```
 
