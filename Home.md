@@ -20,7 +20,7 @@ Die Regeln für das PVP und PVE Gebiet findet Ihr auch unter der Rubrik [**01 Al
 ![](https://i.imgur.com/wQS2zrg.jpg)
 
 * [Steamgruppe](https://steamcommunity.com/profiles/76561198967909657/)
-* Teamspeak 194.26.183.8:9987
+* Teamspeak - 194.26.183.8:9987
 * [Discord](https://discord.gg/Sfzfmut)
 * [Facebook](https://steamcommunity.com/linkfilter/?url=https://www.facebook.com/DreierPasch-Community-109406667126984/)
 
