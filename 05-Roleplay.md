@@ -1,45 +1,44 @@
-<img src="https://imgur.com/f7e1bgH.png" width="400" align="right" style="vertical-align:middle;margin:100px 50px">
-
 ```diff
-- Texte von @Future - vielen Dank!
+TEMPORÄRE HINWEISE:
++ Erledigt: Rewording vorhandener Texte, Verfassen neuer Texte, Gliederung, Formatierung, alle Grafiken: imgur
++ Artikelstatus: Grundstock da, Erweiterung ausständig (65%)
+- FEHLT: erweiterte Texte von @Future - vielen Dank!
+- @Forrie - bitte noch um Beschreibung zum Fight Club Pub & Check Radio Chernarus Text
+- ABSCHLUSS: REVIEW (@all) und ANPASSUNG gem. Feedback (@l0ki)
 ```
 
-# Allgemeine Infos zu Roleplay
+<img src="https://imgur.com/f7e1bgH.png" width="400" align="right" style="vertical-align:middle;margin:100px 50px">
 
-Erklärung Soft-RP, Do's & Don'ts, etc.
+# Allgemeine Infos zu RolePlay
 
-Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet. Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet.
+Wer möchte, kann auf der gesamten Karte im Rahmen der Möglichkeiten RolePlay (RP, Rollenspiel) betreiben. Beachtet aber, dass es sich hier um eine abgeschwächte RP-Variante - dem **Soft-RP** - handelt, die nicht mit z.B. GTA RP zu verwechseln ist! Wer am RolePlay nicht teilnehmen will, kann ingame schreiben oder sagen "Bitte kein RolePlay!", und die Roleplayer werden Euch nicht mehr weiter in die RolePlay-Situation einbinden.
 
-# RP Rollen
+# RP-Rollen
 
-Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet. 
+Es gibt auf DreierPasch vorgefertigte dezidierte Rollen, die Spieler **auf Wunsch übernehmen** können. Nachfolgend die einzelnen Rollen im Überblick - diese werden laufend erweitert. Bei Interesse an der Übernahme einer Rolle setzt Ihr Euch am Besten über Teamspeak mit aktuellen Vertretern Eurer Wunschrolle ins Einvernehmen bzw. mit dem Admin.
 
-## Polizei
+## Serverpolizei
 
-* Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet.
-* Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet.
-* Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet. 
+* Als RolePlay-Autorität fungiert bei uns die Serverpolizei. Diese sorgt für **Sicherheit, Recht und Ordnung** und kontrolliert im Rahmen ihrer Tatigkeit u.a. Serverausweise, Waffen- und/oder Führerscheine. Diese Ausweise sind bei Tradern erhältlich und sollten dementsprechend immer mitgeführt werden. Zusätzlich werden auch stichprobenweise Autos kontrolliert, etwa ob ein Verbandskasten vorhanden ist.
 
-## Medic
+## Taxifahrer
 
-* Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet.
-* Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet.
-* Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet. 
+* Euch steht auf dem Server ein Taxidienst zur Verfügung, wenn ein entsprechend geschulter Fahrer online ist. Dieser Dienst kann von jedem Spieler in Anspruch genommen werden - im Bedarfsfall auch von Nicht-Rolleplayern. Die Taxifahrer sind dabei grundsätzlich in ihren **charakteristischen gelben Buhankas** unterwegs, und dürfen ungeachtet ihres Standortes **ausnahmslos zu keiner Zeit beschossen** werden. In der Regel werden vorab Strecke und der damit verbundene Fahrpreis zwischen dem jeweiligen Fahrer und den Spielern vereinbart, die Fahrtkosten sollten jedoch in einem verhältnismäßig angemessenen Rahmen bleiben. Trinkgeld sieht natürlich jeder Fahrer gern! :-)
 
-## Taxi
+## Sanitäter
 
-* Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet.
-* Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet.
-* Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet. 
+* Für eine schnelle und **kompetente medizinischen (Erst-)Versorgung** sind unsere Sanitäter zur Stelle. Dabei werden nicht selten lebensrettende Maßnahmen in ganz Chernarus lege artis durchgeführt, also sowohl im PVE- wie auch PVP-Gebiet. Ihr könnt die medizinische Hilfe der Sanitäter in Anspruch nehmen oder aber **auch Medikamente** beim Sanitäter selbst erwerden. Solltet Ihr dringend medizinische Hilfe benötigen, fragt einfach im Ingame-Chat oder auf Teamspeak nach einem Sanitäter.
 
-## Radio DJ +Erklärung zu Radios
+## Grill-Oase
 
-* Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet.
-* Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet.
-* Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet. 
+* Hier kann man den einzigartigen Wasserfall bestaunen und zu dessen Füßen in gemütlicher Atmosphäre am Seekaffee oder auf dem **Grillplatz** gemeinsam chillen oder auch am Black Lake angeln.
 
-## ???
+## Fight Club Pub
 
-* Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet.
-* Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet.
-* Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet. 
+* Ein neues Etablissement **eröffnet in Kürze** seine Pforten, der Fight Club Pub! Was Euch dabei genau erwartet, erfahrt Ihr bei Eröffnung!
+
+## Radio Chernarus
+
+* Selbstverständlich verfügen wir auch über einen voll funktionalen Radiosender, wo **musikkundige Disc Jockeys** ihres Amtes walten und die manchmal doch aufs Gemüt schlagende Zombieapokalypse mit den Klängen allerfeinster Musikstücke aus der Zeit *davor* auflockern. Natürlich werden auch immer wieder **Musikwünsche** erfüllt und dadurch wohl auch die eine oder andere versteckte Botschaft übermittelt. Zum Empfang von Radio Chernarus wird lediglich ein intaktes **Funkgerät/Walkie Talkie** benötigt - und vergesst nicht, Euch mit **ausreichend Batterien** einzudecken! :-)
+
+
