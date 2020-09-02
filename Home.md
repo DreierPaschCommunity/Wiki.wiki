@@ -1,6 +1,6 @@
 ```diff
 TEMPORÄRE HINWEISE:
-+ Erledigt: Gliederung & Formatierung, minimales Rewording
++ Erledigt: Gliederung & Formatierung, minimales Rewording, alle Grafiken: imgur
 + Artikelstatus: so gut wie fertig (95%)
 - FEHLT: abschließender REVIEW (@all) und ANPASSUNG gem. Feedback (@l0ki)
 - @all: Bitte um REVIEW & FEEDBACK direkt an l0ki (Teamspeak oder Direktnachricht in Steam bzw. Discord)
@@ -15,11 +15,12 @@ Unser Serverkonzept erlaubt Euch **alle Aspekte von DayZ** zu spielen und zu erl
 
 Hierfür haben wir die Map in genau **zwei Teile** getrennt und eine physische Mauer zur Trennung der Bereiche von Nord nach Süd gebaut. Westlich der Mauer befindet sich der **PVP-Bereich** und der östlich Teil der Karte ist ganz den **PVE-Spielern** gewidmet. Wer möchte kann jederzeit durch die eingerichteten Durchgänge die Bereiche wechseln. An diesen Durchgängen stehen große Schilder mit den Regeln für die jeweiligen Gebiete. 
 
-Die Regeln für das PVP und PVE Gebiet findet Ihr auch unter der Rubrik [**01 Allgemeines**](https://github.com/DreierPaschCommunity/Wiki/wiki/01---Allgemeines#purge-day). Falls Ihr Euch nicht sicher seid, in welchem Bereich Ihr Euch gerade befindet könnt Ihr über den nachstehenden Link unsere [**Servermap**](https://s12.directupload.net/images/200803/4vaa8cy8.png) aufrufen.
+Die Regeln für das PVP und PVE Gebiet findet Ihr auch unter der Rubrik [**01 Allgemeines**](https://github.com/DreierPaschCommunity/Wiki/wiki/01---Allgemeines#purge-day). Falls Ihr Euch nicht sicher seid, in welchem Bereich Ihr Euch gerade befindet könnt Ihr über den nachstehenden Link unsere [**Servermap**](https://i.imgur.com/wQS2zrg.jpg) aufrufen.
 
-![](https://s12.directupload.net/images/200803/4vaa8cy8.png)
+![](https://i.imgur.com/wQS2zrg.jpg)
 
 * [Steamgruppe](https://steamcommunity.com/profiles/76561198967909657/)
+* Teamspeak 194.26.183.8:9987
 * [Discord](https://discord.gg/Sfzfmut)
 * [Facebook](https://steamcommunity.com/linkfilter/?url=https://www.facebook.com/DreierPasch-Community-109406667126984/)
 
