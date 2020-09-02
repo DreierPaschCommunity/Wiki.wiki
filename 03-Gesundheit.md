@@ -69,8 +69,7 @@ Konsumiert man **alkoholische Getränke** wird der Charakter berauscht.
 
 <table border="2"><tr><td><b>WICHTIG VOR SERVER-RESTART</b><br />
 <br />
-Behaltet die Uhrzeit im Auge bzw. die Restart-Benachrichtigungen des Servers! Der Charakter sollte <b>beim Server-Restart nicht ohnmächtig/bewußtlos</b>, und eine <b>Blutmenge von mindestens 3000</b> haben (Blut-Symbol blinkt nicht), <br />
-<b>sonst</b> erwacht der Charakter erst wieder als <b>neuer BAMBI/Freshspawn</b>!</td></tr></table>
+Behaltet die Uhrzeit im Auge bzw. die Restart-Benachrichtigungen des Servers! Der Charakter sollte <b>beim Server-Restart nicht ohnmächtig/bewußtlos</b>, und eine <b>Blutmenge von mindestens 3000</b> haben (Blut-Symbol blinkt nicht), <b>sonst</b> erwacht der Charakter erst wieder als <b>neuer BAMBI/Freshspawn</b>!</td></tr></table>
 
 
 ***
