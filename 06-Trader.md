@@ -1,8 +1,12 @@
-<img src="https://imgur.com/Ebj2tmN.png" width="400" align="right" style="vertical-align:middle;margin:100px 50px">
-
 ```diff
-- Infos erforderlich
+TEMPORÄRE HINWEISE:
++ Erledigt: Gerüst, alle Grafiken: imgur
++ Artikelstatus: begonnen (15%)
+- FEHLT: Übersetzung/Anpassung Modtexte, Verfassen neuer Texte, Gliederung, Formatierung 
+- FEHLT: abschließender REVIEW (@all) und ANPASSUNG gem. Feedback (@l0ki)
 ```
+
+<img src="https://imgur.com/Ebj2tmN.png" width="400" align="right" style="vertical-align:middle;margin:100px 50px">
 
 # Allgemeine Infos zu Trader
 
@@ -31,3 +35,6 @@ The standard Currency is the Ruble Item. You can Buy and Sell Items at the Trade
 
 **Mods**
 * **Trader** by Dr_J0nes - https://steamcommunity.com/sharedfiles/filedetails/?id=1590841260
+
+
+
