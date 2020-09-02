@@ -1,11 +1,11 @@
 ```diff
 TEMPORÄRE HINWEISE:
-+ Erledigt: Einfügen & Rewording Texte, Gliederung & Formatierung, Illustrationsbild rechts oben
-+ Artikelstatus: fast fertig (90%)
-- FRAGE: Nur geparkte, unbesetzte Fahrzeuge dürfen nicht beschädigt werden, oder? Sobald jemand drin sitzt, darf es beschossen werden, richtig?
-- @l0ki: Konsolidierung Regeltexte
-- @all: Ergänzung von Tastaturkommandos direkt an l0ki (Teamspeak oder Direktnachricht in Steam bzw. Discord)
-- FEHLT: abschließender REVIEW (@all) und ANPASSUNG gem. Feedback (@l0ki)
++ Erledigt: Einfügen & Rewording Texte, Gliederung & Formatierung, alle Grafiken: imgur
++ Artikelstatus: fast fertig (95%)
+- FRAGE: Nur geparkte, unbesetzte Fahrzeuge dürfen nicht beschädigt werden, oder? Sobald jemand drin sitzt, darf es beschossen werden?
+- @l0ki/Forrie: Konsolidierung Regeltexte ongoing
+- @all: Bitte um REVIEW & FEEDBACK direkt an l0ki (Teamspeak oder Direktnachricht in Steam bzw. Discord)
+  Ist etwas falsch? Fehlt etwas? Ist etwas besser/klarer formulierbar oder darstellbar?
 ```
 
 <img src="https://imgur.com/hu8UOQ2.png" width="400" align="right" style="vertical-align:middle;margin:100px 50px">
@@ -83,6 +83,16 @@ Wir wünschen Euch viel Spaß am Survival Day!
 
 # Allgemeine Tipps und Tricks
 
+## Maus & Tastatur
+
+* AutoRun mit '+'-Taste auf dem Nummernblock, Mausbewegung beeinflusst dabei Laufrichtung
+* Zum Umsehen linke ALT-Taste gedrückt halten und Maus bewegen
+* Maus-Scrollrad drücken um zu zoomen/den Blick zu fokussieren
+* Bei angelegter Waffe Maus-Scrollrad betätigen zum Visierwechsel Iron Sights/Scope
+* Tasten 'Q' und 'E' drücken, um auf traditionelle Weise zu grüßen ;-)
+* Im Liegen Tasten 'Q' und 'E' drücken, um seitwärts nach links bzw. rechts zu rollen
+* Im Liegen mit gedrückter rechter Maustaste auf den Rücken drehen und linke Maustaste drücken, um zu treten
+
 ## Tastaturkommandos
 
 | Taste | Beschreibung |
@@ -90,11 +100,14 @@ Wir wünschen Euch viel Spaß am Survival Day!
 | **Pause/Untbr** | Ingame Information Panel: Charakter Stats, Serverinfos & Regeln |
 | **CapsLock** | Voice Chat ein/aus |
 | **^** | blendet Schnellzugriffsleiste ein/aus |
+| **C** | kurz: hinhocken, lang: hinlegen |
 | **K** | blendet Mapmarker ein/aus |
 | **L** | kurz: Licht ein/aus, lang: Nachtsicht ein/aus |
 | **V** | Wechsel 1st/3rd Person |
 | **X** | Wechsel Schußmodus Automatik/Halbautomatik |
-| **Z** | Wechseln von Global Chat (blaue Schriftfarbe) in Local Chat (weisse Schriftfarbe) und umgekeht |
-| **Ü** | Schriftgröße Chat verkleinern |
-| **+** | Schriftgröße Chat vergrößern |
+| **Z** | Wechseln von Global Chat (blaue Schriftfarbe) zu Local Chat (weisse Schriftfarbe) und umgekeht |
+| **Ü** | Chat Schriftgröße verkleinern |
+| **+** | Chat Schriftgröße vergrößern |
 | **.** | Emote Rad |
+
+
