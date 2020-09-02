@@ -15,10 +15,10 @@ Bei dieser Zone handelt es sich um einen Bereich, der durch giftige grüne Dämp
 ## Lage
 Die Toxic - Zone findet ihr westlich von Vavilovo. Die Position der Toxic - Zone ist aber auch in der Ingamekarte eingetragen.
 
-## Schutz <img src="https://imgur.com/wF0kY03.png" width="400" align="right" style="vertical-align:middle;margin:100px 50px">
+## Schutz
 Diese Zone sollte nur mit einem kompletten Schutzanzug betreten werden. Aber auch ein längerer Aufenthalt mit einem Schutzanzug in dieser Zone ist nicht ratsam! Auch die Anzüge sind nicht resistent gegen die giftigen Dämpfe. Die Teile für die Anzüge findet ihr sehr selten auf der Karte vorzugsweise in Militärbereichen und den Gebäuden wo auch Medical - Items zu finden sind. Solltet Ihr anfangen krank zu werden sind Toxic Sticks die letzte Rettung. Leider sind auch diese äußerst selten zu finden!
 
-## Loot
+## Loot <img src="https://imgur.com/wF0kY03.png" width="400" align="right" style="vertical-align:middle;margin:100px 50px">
 Als Lohn für die Mühe spawnen in der Toxic - Zone regelmäßig Kisten mit wertvollen Items
 wie z:B. M4A1_MulticamBlack, MK17, PKM und M249 welche ihr nur dort bekommt.
 Aber Vorsicht! rund um die Toxic - Zone wurden verstärkt auch Wolfsrudel gesichtet.
@@ -32,4 +32,3 @@ Aber Vorsicht! rund um die Toxic - Zone wurden verstärkt auch Wolfsrudel gesich
 
 **Mods**
 * **ToxicZone** by TheDmitri - https://steamcommunity.com/sharedfiles/filedetails/?id=1752669393
-
