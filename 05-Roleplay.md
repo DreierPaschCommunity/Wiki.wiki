@@ -2,7 +2,7 @@
 TEMPORÄRE HINWEISE:
 + Erledigt: Rewording vorhandener Texte, Verfassen neuer Texte, Gliederung, Formatierung, alle Grafiken: imgur
 + Artikelstatus: Grundstock da, Erweiterung ausständig (65%)
-- FEHLT: erweiterte Texte von @Future - vielen Dank!
+- FEHLT: Texte von @Future
 - FEHLT: INFOS zu verwendeten MODS
 - @Forrie - bitte noch um Beschreibung zum Fight Club Pub & Check Radio Chernarus Text
 - ABSCHLUSS: REVIEW (@all) und ANPASSUNG gem. Feedback (@l0ki)
@@ -28,7 +28,7 @@ Es gibt auf DreierPasch vorgefertigte dezidierte Rollen, die Spieler **auf Wunsc
 
 ## Sanitäter
 
-* Für eine schnelle und **kompetente medizinischen (Erst-)Versorgung** sind unsere Sanitäter zur Stelle. Dabei werden nicht selten lebensrettende Maßnahmen in ganz Chernarus lege artis durchgeführt, also sowohl im PVE- wie auch PVP-Gebiet. Ihr könnt die medizinische Hilfe der Sanitäter in Anspruch nehmen oder aber **auch Medikamente** beim Sanitäter selbst erwerden. Solltet Ihr dringend medizinische Hilfe benötigen, fragt einfach im Ingame-Chat oder auf Teamspeak nach einem Sanitäter.
+* Für eine schnelle und **kompetente medizinischen (Erst-)Versorgung** sind unsere Sanitäter zur Stelle. Dabei werden nicht selten lebensrettende Maßnahmen in ganz Chernarus lege artis durchgeführt, also sowohl im PVE- wie auch PVP-Gebiet. Ihr könnt die medizinische Hilfe der Sanitäter in Anspruch nehmen oder aber **auch Medikamente** beim Sanitäter selbst erwerben. Solltet Ihr dringend medizinische Hilfe benötigen, fragt einfach im Ingame-Chat oder auf Teamspeak nach einem Sanitäter.
 
 ## Grill-Oase
 
