@@ -1,7 +1,7 @@
 ```diff
 TEMPORÄRE HINWEISE:
 + Erledigt: tw. Rewording vorhandener Texte, Verfassen neuer Texte, Gliederung, Formatierung, alle Grafiken: imgur
-+ Artikelstatus: fast fertig (90%)
++ Artikelstatus: so gut wie fertig (95%)
 - @Forrie - bitte um genauere Infos zu den Lifetimes (45d, 2d, ??d (weitere?), ev. Abbildung in Tabelle)
 - @all: Bitte um REVIEW & FEEDBACK direkt an l0ki (Teamspeak oder Direktnachricht in Steam bzw. Discord)
   Ist etwas falsch? Fehlt etwas? Ist etwas besser/klarer formulierbar oder darstellbar?
