@@ -11,23 +11,13 @@ TEMPORÄRE HINWEISE:
 <img src="https://imgur.com/hu8UOQ2.png" width="400" align="right" style="vertical-align:middle;margin:100px 50px">
 
 <table border="1"><tr><td><b>Inhalt</b><br />
-<a href="https://github.com/DreierPaschCommunity/Wiki/wiki/01---Allgemeines/%C3%9Cber-dieses-wiki" target="_blank">Über dieses Wiki</a><br />
-<a href="#Über-dieses-wiki" target="_blank">Über dieses Wiki</a><br />
-<a href="#allgemeine-serverregeln" target="_self">Allgemeine Serverregeln</a><br />
-<a href="#purge-day" target="_blank">Purge Day</a><br />
-&nbsp;&nbsp;&nbsp;<a href="#survival-day" target="_blank">Survival Day</a><br />
-<a href="#allgemeine-tipps-und-tricks" target="_blank">Allgemeine Tipps und Tricks</a><br />
-&nbsp;&nbsp;&nbsp;<a href="#maus--tastatur" target="_blank">Maus & Tastatur</a><br />
-&nbsp;&nbsp;&nbsp;<a href="#tastaturkommandos" target="_blank">Tastaturkommandos</a></td></tr></table>
-
-**Inhalt**<br />
-[Über dieses Wiki](https://github.com/DreierPaschCommunity/Wiki/wiki/01---Allgemeines/%C3%9Cber-dieses-wiki)<br />
-[Allgemeine Serverregeln](https://pages.github.com/)<br />
-&nbsp;&nbsp;&nbsp;[Purge Day](https://pages.github.com/)<br />
-&nbsp;&nbsp;&nbsp;[Survival Day](https://pages.github.com/)<br />
-[Allgemeine Tipps und Tricks](https://pages.github.com/)<br />
-&nbsp;&nbsp;&nbsp;[Maus & Tastatur](https://pages.github.com/)<br />
-&nbsp;&nbsp;&nbsp;[Tastaturkommandos](https://pages.github.com/)
+<a href="#Über-dieses-wiki">Über dieses Wiki</a><br />
+<a href="#allgemeine-serverregeln">Allgemeine Serverregeln</a><br />
+<a href="#purge-day">Purge Day</a><br />
+&nbsp;&nbsp;&nbsp;<a href="#survival-day">Survival Day</a><br />
+<a href="#allgemeine-tipps-und-tricks">Allgemeine Tipps und Tricks</a><br />
+&nbsp;&nbsp;&nbsp;<a href="#maus--tastatur">Maus & Tastatur</a><br />
+&nbsp;&nbsp;&nbsp;<a href="#tastaturkommandos">Tastaturkommandos</a></td></tr></table>
 
 # Über dieses Wiki
 
