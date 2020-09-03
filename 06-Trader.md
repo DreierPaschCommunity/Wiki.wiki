@@ -6,35 +6,81 @@ TEMPORÄRE HINWEISE:
 - FEHLT: abschließender REVIEW (@all) und ANPASSUNG gem. Feedback (@l0ki)
 ```
 
-<img src="https://imgur.com/Ebj2tmN.png" width="400" align="right" style="vertical-align:middle;margin:100px 50px">
+<img src="https://imgur.com/Ebj2tmN.png" width="300" align="right" style="vertical-align:middle;margin:100px 50px">
+
+<table border="0"><tr><td><b>Inhalt</b><br />
+<a href="#allgemeine-infos-zu-trader">Allgemeine Infos zu Trader</a><br />
+&nbsp;&nbsp;&nbsp;<a href="#safezones">Safezones</a><br />
+<a href="#handelssystem">Handelssystem</a><br />
+&nbsp;&nbsp;&nbsp;<a href="#tradercities">Tradercities</a><br />
+&nbsp;&nbsp;&nbsp;<a href="#trader-npcs">Trader NPCs</a><br />
+<a href="#mods">Mods</a></td></tr></table>
 
 # Allgemeine Infos zu Trader
 
-The standard Currency is the Ruble Item. You can Buy and Sell Items at the Tradercitys or just relax at the Safezones. The standard Tradercity-Locations are at Green-Mountain and Kumyrna. Serverowners can configure the Tradercitys, Safezones and Items. So you can build your own Tradercitys easily! If the Serverowner does'nt add the Currency Item to his Loottable, the Currencys will not spawn as Loot in the Game. Only by selling Items to the Traders.
+Trader kaufen und verkaufen unterschiedlichste Dinge und bieten nicht selten die Sicherheit einer Safezone oder komfortable Infrastruktur wie etwa ein Feuerfass, an dem man sich wärmen, oder schnell ein Stück Fleisch braten kann. Das macht die Trader grundsätzlich zu **beliebten Spielertreffpunkten**, an dem auch nicht selten RP stattfindet.
 
-## Tradercities
-
-* Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet.
-* Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet.
-* Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet. 
 
 ## Safezones
 
-* Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet.
-* Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet.
-* Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet. 
+Safezones bieten, wie der Name schon sagt Sicherheit: vor allem vor Verletzungen aufgrund von Fremdeinwirkung - also durch Infizierten, Tieren und unfreundlich gesinnten Mitspielern. 
 
-## AI Trader & Trading System <img src="https://imgur.com/wqvp87k.png" width="400" align="right" style="vertical-align:middle;margin:100px 50px">
+* Es ist innerhalb einer solchen Zone bspw. unmöglich eine Waffe abzufeuern, oder von außerhalb einen Spieler zu verletzen. 
+* Bewegt man sich aus einer Safezone, ist man noch für etwa 30 Sekunden geschützt. 
+* Bitte beachtet, dass es zu jeder Zeit untersagt ist, in der Nähe eines Traders auf der Lauer zu liegen, um Spieler anzugreifen (zu campen).
 
-* Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet.
-* Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet.
-* Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet. 
+
+# Handelssystem<img src="https://imgur.com/wqvp87k.png" width="300" align="right" style="vertical-align:middle;margin:100px 50px">
+
+Das Handelssystem ist recht einfach: sprecht einen Trader-NPC an und ein **Handelsfenster** zum Kaufen ("Buy") und Verkaufen ("Sell") von Gegenständen des eigenen Inventars oder direkt aus der Hand. 
+
+* Die Standardwährung ist "**Mark**". 
+* Beachtet, dass nicht jeder Händler jeden Gegenstand kauft oder verkauft. Es gibt Händler, die durchaus mit mehreren **Gegenstandskategorien** handeln. Dazu am besten unter der Händlernamenszeile links oben im Handelsfenster die Pfeiltasten der rot gefärbten Gegenstandskategorie durchklicken.
+* Beachtet auch, dass Ihr während eines **Einkaufs** möglichst über freie Inventarplätze verfügt, sonst landet der eingekaufte Gegenstand auf dem Boden.
+* Beim **Verkauf** wird bei mehreren gleichen Gegenständen im Inventar zuerst der Gegenstand verkauft, der in der Hand gehalten wird.
+
+
+## Tradercities
+
+**PVE Trader**
+* Location: **Kumyrna**
+* Handelt mit: den meisten **zivilen** Gütern
+* Safezone: ja
+
+**PVP Trader**
+* Location: **Plotina Tishina**
+* Handelt mit: den meisten **zivilen und militärischen** Gütern
+* Safezone: ja
+
+
+## Trader NPCs
+
+**Car & Furniture Trader**
+* Location: **Airstrip Krasnostav**
+* Handelt mit: **Fahrzeugen und Einrichtungsgegenständen**
+* Safezone: ja
+
+**Medic Center**
+* Location: Novy Sobor
+* Handelt mit: **medizinischen** Gütern
+* Safezone:  ja
+
+**Grill Oase**
+* Location: Grubyeskaly
+* Handelt mit: **Nahrung?**
+* Safezone: ?
+
+**Motortechnik**
+* Location: Orlovets
+* Handelt mit: **Fahrzeugersatzteilen?**
+* Safezone: ?
 
 
 ***
 
-**Mods**
+#### Mods
 * **Trader** by Dr_J0nes - https://steamcommunity.com/sharedfiles/filedetails/?id=1590841260
+
 
 
 
