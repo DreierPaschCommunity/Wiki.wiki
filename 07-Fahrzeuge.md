@@ -1,5 +1,5 @@
 ```diff
-TEMPORÄRE HINWEISE:
+TEMPORÄRER HINWEIS:
 + Erledigt: Gerüst, alle Grafiken: imgur
 + Artikelstatus: bis Feedback kommt vorerst fertig (50%)
 - FEHLT: INFOS und SCREENSHOTS zu einzelnen Fahrzeugen
