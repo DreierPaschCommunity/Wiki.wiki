@@ -13,7 +13,7 @@ TEMPORÄRER HINWEIS:
 <table border="1"><tr><td><b>Inhalt</b><br />
 <a href="#Über-dieses-wiki">Über dieses Wiki</a><br />
 <a href="#allgemeine-serverregeln">Allgemeine Serverregeln</a><br />
-<a href="#purge-day">Purge Day</a><br />
+&nbsp;&nbsp;&nbsp;<a href="#purge-day">Purge Day</a><br />
 &nbsp;&nbsp;&nbsp;<a href="#survival-day">Survival Day</a><br />
 <a href="#allgemeine-tipps-und-tricks">Allgemeine Tipps und Tricks</a><br />
 &nbsp;&nbsp;&nbsp;<a href="#maus--tastatur">Maus & Tastatur</a><br />
