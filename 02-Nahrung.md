@@ -8,6 +8,19 @@ TEMPORÄRE HINWEISE:
 
 <img src="https://imgur.com/r7wIeMQ.png" width="400" align="right" style="vertical-align:middle;margin:100px 50px">
 
+<table border="1"><tr><td><b>Inhalt</b><br />
+<a href="#nahrungsmittel">Nahrungsmittel</a><br />
+&nbsp;&nbsp;&nbsp;<a href="#gartenbau">Gartenbau</a><br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="#obst--und-gemüsearten">Obst- und Gemüsearten</a><br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="#anbau-von-gemüse">Anbau von Gemüse</a><br />
+&nbsp;&nbsp;&nbsp;<a href="#jagd">Jagd</a><br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="#tierarten">Tierarten</a><br />
+&nbsp;&nbsp;&nbsp;<a href="#fischenangeln">Fischen/Angeln</a><br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="#fischarten">Fischarten</a><br />
+<a href="#verderblichkeit">Verderblichkeit</a><br />
+&nbsp;&nbsp;&nbsp;<a href="#haltbarmachung-von-nahrung">Haltbarmachung von Nahrung</a><br />
+<a href="#mods">Mods</a></td></tr></table>
+
 Nahrung ist ein fundamentaler Bestandteil des Überlebens. Nachdem die Infektion schon seit einigen Jahren wütet, ist **industriell hergestellte Nahrung selten** geworden und daher muss **regelmäßig gesammelt, gejagt, gefischt und/oder Gartenbau betrieben** werden. 
 
 # Nahrungsmittel
@@ -61,7 +74,7 @@ Gefischt werden kann mithilfe von **Angelruten** (Vanilla/Camo Angelrute, gecraf
 * Im Spielerinventar **verdirbt Nahrung nicht solange dieser offline** ist. Das trifft jedoch nicht auf Nahrung zu, die in stationären Behältern wie Zelte, Spinde udgl. aufbewahrt wird.
 * "Getrocknetes" Fleisch kann gekocht werden, um es noch zu retten - wird es gebraten, verbrennt es.
 
-# Haltbarmachung von Nahrung
+## Haltbarmachung von Nahrung
 mit Salzkristallen (crystals) oder **Salz** Packungen (Pack).
 
 * Fülle einen Topf vollständig (100%) mit Wasser.
@@ -72,6 +85,6 @@ Im Zuge dessen verliert das Salz im Zuge dessen abhänging von der Menge an hinz
 
 ***
 
-**Mods**
+#### Mods
 * **PerishableFood** by Lucian - https://steamcommunity.com/sharedfiles/filedetails/?id=2001339014
 * **Zeroy-FishingZ** by ZeRoY - https://steamcommunity.com/sharedfiles/filedetails/?id=1850623448
