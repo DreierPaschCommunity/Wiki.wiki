@@ -19,12 +19,10 @@ Die Regeln für das PVP und PVE Gebiet findet Ihr auch unter der Rubrik [**01 Al
 
 ![](https://i.imgur.com/wQS2zrg.jpg)
 
-Für Fragen, Mitspielersuche oder Anregungen steht Euch unser Dreierpasch-Teamspeak (IP 194.26.183.8:9987) mit aktiven Admins und Supportern zur Verfügung.
+Für **Fragen, Mitspielersuche oder Anregungen** steht Euch unser Dreierpasch-Teamspeak (IP 194.26.183.8:9987) mit aktiven Admins und Supportern zur Verfügung.
 Aktuelle Informationen zum Server, Veranstaltungen oder Fragen und Anregungen findet Ihr in unserer Steamgruppe [DreierPasch Community](https://steamcommunity.com/profiles/76561198967909657/) bzw. auf [Discord](https://discord.gg/Sfzfmut): https://discord.me/dreierpasch 
 
-Wir wünschen Euch viel Spaß auf unserem Server!
-
-***
+## Wir wünschen Euch viel Spaß auf unserem Server!
 
 * [Steamgruppe](https://steamcommunity.com/profiles/76561198967909657/)
 * Teamspeak - 194.26.183.8:9987
