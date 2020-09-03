@@ -1,5 +1,5 @@
 ```diff
-TEMPORÄRE HINWEISE:
+TEMPORÄRER HINWEIS:
 + Erledigt: Übersetzung Modtexte, Verfassen neuer Texte, Gliederung, Formatierung, alle Grafiken: imgur
 + Artikelstatus: so gut wie fertig (95%)
 - @all: Bitte um REVIEW & FEEDBACK direkt an l0ki (Teamspeak oder Direktnachricht in Steam bzw. Discord)
