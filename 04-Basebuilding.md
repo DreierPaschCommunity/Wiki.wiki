@@ -2,8 +2,9 @@
 TEMPORÄRE HINWEISE:
 + Erledigt: tw. Rewording vorhandener Texte, Verfassen neuer Texte, Gliederung, Formatierung, alle Grafiken: imgur
 + Artikelstatus: fast fertig (90%)
-- @Forrie - bitte um genauere Infos zu den Lifetimes (2d, 45d, ??d, ev. table?)
-- FEHLT: abschließender REVIEW (@all) und ANPASSUNG gem. Feedback (@l0ki)
+- @Forrie - bitte um genauere Infos zu den Lifetimes (45d, 2d, ??d (weitere?), ev. Abbildung in Tabelle)
+- @all: Bitte um REVIEW & FEEDBACK direkt an l0ki (Teamspeak oder Direktnachricht in Steam bzw. Discord)
+  Ist etwas falsch? Fehlt etwas? Ist etwas besser/klarer formulierbar oder darstellbar?
 ```
 
 <img src="https://imgur.com/j5G69gF.png" width="400" align="right" style="vertical-align:middle;margin:100px 50px">
