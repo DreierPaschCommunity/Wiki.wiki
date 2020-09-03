@@ -2,7 +2,7 @@
 TEMPORÄRE HINWEISE:
 + Erledigt: Anpassung Modtexte, Verfassen Basistexte, Gliederung, Formatierung, alle Grafiken: imgur
 + Artikelstatus: bis Feedback kommt vorerst fertig (95%)
-- @all: Bitte um REVIEW & FEEDBACK direkt an l0ki (Teamspeak oder Direktnachricht in Steam bzw. Discord)
+- @all: Bitte um REVIEW, INFOS & FEEDBACK direkt an l0ki (Teamspeak oder Direktnachricht in Steam bzw. Discord)
   Ist etwas falsch? Fehlt etwas? Ist etwas besser/klarer formulierbar oder darstellbar?
 ```
 
