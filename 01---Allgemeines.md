@@ -10,7 +10,7 @@ TEMPORÄRER HINWEIS:
 
 <img src="https://imgur.com/hu8UOQ2.png" width="300" align="right" style="vertical-align:middle;margin:100px 50px">
 
-<table border="1"><tr><td><b>Inhalt</b><br />
+<table border="0"><tr><td><b>Inhalt</b><br />
 <a href="#Über-dieses-wiki">Über dieses Wiki</a><br />
 <a href="#allgemeine-serverregeln">Allgemeine Serverregeln</a><br />
 &nbsp;&nbsp;&nbsp;<a href="#purge-day">Purge Day</a><br />
