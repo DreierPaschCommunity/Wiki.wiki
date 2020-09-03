@@ -10,6 +10,24 @@ TEMPORÄRE HINWEISE:
 
 <img src="https://imgur.com/hu8UOQ2.png" width="400" align="right" style="vertical-align:middle;margin:100px 50px">
 
+<table border="1"><tr><td><b>Inhalt</b><br />
+<a href="https://github.com/DreierPaschCommunity/Wiki/wiki/01---Allgemeines/%C3%9Cber-dieses-wiki" target="_blank">Über dieses Wiki</a><br />
+<a href="https://pages.github.com/" target="_self">Allgemeine Serverregeln</a><br />
+<a href="https://pages.github.com/" target="_blank">Purge Day</a><br />
+&nbsp;&nbsp;&nbsp;<a href="https://pages.github.com/" target="_blank">Survival Day</a><br />
+<a href="https://pages.github.com/" target="_blank">Allgemeine Tipps und Tricks</a><br />
+&nbsp;&nbsp;&nbsp;<a href="https://pages.github.com/" target="_blank">Maus & Tastatur</a><br />
+&nbsp;&nbsp;&nbsp;<a href="https://pages.github.com/" target="_blank">Tastaturkommandos</a></td></tr></table>
+
+**Inhalt**<br />
+[Über dieses Wiki](https://github.com/DreierPaschCommunity/Wiki/wiki/01---Allgemeines/%C3%9Cber-dieses-wiki)<br />
+[Allgemeine Serverregeln](https://pages.github.com/)<br />
+&nbsp;&nbsp;&nbsp;[Purge Day](https://pages.github.com/)<br />
+&nbsp;&nbsp;&nbsp;[Survival Day](https://pages.github.com/)<br />
+[Allgemeine Tipps und Tricks](https://pages.github.com/)<br />
+&nbsp;&nbsp;&nbsp;[Maus & Tastatur](https://pages.github.com/)<br />
+&nbsp;&nbsp;&nbsp;[Tastaturkommandos](https://pages.github.com/)
+
 # Über dieses Wiki
 
 Dieses Wiki dient primär als **serverspezifische Dokumentation der Regeln, Einstellungen und Mods der DreierPasch DayZ Standalone Server** und als Hilfsmittel und Nachschlagewerk **für Spieler wie Mods der Community**. 
@@ -17,6 +35,8 @@ Dieses Wiki dient primär als **serverspezifische Dokumentation der Regeln, Eins
 * Das Wiki befindet sich aktuell (September 2020) in Erstellung/Überarbeitung und wird laufend erweitert.
 
 # Allgemeine Serverregeln
+
+> "The Regels sind the Regels." - Marc Terenzi, RTL Dschungelkönig & Stripper
 
 Kurz: axtschwingende Bambi-KillerZ wirst Du bei uns nicht finden. Und falls doch, dann nur für eine recht begrenzte Zeit. ;-)
 
