@@ -1,10 +1,11 @@
 ```diff
 TEMPORÄRE HINWEISE:
-+ Erledigt: Gerüst, alle Grafiken: imgur
-+ Artikelstatus: begonnen (15%)
-- FEHLT: Übersetzung/Anpassung Modtexte, Verfassen neuer Texte, Gliederung, Formatierung 
-- FEHLT: abschließender REVIEW (@all) und ANPASSUNG gem. Feedback (@l0ki)
++ Erledigt: Anpassung Modtexte, Verfassen Basistexte, Gliederung, Formatierung, alle Grafiken: imgur
++ Artikelstatus: bis Feedback kommt vorerst fertig(95%)
+- @all: Bitte um REVIEW & FEEDBACK direkt an l0ki (Teamspeak oder Direktnachricht in Steam bzw. Discord)
+  Ist etwas falsch? Fehlt etwas? Ist etwas besser/klarer formulierbar oder darstellbar?
 ```
+
 
 <img src="https://imgur.com/Ebj2tmN.png" width="300" align="right" style="vertical-align:middle;margin:100px 50px">
 
