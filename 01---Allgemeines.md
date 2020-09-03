@@ -14,9 +14,9 @@ TEMPORÄRER HINWEIS:
 <a href="#Über-dieses-wiki">Über dieses Wiki</a><br />
 <a href="#allgemeine-serverregeln">Allgemeine Serverregeln</a><br />
 <a href="https://github.com/DreierPaschCommunity/Wiki/wiki/04-Basebuilding#basebauregeln">Basebauregeln</a><br />
-<a href="#pve-regeln">PVE Regeln</a><br />
+<a href="#pve-regeln-">PVE Regeln</a><br />
 &nbsp;&nbsp;&nbsp;<a href="#purge-day">Purge Day</a><br />
-<a href="#pvp-regeln">PVP Regeln</a><br />
+<a href="#pvp-regeln-">PVP Regeln</a><br />
 &nbsp;&nbsp;&nbsp;<a href="#survival-day">Survival Day</a><br />
 <a href="#allgemeine-tipps-und-tricks">Allgemeine Tipps und Tricks</a><br />
 &nbsp;&nbsp;&nbsp;<a href="#maus--tastatur">Maus & Tastatur</a><br />
@@ -27,7 +27,7 @@ TEMPORÄRER HINWEIS:
 
 Dieses Wiki dient primär als **serverspezifische Dokumentation der Regeln, Einstellungen und Mods der DreierPasch DayZ Standalone Server** sowie als Hilfsmittel und Nachschlagewerk **für unsere Community**. 
 * Allgemeine Infos und Spielmechaniken der ursprünglichen unmodifizierten DayZ Standalone ("Vanilla") werden größtenteils vorausgesetzt und können im Bedarfsfall gegoogelt oder bspw. bei [Gamepedia Wiki](https://dayz.gamepedia.com) nachgelesen werden.
-* **Einige der im DayZ Spiel implementierten und hier beschriebenen Spielmechaniken stellen extrem vereinfachte und oft schlichtweg realitätsferne, sogar lebensgefährliche Sachverhalte dar und es sei hiermit ausdrücklich davon abgeraten, diese so oder so ähnlich im *echten Leben* nachzumachen! Es ist genau das: ein Spiel, also esst bitte keine rohen Kartoffeln oder kuriert Cholera mit Kohletabletten. ;-)** 
+* **Einige der im DayZ Spiel implementierten und hier beschriebenen Spielmechaniken stellen extrem vereinfachte, realitätsferne, schlichtweg fiktive oder sogar lebensgefährliche Sachverhalte dar und es sei hiermit ausdrücklich davon abgeraten, diese so oder so ähnlich im *echten Leben* nachzumachen!**  Es ist genau das: ein Spiel, also esst bitte keine rohen Kartoffeln oder versucht bspw. nicht Cholera mit Kohletabletten zu kurieren. ;-)
 * Das Wiki befindet sich aktuell (September 2020) in Erstellung/Überarbeitung und wird laufend erweitert.
 
 # Allgemeine Serverregeln
@@ -62,9 +62,7 @@ Nur weil eine Regel hier nicht angeführt ist, heißt das nicht, dass es grunds�
 
 # PVE Regeln <img src="https://i.imgur.com/W9PxZTc.jpg" width="300" align="right" style="vertical-align:middle;margin:100px 50px">
 
-Karte PVE-Bereich: https://i.imgur.com/W9PxZTc.jpg
-
-Das PVE Gebiet ist **rechts bzw. östlich der Mauer**
+Das [PVE Gebiet](https://i.imgur.com/W9PxZTc.jpg) ist **rechts bzw. östlich der Mauer**
 
 * in diesem Gebiet dürfen andere Spieler nicht **absichtlich verletzt oder getötet** werden
 * das Legen **Bärenfallen oder Landminen** ist im PVE Gebiet verboten
@@ -92,9 +90,7 @@ Wir wünschen Euch viel Spaß am Survival Day!
 
 # PVP Regeln <img src="https://imgur.com/iSmrgWW.jpg" width="300" align="right" style="vertical-align:middle;margin:100px 50px">
 
-Karte PVP-Bereich: https://imgur.com/iSmrgWW.jpg
-
-Das PVP Gebiet ist **links bzw. westlich der Mauer**
+Das [PVP Gebiet](https://imgur.com/iSmrgWW.jpg) ist **links bzw. westlich der Mauer**
 
 * **nur in diesem Gebiet** darf PVP betrieben werden!
 * Ausnahme: alle **RP-Fahrzeuge**, wie z.B. Spielertaxis, Polizeiautos oder Sanitäterfahrzeuge. Diese dürfen auch im PVP-Bereich **weder überfallen, beschossen noch deren RP-Insassen verletzt** werden!
@@ -112,8 +108,8 @@ Dabei ist es egal, ob diese sich in einer Safe Zone befinden oder nicht.
 Für etwas Abwechslung mit Spannung und Adrenalin sorgen unsere regelmäßigen Purge Days.
 
 PurgeDay ist an jedem **ZWEITEN und LETZTEN Samstag im Monat in der Zeit von 16.00 Uhr bis 24.00 Uhr**. In dieser Zeit gelten ausnahmslos folgende Regeln für den gesamten Server:
-* auf der gesamten Map ist in dieser Zeit PVP erlaubt!
-* Baseraiden ist auf der gesamten Map erlaubt jedoch mit
+* auf der **gesamten Map ist in dieser Zeit PVP erlaubt**!
+* **Baseraiden** ist auf der gesamten Map erlaubt jedoch mit
 
 folgenden **Einschränkungen**:
 
@@ -149,13 +145,13 @@ Oder unsere Steamgruppe [DreierPasch Community](https://steamcommunity.com/profi
 
 ## Maus & Tastatur
 
-* AutoRun mit '+'-Taste auf dem Nummernblock, Mausbewegung beeinflusst dabei Laufrichtung
-* Zum Umsehen linke ALT-Taste gedrückt halten und Maus bewegen
-* Maus-Scrollrad drücken um zu zoomen/den Blick zu fokussieren
-* Bei angelegter Waffe Maus-Scrollrad betätigen zum Visierwechsel Iron Sights/Scope
-* Tasten 'Q' und 'E' drücken, um auf traditionelle Weise zu grüßen ;-)
-* Im Liegen Tasten 'Q' und 'E' drücken, um seitwärts nach links bzw. rechts zu rollen
-* Im Liegen mit gedrückter rechter Maustaste auf den Rücken drehen und linke Maustaste drücken, um zu treten
+* **AutoRun** mit '+'-Taste auf dem Nummernblock, Mausbewegung beeinflusst dabei Laufrichtung
+* Zum **Umsehen** linke ALT-Taste gedrückt halten und Maus bewegen
+* Maus-Scrollrad drücken um zu **zoomen**/den Blick zu fokussieren
+* Bei angelegter Waffe Maus-Scrollrad betätigen zum **Visierwechsel** Iron Sights/Scope
+* Im Stehen Tasten 'Q' und 'E' drücken, um auf traditionelle Weise zu **grüßen** ;-)
+* Im Liegen Tasten 'Q' und 'E' drücken, um seitwärts nach links bzw. rechts zu **rollen**
+* Im Liegen mit gedrückter rechter Maustaste auf den Rücken drehen und linke Maustaste drücken, um zu **treten**
 
 ## Tastaturkommandos
 
