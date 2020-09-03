@@ -13,16 +13,21 @@ TEMPORÄRER HINWEIS:
 <table border="0"><tr><td><b>Inhalt</b><br />
 <a href="#Über-dieses-wiki">Über dieses Wiki</a><br />
 <a href="#allgemeine-serverregeln">Allgemeine Serverregeln</a><br />
+<a href="https://github.com/DreierPaschCommunity/Wiki/wiki/04-Basebuilding#basebauregeln">Basebauregeln</a><br />
+<a href="#pve-regeln">PVE Regeln</a><br />
 &nbsp;&nbsp;&nbsp;<a href="#purge-day">Purge Day</a><br />
+<a href="#pvp-regeln">PVP Regeln</a><br />
 &nbsp;&nbsp;&nbsp;<a href="#survival-day">Survival Day</a><br />
 <a href="#allgemeine-tipps-und-tricks">Allgemeine Tipps und Tricks</a><br />
 &nbsp;&nbsp;&nbsp;<a href="#maus--tastatur">Maus & Tastatur</a><br />
 &nbsp;&nbsp;&nbsp;<a href="#tastaturkommandos">Tastaturkommandos</a></td></tr></table>
 
+
 # Über dieses Wiki
 
 Dieses Wiki dient primär als **serverspezifische Dokumentation der Regeln, Einstellungen und Mods der DreierPasch DayZ Standalone Server** sowie als Hilfsmittel und Nachschlagewerk **für unsere Community**. 
 * Allgemeine Infos und Spielmechaniken der ursprünglichen unmodifizierten DayZ Standalone ("Vanilla") werden größtenteils vorausgesetzt und können im Bedarfsfall gegoogelt oder bspw. bei [Gamepedia Wiki](https://dayz.gamepedia.com) nachgelesen werden.
+* **Einige der im DayZ Spiel implementierten und hier beschriebenen Spielmechaniken stellen extrem vereinfachte und oft schlichtweg realitätsferne, sogar lebensgefährliche Sachverhalte dar und es sei hiermit ausdrücklich davon abgeraten, diese so oder so ähnlich im *echten Leben* nachzumachen! Es ist genau das: ein Spiel, also esst bitte keine rohen Kartoffeln oder kuriert Cholera mit Kohletabletten. ;-)** 
 * Das Wiki befindet sich aktuell (September 2020) in Erstellung/Überarbeitung und wird laufend erweitert.
 
 # Allgemeine Serverregeln
@@ -36,6 +41,71 @@ So sympathisch und erwachsen unsere Community auch ist: ein gewisses Set an Rege
 ```diff
 - Konsolidierung Regeltexte ongoing
 ```
+
+Ausnahmslos gilt:
+
+* Verhaltet Euch bitte **respektvoll gegenüber anderen Spielern**
+* Spielt **fair**
+* **Keine Beleidigungen, Rassismus oder Mobbing**
+* **Kein Streamsnipen, Cheaten oder Glitchen**
+* **Kein Lootcycling oder Powerlooten**, also kein wiederholtes Ausräumen von Lootplätzen
+* **Kein Multi-Accounting** also das Nutzen mehrerer Spielkonten um Regelungen zu umgehen oder sich Vorteile zu verschaffen
+* **Kein Camping** der Übergänge zu den PVP/PVE Zonen und der Savezone des PVP Traders! "Campen" bedeutet sich für längere Zeit dort aufzuhalten (wer länger als 10 Minuten einen Ausgang/Eingang becampt wird verwarnt).
+
+<table border="2"><tr><td><b>WICHTIG!</b><br />
+Nur weil eine Regel hier nicht angeführt ist, heißt das nicht, dass es grundsätzlich erlaubt ist! <b>FairPlay zu jeder Zeit und andere Spieler so behandeln, wie man auch selbst behandelt werden möchte.</b> Benutzt bitte gesunden Menschenverstand!</b></td></tr></table>
+
+# Basebauregeln
+
+* siehe Rubrik [**Basebuilding**](https://github.com/DreierPaschCommunity/Wiki/wiki/04-Basebuilding#basebauregeln)
+
+
+# PVE Regeln <img src="https://i.imgur.com/W9PxZTc.jpg" width="300" align="right" style="vertical-align:middle;margin:100px 50px">
+
+Karte PVE-Bereich: https://i.imgur.com/W9PxZTc.jpg
+
+Das PVE Gebiet ist **rechts bzw. östlich der Mauer**
+
+* in diesem Gebiet dürfen andere Spieler nicht **absichtlich verletzt oder getötet** werden
+* das Legen **Bärenfallen oder Landminen** ist im PVE Gebiet verboten
+* das Plündern oder **Betreten fremder Basen oder Zelte im PVE-Bereich** ist verboten *auch* wenn diese nicht verschlossen sind
+* improvisierte Zelte oder vergrabene Speicher gelten auch als Base
+* abgestellte **Fahrzeuge im PVE Gebiet** inklusive Inhalte dürfen **nicht entwendet oder beschädigt** werden
+* das dauerhafte (länger als 2 Tage) Abstellen von Fahrzeugen in den Trader-Savezones ist nicht erwünscht
+* frei abgestellte Fahrzeuge welche längere Zeit (4 Tage) nicht bewegt werden können **abgeschleppt** und nach einer angemessenen Wartezeit samt Inhalt **versteigert** werden
+* das Looten von **Spielerleichen im PVE Gebiet** ist ohne die Erlaubnis des betreffenden Spielers untersagt
+
+## Survival Day
+
+Damit PVE-bevorzugende Spieler auch gefahrlos in den PVP Bereich gehen können, haben wir den Survival Day eingeführt.
+
+Der Survival Day findet an jedem **ERSTEN und DRITTEN Samstag eines Monats in der Zeit von 12.00 Uhr bis 24.00 Uhr** statt. Während dieses Zeitraums gelten die hier nachstehend angeführten Regeln:
+
+* Ohne Ausnahme gelten am Survival Day **auf der gesamten Karte PVE**-Regeln! Das Verletzen anderer Spieler ist komplett untersagt.
+* Auch im PVP-Bereich der Karte gilt: **kein Betreten oder Raiden fremder Basen** in dieser Zeit!
+* **Fahrzeuge** im PVP-Bereich dürfen in dieser Zeit **nicht zerstört, geplündert oder entwendet** werden!
+
+Da in dieser Zeit viele Spieler bei den Militär-Hotspots, Airdrops oder dem PVP-Trader anzutreffen sind, verhaltet Euch bitte **umsichtig und freundlich**... so wie Ihr es aus dem PVE-Bereich gewohnt seid!
+
+Wir wünschen Euch viel Spaß am Survival Day!
+
+
+# PVP Regeln <img src="https://imgur.com/iSmrgWW.jpg" width="300" align="right" style="vertical-align:middle;margin:100px 50px">
+
+Karte PVP-Bereich: https://imgur.com/iSmrgWW.jpg
+
+Das PVP Gebiet ist **links bzw. westlich der Mauer**
+
+* **nur in diesem Gebiet** darf PVP betrieben werden!
+* Ausnahme: alle **RP-Fahrzeuge**, wie z.B. Spielertaxis, Polizeiautos oder Sanitäterfahrzeuge. Diese dürfen auch im PVP-Bereich **weder überfallen, beschossen noch deren RP-Insassen verletzt** werden!
+
+Selbstverständlich kann auch im **PVP Gebiet eine eigene Base/Zelt** errichtet oder Fässer aufgetellt werden.
+Ausserhalb des PurgeDays sind Codelocks so eingestellt, dass diese nicht zerstört werden können. Das macht die **Basen im PVP Gebiet relativ sicher** und ein Raiden ist nur durch Baufehler möglich. Beachtet jedoch für die **Sicherung von Basen oder Fahrzeuge ist jeder Spieler selbst verantwortlich**!
+
+Das **Raiden und Plündern von Basen im PVP Bereich ist generell erlaubt** und abgestellte **Fahrzeuge im PVP Gebiet dürfen grundsätzlich erbeutet** bzw. beschädigt werden (mit Ausnahme von RP-Fahrzeuge, die sind immer tabu).
+Dabei ist es egal, ob diese sich in einer Safe Zone befinden oder nicht.
+
+
 
 ## Purge Day
 
@@ -65,31 +135,14 @@ folgenden **Einschränkungen**:
 * Während des Purge Day dürfen innerhalb einer Base **maximal 5 Tore mit angebrachten Codelocks** vorhanden sein, weitere gebaute Tore dürfen keine Codelocks oder Combinationsschlösser haben. Codelocks an Zelten fallen nicht unter diese Regelung.
 * Blockiert keine Eingänge mit nicht entfernbaren Gegenständen z.B. Autos, Zelte etc. und baut keine Zelte ineinander.
 
-<table border="2"><tr><td><b>WICHTIG!</b><br />
-<br />
-Nur weil eine Regel hier nicht angeführt ist, heißt das nicht, dass es grundsätzlich erlaubt ist! <b>FairPlay zu jeder Zeit und andere Spieler so behandeln, wie man auch selbst behandelt werden möchte.</b> Benutzt bitte gesunden Menschenverstand!<br />
-&nbsp;<br />
-Ansonsten gilt natürlich: <b>raidet und kämpft so, dass es allen Spaß macht!</b></td></tr></table>
+Raidet und kämpft so, dass es allen Spaß macht!
 
 
-## Survival Day
+Generell gilt: bei **Regelverstößen meldet Euch bitte umgehend** bei den Admins oder Supportern im Teamspeak.
 
-Damit PVE-bevorzugende Spieler auch regelmäßig gefahrlos in den PVP Bereich gehen können, haben wir den Survival Day eingeführt.
+Für **Fragen, Mitspielersuche oder Anregungen** steht Euch unser **Dreierpasch-Teamspeak (IP 194.26.183.8:9987)** mit aktiven Admins und Supportern zur Verfügung.
+Oder unsere Steamgruppe [DreierPasch Community](https://steamcommunity.com/profiles/76561198967909657/) bzw. [Discord](https://discord.gg/Sfzfmut): https://discord.me/dreierpasch 
 
-Der Survival Day findet an jedem **ERSTEN Samstag eines Monats in der Zeit von 12.00 Uhr bis 24.00 Uhr** statt. Während dieses Zeitraums gelten die hier nachstehend angeführten Regeln:
-
-*  Ohne Ausnahme gelten am Survival Day **auf der gesamten Karte PVE**-Regeln! Das Verletzen anderer Spieler ist komplett untersagt.
-*  Auch im PVP-Bereich der Karte gilt: **kein Betreten oder Raiden fremder Basen** in dieser Zeit!
-*  **Fahrzeuge** im PVP-Bereich dürfen in dieser Zeit **nicht zerstört, geplündert oder entwendet** werden!
-*  Das Legen von Landminen ist am Survival Day  ebenfalls verboten!
-*  **Roleplay** darf **wie gewohnt** auch in dieser Zeit auf der gesamten Map betrieben werden!
-
-Da in dieser Zeit viele Spieler bei den Militär-Hotspots, Airdrops oder dem PVP-Trader anzutreffen sind, verhaltet Euch bitte umsichtig und freundlich... so wie Ihr es aus dem PVE-Bereich gewohnt seid!
-Lootcycling bzw. Powerlooten ist auch in dieser Zeit komplett verboten!
-
-Bei Fragen: stellt diese bitte jederzeit im Chat, auf Discord oder wendet Euch direkt an die Supporter/Admin im Teamspeak!
-
-Wir wünschen Euch viel Spaß am Survival Day!
 
 
 # Allgemeine Tipps und Tricks
@@ -120,5 +173,8 @@ Wir wünschen Euch viel Spaß am Survival Day!
 | **Ü** | Chat Schriftgröße verkleinern |
 | **+** | Chat Schriftgröße vergrößern |
 | **.** | Emote Rad |
+
+
+
 
 
