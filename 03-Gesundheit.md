@@ -1,16 +1,30 @@
 ```diff
-TEMPORÄRE HINWEISE:
+TEMPORÄRER HINWEIS:
 + Erledigt: Übersetzung Modtexte, Verfassen neuer Texte, Gliederung, Formatierung, alle Grafiken: imgur
 + Artikelstatus: so gut wie fertig (95%)
 - @all: Bitte um REVIEW & FEEDBACK direkt an l0ki (Teamspeak oder Direktnachricht in Steam bzw. Discord)
   Ist etwas falsch? Fehlt etwas? Ist etwas besser/klarer formulierbar oder darstellbar?
 ```
 
-<img src="https://imgur.com/sg7faZc.png" width="400" align="right" style="vertical-align:middle;margin:100px 50px">
+<img src="https://imgur.com/sg7faZc.png" width="300" align="right" style="vertical-align:middle;margin:100px 50px">
+
+<table border="0"><tr><td><b>Inhalt</b><br />
+<a href="#medizinische-behandlung">Medizinische Behandlung</a><br />
+&nbsp;&nbsp;&nbsp;<a href="#immunität">Immunität</a><br />
+&nbsp;&nbsp;&nbsp;<a href="#cholera">Cholera</a><br />
+&nbsp;&nbsp;&nbsp;<a href="#salmonellen">Salmonellen</a><br />
+&nbsp;&nbsp;&nbsp;<a href="#wundinfektion">Wundinfektion</a><br />
+&nbsp;&nbsp;&nbsp;<a href="#erkältunggrippe">Erkältung/Grippe</a><br />
+&nbsp;&nbsp;&nbsp;<a href="#gebrochene-knochen">Gebrochene Knochen</a><br />
+&nbsp;&nbsp;&nbsp;<a href="#hemolytische-reaktion">Hemolytische Reaktion</a><br />
+&nbsp;&nbsp;&nbsp;<a href="#schlafmüdigkeit">Schlaf/Müdigkeit</a><br />
+&nbsp;&nbsp;&nbsp;<a href="#rausch">Rausch</a><br />
+<a href="#wichtige-hinweise">Wichtige Hinweise</a><br />
+<a href="#mods">Mods</a></td></tr></table>
 
 Müdigkeit, Trunkenheit, Cholera, Salmonellen, Wundinfektion, Erkältung/Grippe, hemolytische Reaktionen, Blutkrankheiten und eine wahrhaftige Quarantäne bieten **neue Herausforderungen**. Zusätzlich droht eine erhöhte Infektionsgefahr durch Infizierte, sodass Extramaßnahmen ergriffen werden sollten, um nicht von ihnen verletzt zu werden und eine Infektion zu vermeiden.
 
-# Grundlegende Tipps zur medizinischen Behandlung
+# Medizinische Behandlung
 
 Krankheit und Gebrechen (oft mit verzögertem Ausbruch) und zunehmende Schweregrade einer Erkrankung erfordern **stetige Aufmerksamkeit und Behandlung** um bei guter Gesundheit zu bleiben. Verschwommene Sicht, Müdigkeit, Erbrechen, Flüssigkeitsverlust, Blutverlust und Ohnmacht etwa sind Symptome verschiedener krankheitsbedingter Zustände, und helfen dabei eine Diagnose zu erstellen und eine wirksame Behandlung zu finden. 
 
@@ -73,5 +87,5 @@ Behaltet die Uhrzeit im Auge bzw. die Restart-Benachrichtigungen des Servers! De
 
 ***
 
-**Mods**
+#### Mods
 * **MedicalAttention** by Lucian - https://steamcommunity.com/sharedfiles/filedetails/?id=1735691552
