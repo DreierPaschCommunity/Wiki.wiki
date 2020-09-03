@@ -1,7 +1,7 @@
 ```diff
 TEMPORÄRE HINWEISE:
 + Erledigt: Rewording vorhandener Texte, Verfassen Basistexte, Gliederung, Formatierung, alle Grafiken: imgur
-+ Artikelstatus: Grundstock da, Erweiterung ausständig (65%)
++ Artikelstatus: so gut wie fertig (90%)
 - FEHLT: INFOS zu verwendeten MODS
 - FEHLT: erweiterte Texte von @Future
 - @all: Bitte um REVIEW & FEEDBACK direkt an l0ki (Teamspeak oder Direktnachricht in Steam bzw. Discord)
