@@ -7,7 +7,15 @@ TEMPORÄRE HINWEISE:
   Ist etwas falsch? Fehlt etwas? Ist etwas besser/klarer formulierbar oder darstellbar?
 ```
 
-<img src="https://imgur.com/j5G69gF.png" width="400" align="right" style="vertical-align:middle;margin:100px 50px">
+<img src="https://i.imgur.com/VbHnNzg.png" width="400" align="right" style="vertical-align:middle;margin:100px 50px">
+
+<table border="0"><tr><td><b>Inhalt</b><br />
+<a href="#basebauregeln">Basebauregeln</a><br />
+&nbsp;&nbsp;&nbsp;<a href="#speichermedien">Speichermedien</a><br />
+<a href="#simple-base-bau">Simple Base Bau</a><br />
+&nbsp;&nbsp;&nbsp;<a href="#schrittweise-bauanleitung">Schrittweise Bauanleitung</a><br />
+&nbsp;&nbsp;&nbsp;<a href="#weitere-rezepte">Weitere Rezepte</a><br />
+<a href="#mods">Mods</a></td></tr></table>
 
 # Basebauregeln
 
@@ -25,7 +33,7 @@ Die Bauverbotszonen sind auf der Karte "Serverzonen" eingezeichnet. (https://i.i
 * Gebäude aus "Simple Base" Elementen dürfen maximal 2 Etagen hoch sein
 * das Zubauen von Wegen und Durchfahrtsstraßen ist nicht erlaubt
 
-### Speichermedien
+## Speichermedien
 Diese Vorgaben gelten für die GESAMTE Karte und das Umgehen dieser Regelung inkl. der Fahrzeugregelung mittels mehrfachen Accounts ist verboten!
  
 * **pro Spieler** sind 1 Zelt, 2 Fässer und eine craftbare Waffenwand erlaubt
@@ -98,7 +106,7 @@ Window Bars                      | -      | -         | 2        | 20      | -  
 
 ***
 
-**Mods**
+#### Mods
 * **VanillaPlusPlusMap** by DaOne - https://steamcommunity.com/sharedfiles/filedetails/?id=1623711988
 * **Simple Base** by Chopper - https://steamcommunity.com/sharedfiles/filedetails/?id=1814422822
 * **Code Lock** by Room Service - https://steamcommunity.com/sharedfiles/filedetails/?id=1646187754
