@@ -29,12 +29,12 @@ sondern kann auch nahezu überall in Chernarus gefunden oder angebaut werden. Al
 
 #### Anbau von Gemüse
 
-1. Fruchtbare Erde umgraben, entweder mit einer Schaufel, Gartenharke, Spitzhacke, oder Eispickel. Für jeden Slot wiederholen.
-2. (*optional*) Benutze Garden Lime (Gartenkalk) um die Erde des Feldes zu düngen und die Wachstumszeit zu reduzierten. Düngen verbraucht pro Slot 5% des Garden Limes.
-3. Pflanze Samen (z.B. Tomatensamen) auf jeden Slot des Feldes oder Gewächshauses.
-4. Bewässere die bepflanzten Slots mit etwa 200 mL Wasser (5 pro Plastikflasche, 4 pro Wasserflasche, 10 pro Kochtopf, 100 pro Benzinkanister). Pflanzen, die Regen abbekommen, benötigen keine zusätzliche Bewässerung. Werden Pflanzen über einen längeren Zeitraum nicht bewässert, gehen sie ein (verschwinden).
-5. Besprühe Pflanzen mit Verdünntem Desinfektionspray, um sie frei von Schädlingen zu halten.
-6. Sobald die Pflanze voll ausgewachsen ist, kann sie geerntet werden. Das Gemüse wird im Zuge dessen automatisch im Inventar abgelegt, bzw. auf dem Boden, wenn kein Platz im Inventar ist.
+1. Fruchtbare Erde **umgraben**, entweder mit einer Schaufel, Gartenharke, Spitzhacke oder Eispickel. Für jeden Slot wiederholen.
+2. (*optional*) Benutze Garden Lime (Gartenkalk) um die Erde des Feldes zu **düngen** und die Wachstumszeit zu reduzierten. Düngen verbraucht pro Slot 5% des Garden Limes.
+3. **Pflanze** Samen (z.B. Tomatensamen) auf jeden Slot des Feldes oder Gewächshauses.
+4. **Bewässere** die bepflanzten Slots mit etwa 200 mL Wasser (5 pro Plastikflasche, 4 pro Wasserflasche, 10 pro Kochtopf, 100 pro Benzinkanister). Pflanzen, die Regen abbekommen, benötigen keine zusätzliche Bewässerung. Werden Pflanzen über einen längeren Zeitraum nicht bewässert, gehen sie ein (verschwinden).
+5. Besprühe Pflanzen mit **Verdünntem Desinfektionspray**, um sie frei von Schädlingen zu halten.
+6. Sobald die Pflanze voll ausgewachsen ist, kann sie **geerntet** werden. Das Gemüse wird im Zuge dessen automatisch im Inventar abgelegt, bzw. auf dem Boden, wenn kein Platz im Inventar ist.
 
 
 ## Jagd
