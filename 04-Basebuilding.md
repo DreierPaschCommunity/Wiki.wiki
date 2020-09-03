@@ -1,6 +1,6 @@
 ```diff
 TEMPORÄRE HINWEISE:
-+ Erledigt: tw. Rewording vorhandener Texte, Verfassen neuer Texte, Gliederung, Formatierung, alle Grafiken: imgur
++ Erledigt: Rewording vorhandener Texte, Verfassen neuer Texte, Gliederung, Formatierung, alle Grafiken: imgur
 + Artikelstatus: so gut wie fertig (95%)
 - @Forrie - bitte um genauere Infos zu den Lifetimes (45d, 2d, ??d (weitere?), ev. Abbildung in Tabelle)
 - @all: Bitte um REVIEW & FEEDBACK direkt an l0ki (Teamspeak oder Direktnachricht in Steam bzw. Discord)
@@ -29,8 +29,8 @@ Die Bauverbotszonen sind auf der Karte "Serverzonen" eingezeichnet. (https://i.i
 Diese Vorgaben gelten für die GESAMTE Karte und das Umgehen dieser Regelung inkl. der Fahrzeugregelung mittels mehrfachen Accounts ist verboten!
  
 * **pro Spieler** sind 1 Zelt, 2 Fässer und eine craftbare Waffenwand erlaubt
-* **pro Spieler** sind zusätzlich 5 beliebige **Basegestaltungselemente** (Kühlschranke, Mülltonnen, Gunracks, Militärschränke, Werkbänke, Spinde, Wasserfässer) erlaubt (https://imgur.com/reXL38H.jpg)
-* **pro Base** sind folgende **Baseerweiterungselemente** erlaubt: 1 Gewächshaus, 1 Pavillon sowie 1 Steinkamin (https://imgur.com/reXL38H.jpg)
+* **pro Spieler** sind zusätzlich 5 beliebige **Basegestaltungselemente** (Kühlschranke, Mülltonnen, Gunracks, Militärschränke, Werkbänke, Spinde, Wasserfässer) erlaubt (https://i.imgur.com/reXL38H.jpg)
+* **pro Base** sind folgende **Baseerweiterungselemente** erlaubt: 1 Gewächshaus, 1 Pavillon sowie 1 Steinkamin (https://i.imgur.com/reXL38H.jpg)
 
 
 # Simple Base Bau
