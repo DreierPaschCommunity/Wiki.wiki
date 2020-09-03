@@ -27,7 +27,7 @@ Dieses Wiki dient primär als **serverspezifische Dokumentation der Regeln, Eins
 
 # Allgemeine Serverregeln
 
-> "The Regels sind the Regels." - Marc Terenzi, RTL Dschungelkönig & Stripper
+> "The Regels sind the Regels." - Marc Terenzi, Stripper & RTL Dschungelkönig
 
 Kurz: axtschwingende Bambi-KillerZ wirst Du bei uns nicht finden. Und falls doch, dann nur für eine recht begrenzte Zeit. ;-)
 
