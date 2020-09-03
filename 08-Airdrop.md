@@ -6,7 +6,7 @@ TEMPORÄRER HINWEIS:
 - @all: Bitte um INFOS & FEEDBACK direkt an l0ki (Teamspeak oder Direktnachricht in Steam bzw. Discord)
 ```
 
-<img src="https://imgur.com/v1bdvar.png" width="300" align="right" style="vertical-align:middle;margin:100px 50px">
+<img src="https://i.imgur.com/v1bdvar.png" width="300" align="right" style="vertical-align:middle;margin:100px 50px">
 
 <table border="0"><tr><td><b>Inhalt</b><br />
 <a href="#allgemeine-infos-zu-airdrops">Allgemeine Infos zu Airdrops</a><br />
