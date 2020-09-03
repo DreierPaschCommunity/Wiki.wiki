@@ -7,7 +7,7 @@ TEMPORÄRE HINWEISE:
   Ist etwas falsch? Fehlt etwas? Ist etwas besser/klarer formulierbar oder darstellbar?
 ```
 
-<img src="https://i.imgur.com/VbHnNzg.png" width="300" align="right" style="vertical-align:middle;margin:100px 50px">
+<img src="https://i.imgur.com/mYCV7uZ.png" width="300" align="right" style="vertical-align:middle;margin:100px 50px">
 
 <table border="0"><tr><td><b>Inhalt</b><br />
 <a href="#basebauregeln">Basebauregeln</a><br />
