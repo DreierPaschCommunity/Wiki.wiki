@@ -1,5 +1,5 @@
 ```diff
-TEMPORÄRE HINWEISE:
+TEMPORÄRER HINWEIS:
 + Erledigt: Rewording vorhandener Texte, Verfassen Basistexte, Gliederung, Formatierung, alle Grafiken: imgur
 + Artikelstatus: bis Feedback kommt vorerst fertig (95%)
 - FEHLT: INFOS zu verwendeten MODS
