@@ -13,13 +13,13 @@ TEMPORÄRER HINWEIS:
 
 Unser Serverkonzept erlaubt Euch **alle Aspekte von DayZ** zu spielen und zu erleben. 
 
-Hierfür haben wir die Map in **zwei Teile** getrennt und eine physische Mauer zur Trennung der Bereiche von Nord nach Süd gebaut. Westlich der Mauer befindet sich der **PVP-Bereich** und der östliche Teil der Karte ist ganz den **PVE-Spielern** gewidmet. Wer möchte kann jederzeit durch die eingerichteten Durchgänge die Bereiche wechseln. An diesen Durchgängen stehen große Schilder mit den Regeln für die jeweiligen Gebiete. 
+Hierfür haben wir die **Map** in durch eine physische Mauer von Nord nach Süd **mittig zweigeteilt**. Westlich der Mauer befindet sich der **PVP-Bereich** und der östliche Teil der Karte ist ganz den **PVE-Spielern** gewidmet. Wer möchte kann jederzeit durch die eingerichteten Durchgänge die Bereiche wechseln. An diesen Durchgängen stehen große Schilder mit den Regeln für die jeweiligen Gebiete. 
 
 Die Regeln für das PVP und PVE Gebiet findet Ihr auch unter der Rubrik [**01 Allgemeines**](https://github.com/DreierPaschCommunity/Wiki/wiki/01---Allgemeines#purge-day). Falls Ihr Euch nicht sicher seid, in welchem Bereich Ihr Euch gerade befindet könnt Ihr über den nachstehenden Link unsere [**Servermap**](https://i.imgur.com/wQS2zrg.jpg) aufrufen.
 
 ![](https://i.imgur.com/wQS2zrg.jpg)
 
-Für Fragen, Mitspielersuche oder Anregungen steht Euch unser **Dreierpasch-Teamspeak (IP 194.26.183.8:9987)** mit aktiven Admins und Supportern zur Verfügung.
+Für Fragen, Mitspielersuche oder Anregungen steht Euch unser Dreierpasch-Teamspeak (IP 194.26.183.8:9987) mit aktiven Admins und Supportern zur Verfügung.
 Aktuelle Informationen zum Server, Veranstaltungen oder Fragen und Anregungen findet Ihr in unserer Steamgruppe [DreierPasch Community](https://steamcommunity.com/profiles/76561198967909657/) bzw. auf [Discord](https://discord.gg/Sfzfmut): https://discord.me/dreierpasch 
 
 Wir wünschen Euch viel Spaß auf unserem Server!
