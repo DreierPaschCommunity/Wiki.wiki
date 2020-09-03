@@ -1,5 +1,5 @@
 ```diff
-TEMPORÄRE HINWEISE:
+TEMPORÄRER HINWEIS:
 + Erledigt: Einfügen & Rewording Texte, Gliederung & Formatierung, alle Grafiken: imgur
 + Artikelstatus: so gut wie fertig (95%)
 - FRAGE: Nur geparkte, unbesetzte Fahrzeuge dürfen nicht beschädigt werden, oder? Sobald jemand drin sitzt, darf es beschossen werden?
