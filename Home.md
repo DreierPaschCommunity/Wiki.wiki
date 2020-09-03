@@ -1,8 +1,7 @@
 ```diff
 TEMPORÄRER HINWEIS:
-+ Erledigt: Gliederung & Formatierung, minimales Rewording, alle Grafiken: imgur
++ Erledigt: Rewording, Gliederung, Formatierung, alle Grafiken: imgur
 + Artikelstatus: so gut wie fertig (95%)
-- FEHLT: abschließender REVIEW (@all) und ANPASSUNG gem. Feedback (@l0ki)
 - @all: Bitte um REVIEW & FEEDBACK direkt an l0ki (Teamspeak oder Direktnachricht in Steam bzw. Discord)
   Ist etwas falsch? Fehlt etwas? Ist etwas besser/klarer formulierbar oder darstellbar?
 ```
