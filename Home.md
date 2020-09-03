@@ -1,5 +1,5 @@
 ```diff
-TEMPORÄRE HINWEISE:
+TEMPORÄRER HINWEIS:
 + Erledigt: Gliederung & Formatierung, minimales Rewording, alle Grafiken: imgur
 + Artikelstatus: so gut wie fertig (95%)
 - @all: Bitte um REVIEW & FEEDBACK direkt an l0ki (Teamspeak oder Direktnachricht in Steam bzw. Discord)
