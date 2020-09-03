@@ -1,52 +1,109 @@
 ```diff
 TEMPORÄRE HINWEISE:
 + Erledigt: Gerüst, alle Grafiken: imgur
-+ Artikelstatus: begonnen (10%)
++ Artikelstatus: bis Feedback kommt vorerst fertig (50%)
 - FEHLT: INFOS und SCREENSHOTS zu einzelnen Fahrzeugen
 - FEHLT: INFOS zu verwendeten MODS
-- FEHLT: abschließender REVIEW (@all) und ANPASSUNG gem. Feedback (@l0ki)
+- @all: Bitte um INFOS & FEEDBACK direkt an l0ki (Teamspeak oder Direktnachricht in Steam bzw. Discord)
 ```
 
-<img src="https://i.imgur.com/mlgWMZR.png" width="400" align="right" style="vertical-align:middle;margin:100px 50px">
+
+<img src="https://i.imgur.com/mlgWMZR.png" width="300" align="right" style="vertical-align:middle;margin:100px 50px">
+
+<table border="0"><tr><td><b>Inhalt</b><br />
+<a href="#allgemeine-infos-zu-fahrzeugen">Allgemeine Infos zu Fahrzeugen</a><br />
+&nbsp;&nbsp;&nbsp;<a href="#lada">Lada</a><br />
+&nbsp;&nbsp;&nbsp;<a href="#golf">Golf</a><br />
+&nbsp;&nbsp;&nbsp;<a href="#sedan">Sedan</a><br />
+&nbsp;&nbsp;&nbsp;<a href="#buhanka">Buhanka</a><br />
+&nbsp;&nbsp;&nbsp;<a href="#bmw">BMW</a><br />
+<a href="#mods">Mods</a></td></tr></table>
+
 
 # Allgemeine Infos zu Fahrzeugen
 
-* Regel: ausnahmslos nur ein Fahrzeug pro Spieler!
-
-* Verfügbare Fahrzeuge. Lada, Golf und Sedan bei denen die Haltbarkeit der Anbauteile und des Motors verbessert wurde
-* BMW wurde nur leicht bei der Halltbarkeit der Frontscheibe verbessert
-* Buhanka wurde bei der Haltbarkeit der Zündkerze verbessert
-
-### Lada [+BILD]
-
-* Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet.
-
-### Golf [+BILD]
-
-* Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet.
+* Beim Cartrader erhältlich, können nicht gefunden werden
+* Können repariert werden - **bestimmtes Werkzeug dazu erforderlich??**
+* Müssen betankt werden (Benzinkanister) - **Sind Zapfsäulen in der Standalone funktional?? Brauchen Autos auch Öl??**
+* Regel: ausnahmslos nur ein Fahrzeug pro Spieler! (kein Multi-Accounting!)
 
 
-### Sedan [+BILD]
+### Lada
 
-* Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet.
+[+BILD]
 
+Das kostengünstigste Fahrzeug.
 
-### Buhanka [+BILD]
+* Vorteile: ?
+* Nachteile: ?
+* Sitzplätze: ?
+* Inventarslots: ?
+* Höchsgeschwindigkeit: ?
+* Verfügbare Lackierungen: ?
+* Zusatzinfo: leichte Verbesserung der Haltbarkeit der Anbauteile und des Motors
 
-* Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet.
+### Golf
 
+[+BILD]
 
-### BMW [+BILD]
+Deutsche Wertarbeit aus der Zeit *davor*. Klein aber fein.
 
-* Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet.
+* Vorteile: ?
+* Nachteile: ?
+* Sitzplätze: ?
+* Inventarslots: ?
+* Höchsgeschwindigkeit: ?
+* Verfügbare Lackierungen: ?
+* Zusatzinfo: leichte Verbesserung der Haltbarkeit der Anbauteile und des Motors
+
+### Sedan
+
+[+BILD]
+
+Vielleicht nicht das geräumigste oder schnellste Fahrzeug, doch unschlagbar was den Stilfaktor anbelangt.
+
+* Vorteile: ?
+* Nachteile: ?
+* Sitzplätze: ?
+* Inventarslots: ?
+* Höchsgeschwindigkeit: ?
+* Verfügbare Lackierungen: ?
+* Zusatzinfo: leichte Verbesserung der Haltbarkeit der Anbauteile und des Motors
+
+### Buhanka
+
+[+BILD]
+
+Fahrzeug mit dem größten Fassungsvermögen.
+
+* Vorteile: ?
+* Nachteile: ?
+* Sitzplätze: ?
+* Inventarslots: ?
+* Höchsgeschwindigkeit: ?
+* Verfügbare Lackierungen: Camo blau, Camo grün
+* Zusatzinfo: leichte Verbesserung der Haltbarkeit der Zündkerze
+
+### BMW
+
+[+BILD]
+
+Ebenfalls deutsche Wertarbeit aus der Zeit *davor*. Damals wie heute luxuriöses Statussymbol, spiegelt sich das entsprechend im Kaufpreis wider.
+
+* Vorteile: ?
+* Nachteile: ?
+* Sitzplätze: ?
+* Inventarslots: ?
+* Höchsgeschwindigkeit: ?
+* Verfügbare Lackierungen: ?
+* Zusatzinfo: leichte Verbesserung der Haltbarkeit der Frontscheibe 
+
 
 
 ***
 
-**Mods**
+#### Mods
 * **????** by ???? - https://steamcommunity.com/sharedfiles/filedetails/?id=????
-* **????** by ???? - https://steamcommunity.com/sharedfiles/filedetails/?id=????
-
 
 
 
