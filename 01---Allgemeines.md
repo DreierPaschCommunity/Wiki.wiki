@@ -8,7 +8,7 @@ TEMPORÄRE HINWEISE:
   Ist etwas falsch? Fehlt etwas? Ist etwas besser/klarer formulierbar oder darstellbar?
 ```
 
-<img src="https://imgur.com/hu8UOQ2.png" width="400" align="right" style="vertical-align:middle;margin:100px 50px">
+<img src="https://imgur.com/hu8UOQ2.png" width="300" align="right" style="vertical-align:middle;margin:100px 50px">
 
 <table border="1"><tr><td><b>Inhalt</b><br />
 <a href="#Über-dieses-wiki">Über dieses Wiki</a><br />
