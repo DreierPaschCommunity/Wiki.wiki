@@ -30,7 +30,7 @@ Wer möchte, kann auch auf der gesamten Karte im Rahmen der Möglichkeiten **Rol
 * jeden **ersten und dritten Samstag** im Monat ist von 12.00 Uhr bis 24.00 Uhr **SurvivalDay**!
 * jeden **zweiten und letzten Samstag** ist von 16.00 Uhr bis 24.00 Uhr **PurgeDay**!
 
-... und natürlich Custom-Events mit verschiedensten Themen und/oder Settings!
+... und natürlich auch immer wieder Custom-Events mit verschiedensten Themen und/oder Settings!
 
 Für **Fragen, Mitspielersuche oder Anregungen** steht Euch unser **Dreierpasch-Teamspeak (IP 194.26.183.8:9987)** mit aktiven Admins und Supportern zur Verfügung.
 Aktuelle Informationen zum Server, Veranstaltungen oder Fragen und Anregungen findet Ihr in unserer Steamgruppe [DreierPasch Community](https://steamcommunity.com/profiles/76561198967909657/) bzw. auf [Discord](https://discord.gg/Sfzfmut): https://discord.me/dreierpasch 
