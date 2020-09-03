@@ -1,14 +1,25 @@
 ```diff
 TEMPORÄRE HINWEISE:
-+ Erledigt: Rewording vorhandener Texte, Verfassen neuer Texte, Gliederung, Formatierung, alle Grafiken: imgur
++ Erledigt: Rewording vorhandener Texte, Verfassen Basistexte, Gliederung, Formatierung, alle Grafiken: imgur
 + Artikelstatus: Grundstock da, Erweiterung ausständig (65%)
-- FEHLT: Texte von @Future
 - FEHLT: INFOS zu verwendeten MODS
-- @Forrie - bitte noch um Beschreibung zum Fight Club Pub & Check Radio Chernarus Text
-- ABSCHLUSS: REVIEW (@all) und ANPASSUNG gem. Feedback (@l0ki)
+- FEHLT: erweiterte Texte von @Future
+- @all: Bitte um REVIEW & FEEDBACK direkt an l0ki (Teamspeak oder Direktnachricht in Steam bzw. Discord)
+  Ist etwas falsch? Fehlt etwas? Ist etwas besser/klarer formulierbar oder darstellbar?
 ```
 
-<img src="https://imgur.com/f7e1bgH.png" width="400" align="right" style="vertical-align:middle;margin:100px 50px">
+<img src="https://imgur.com/f7e1bgH.png" width="300" align="right" style="vertical-align:middle;margin:100px 50px">
+
+<table border="0"><tr><td><b>Inhalt</b><br />
+<a href="#allgemeine-infos-zu-roleplay">Allgemeine Infos zu RolePlay</a><br />
+<a href="#rp-rollen">RP-Rollen</a><br />
+&nbsp;&nbsp;&nbsp;<a href="#serverpolizei">Serverpolizei</a><br />
+&nbsp;&nbsp;&nbsp;<a href="#taxifahrer">Taxifahrer</a><br />
+&nbsp;&nbsp;&nbsp;<a href="#sanitäter">Sanitäter</a><br />
+&nbsp;&nbsp;&nbsp;<a href="#grill-oase">Grill-Oase</a><br />
+&nbsp;&nbsp;&nbsp;<a href="#radio-chernarus">Radio Chernarus</a><br />
+&nbsp;&nbsp;&nbsp;<a href="#fight-club-pub">Fight Club Pub</a><br />
+<a href="#mods">Mods</a></td></tr></table>
 
 # Allgemeine Infos zu RolePlay
 
@@ -16,7 +27,7 @@ Wer möchte, kann auf der gesamten Karte im Rahmen der Möglichkeiten RolePlay (
 
 # RP-Rollen
 
-Es gibt auf DreierPasch vorgefertigte dezidierte Rollen, die Spieler **auf Wunsch übernehmen** können. Nachfolgend die einzelnen Rollen im Überblick - diese werden laufend erweitert. Bei Interesse an der Übernahme einer Rolle setzt Ihr Euch am Besten über Teamspeak mit aktuellen Vertretern Eurer Wunschrolle ins Einvernehmen bzw. mit dem Admin.
+Es gibt auf DreierPasch vorgefertigte RP-Rollen, die Spieler **auf Wunsch übernehmen** können. Nachfolgend die einzelnen Rollen im Überblick - diese werden laufend erweitert. Bei Interesse an der Übernahme einer Rolle setzt Ihr Euch am Besten über Teamspeak mit aktuellen Vertretern Eurer Wunschrolle ins Einvernehmen bzw. mit dem Admin.
 
 ## Serverpolizei
 
@@ -34,18 +45,16 @@ Es gibt auf DreierPasch vorgefertigte dezidierte Rollen, die Spieler **auf Wunsc
 
 * Hier kann man den einzigartigen Wasserfall bestaunen und zu dessen Füßen in gemütlicher Atmosphäre am Seekaffee oder auf dem **Grillplatz** gemeinsam chillen oder auch am Black Lake angeln.
 
-## Fight Club Pub
-
-* Ein neues Etablissement **eröffnet in Kürze** seine Pforten, der Fight Club Pub! Was Euch dabei genau erwartet, erfahrt Ihr bei Eröffnung!
-
 ## Radio Chernarus
 
 * Selbstverständlich verfügen wir auch über einen voll funktionalen Radiosender, wo **musikkundige Disc Jockeys** ihres Amtes walten und die manchmal doch aufs Gemüt schlagende Zombieapokalypse mit den Klängen allerfeinster Musikstücke aus der Zeit *davor* auflockern. Natürlich werden auch immer wieder **Musikwünsche** erfüllt und dadurch wohl auch die eine oder andere versteckte Botschaft übermittelt. Zum Empfang von Radio Chernarus wird lediglich ein intaktes **Funkgerät/Walkie Talkie** benötigt - und vergesst nicht, Euch mit **ausreichend Batterien** einzudecken! :-)
 
+## Fight Club Pub
+
+* Ein neues, schon jetzt gerüchteumranktes, Etablissement **eröffnet in Kürze** seine Pforten ausgerechnet im Hafen von Berezino: der Fight Club Pub! Was Euch dabei genau erwartet, erfahrt Ihr spätestens bei seiner - hoffentlich reibungslosen - Eröffnung!
 
 ***
 
-**Mods**
-* **????** by ???? - https://steamcommunity.com/sharedfiles/filedetails/?id=????
+#### Mods
 * **????** by ???? - https://steamcommunity.com/sharedfiles/filedetails/?id=????
 
