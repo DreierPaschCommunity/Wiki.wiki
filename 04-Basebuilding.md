@@ -1,5 +1,5 @@
 ```diff
-TEMPORÄRE HINWEISE:
+TEMPORÄRER HINWEIS:
 + Erledigt: Rewording vorhandener Texte, Verfassen neuer Texte, Gliederung, Formatierung, alle Grafiken: imgur
 + Artikelstatus: bis Feedback kommt vorerst fertig (95%)
 - @Forrie - bitte um genauere Infos zu den Lifetimes (45d, 2d, ??d (weitere?), ev. Abbildung in Tabelle)
