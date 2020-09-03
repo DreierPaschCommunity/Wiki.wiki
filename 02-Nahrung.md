@@ -8,7 +8,7 @@ TEMPORÄRER HINWEIS:
 
 <img src="https://imgur.com/r7wIeMQ.png" width="300" align="right" style="vertical-align:middle;margin:100px 50px">
 
-<table border="1"><tr><td><b>Inhalt</b><br />
+<table border="0"><tr><td><b>Inhalt</b><br />
 <a href="#nahrungsmittel">Nahrungsmittel</a><br />
 &nbsp;&nbsp;&nbsp;<a href="#gartenbau">Gartenbau</a><br />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="#obst--und-gemüsearten">Obst- und Gemüsearten</a><br />
