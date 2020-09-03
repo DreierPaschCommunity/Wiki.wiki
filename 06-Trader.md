@@ -45,7 +45,7 @@ Das Handelssystem ist recht einfach: sprecht einen Trader-NPC an und ein **Hande
 
 
 <table border="0">
-<tr><td><b>Trader</b></td><td align="left"><b>Location</b></td><td align="left"><b>Handel mit</b></td><td align="center"><b>Safezone</b></td><td align="center"><b>Händlertyp</b></td></tr>
+<tr><td><b>Trader</b></td><td align="left"><b>Lage</b></td><td align="left"><b>Handel mit</b></td><td align="center"><b>Safezone</b></td><td align="center"><b>Händlertyp</b></td></tr>
 <tr><td><b>PVE Trader</b></td><td align="left">Kumyrna</td><td align="left">zivilen Gütern</td><td align="center">ja</td><td align="center">Trader Hub</td></tr>
 <tr><td><b>PVP Trader</b></td><td align="left">Plotina Tishina</td><td align="left">zivilen und militärischen Gütern</td><td align="center">ja</td><td align="center">Trader Hub</td></tr>
 <tr><td><b>Car & Furniture Trader</b></td><td align="left">Airstrip Krasnostav</td><td align="left">Fahrzeugen und Einrichtungsgegenständen</td><td align="center">ja</td><td align="center">Trader NPC</td></tr>
