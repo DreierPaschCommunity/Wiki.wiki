@@ -35,7 +35,8 @@ Safezones bieten, wie der Name schon sagt Sicherheit: vor allem vor Verletzungen
 Das Handelssystem ist recht einfach: sprecht einen Trader-NPC an und ein **Handelsfenster** zum Kaufen ("Buy") und Verkaufen ("Sell") von Gegenständen des eigenen Inventars oder direkt aus der Hand. 
 
 * Die Standardwährung ist "**Mark**". 
-* Beachtet, dass nicht jeder Händler jeden Gegenstand kauft oder verkauft. Es gibt Händler, die durchaus mit mehreren **Gegenstandskategorien** handeln. Dazu am besten unter der Händlernamenszeile links oben im Handelsfenster die Pfeiltasten der rot gefärbten Gegenstandskategorie durchklicken.
+* Beachtet, dass nicht jeder Händler jeden Gegenstand kauft oder verkauft. 
+* Es gibt aber auch Händler, die durchaus mit mehreren **Gegenstandskategorien** handeln. Dazu am besten unter der Händlernamenszeile links oben im Handelsfenster die Pfeiltasten der rot gefärbten Gegenstandskategorie durchklicken.
 * Beachtet auch, dass Ihr während eines **Einkaufs** möglichst über freie Inventarplätze verfügt, sonst landet der eingekaufte Gegenstand auf dem Boden.
 * Beim **Verkauf** wird bei mehreren gleichen Gegenständen im Inventar zuerst der Gegenstand verkauft, der in der Hand gehalten wird.
 
@@ -59,6 +60,5 @@ Das Handelssystem ist recht einfach: sprecht einen Trader-NPC an und ein **Hande
 
 #### Mods
 * **Trader** by Dr_J0nes - https://steamcommunity.com/sharedfiles/filedetails/?id=1590841260
-
 
 
