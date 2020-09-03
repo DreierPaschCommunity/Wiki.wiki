@@ -1,25 +1,28 @@
 ```diff
-TEMPORÄRE HINWEISE:
-+ Erledigt: alle Grafiken: imgur
-+ Artikelstatus: begonnen (5%)
+TEMPORÄRER HINWEIS:
++ Erledigt: Gerüst, alle Grafiken: imgur
++ Artikelstatus: bis Feedback kommt vorerst fertig (10%)
 - FEHLT: INFOS zu Airdrops
-- FEHLT: abschließender REVIEW (@all) und ANPASSUNG gem. Feedback (@l0ki)
+- @all: Bitte um INFOS & FEEDBACK direkt an l0ki (Teamspeak oder Direktnachricht in Steam bzw. Discord)
 ```
 
-<img src="https://imgur.com/v1bdvar.png" width="400" align="right" style="vertical-align:middle;margin:100px 50px">
+<img src="https://imgur.com/v1bdvar.png" width="300" align="right" style="vertical-align:middle;margin:100px 50px">
+
+<table border="0"><tr><td><b>Inhalt</b><br />
+<a href="#allgemeine-infos-zu-airdrops">Allgemeine Infos zu Airdrops</a><br />
+&nbsp;&nbsp;&nbsp;<a href="#mods">Mods</a><br />
+<a href="#mods">Mods</a></td></tr></table>
+
 
 # Allgemeine Infos zu Airdrops
 
-* Regeln: kein "Reservieren", ???
+* einmal am Tag (pro Serverrestart) im PVP Gebiet
+* Air delivery of randomly selected loot containers to randomly selected locations scattered across PVP area(??). 
 
-This DayZ mod provides for air delivery of randomly selected loot containers to randomly selected locations scattered across the map. 
-
-* Keine ‘Player Called’ loot container via airdrop flares (AirdropFlare).
-
-Server administrators can configure the frequency of airdrops, the type of loot that will be delivered, and the type of zombies that will spawn at the drop area. Additional settings control how messages are delivered to the players, how the aircraft and containers behave, as well as how loot is places about the container after touchdown.
 
 
 ***
 
-**Mods**
+#### Mods
 * **Airdrop-Upgraded** by DiGiaComTech - https://steamcommunity.com/sharedfiles/filedetails/?id=1870524790
+
