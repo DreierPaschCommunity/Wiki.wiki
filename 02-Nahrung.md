@@ -6,7 +6,7 @@ TEMPORÄRE HINWEISE:
   Ist etwas falsch? Fehlt etwas? Ist etwas besser/klarer formulierbar oder darstellbar?
 ```
 
-<img src="https://imgur.com/r7wIeMQ.png" width="400" align="right" style="vertical-align:middle;margin:100px 50px">
+<img src="https://imgur.com/r7wIeMQ.png" width="300" align="right" style="vertical-align:middle;margin:100px 50px">
 
 <table border="1"><tr><td><b>Inhalt</b><br />
 <a href="#nahrungsmittel">Nahrungsmittel</a><br />
