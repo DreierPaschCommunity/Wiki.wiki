@@ -23,7 +23,7 @@ Bei dieser Zone handelt es sich um einen **lebensgefährlichen Bereich**, der du
 
 Wie und warum diese Verseuchung entstanden ist, oder wer sie verursacht hat, ist Gegenstand wilder Spekulationen. Sogar die genaue Art der Verseuchung liegt mangels seriöser Forschungskapazitäten im Dunkeln. Es wird jedoch immer wieder von **beunruhigenden Ereignissen** in und rund um die Zone berichtet. So sollen angeblich Banditen oder etwa auch **mutierte Wölfe wie Bären** in und um der Zone ihr Unwesen treiben. 
 
-An den Lagerfeuern ist auch immer wieder die Rede davon, dass sich im Inneren der Toxic-Zone ein mysteriöser Schatz aus der Zeit *davor* befinden soll, vielleicht sogar das **Heilmittel** für die *Infektion*.
+An den Lagerfeuern ist aber auch immer wieder die Rede davon, dass sich im Inneren der Toxic-Zone ein mysteriöser Schatz aus der Zeit *davor* befinden soll, vielleicht sogar **das Heilmittel** für die *Infektion*.
 
 ## Lage
 Glücklicherweise breitet sich die Zone nicht weiter aus und scheint unbewegt von Wind und Wetter geradezu stoisch **im Westen von Vavilovo** auf unvorsichtige Überlebende zu warten. Die Toxic-Zone ist dermaßen berüchtigt, dass ihre Position auf den meisten Karten von Chernarus verzeichnet ist.
