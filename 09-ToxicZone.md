@@ -3,7 +3,7 @@ TEMPORÄRER HINWEIS:
 + Erledigt: Rewording vorhandener Text, Verfassen neuer Texte, Gliederung, alle Grafiken: imgur
 + Artikelstatus: bis Feedback kommt vorerst fertig (95%)
 - @all: Bitte um REVIEW & FEEDBACK direkt an l0ki (Teamspeak oder Direktnachricht in Steam bzw. Discord)
-  Ist etwas falsch? Fehlt etwas? Ist etwas besser/klarer formulierbar oder darstellbar?
+  Fehlt etwas? Ist etwas besser/klarer formulierbar oder darstellbar?
 ```
 
 <img src="https://i.imgur.com/6Ct4fyV.png" width="300" align="right" style="vertical-align:middle;margin:100px 50px">
@@ -21,17 +21,17 @@ TEMPORÄRER HINWEIS:
 
 Bei dieser Zone handelt es sich um einen **lebensgefährlichen Bereich**, der durch giftige grüne Dämpfe verseucht ist. 
 
-Wie und warum diese Verseuchung entstanden ist, oder wer sie verursacht hat, ist Gegenstand wilder Spekulationen. Sogar die genaue Art der Verseuchung liegt mangels seriöser Forschungskapazitäten im Dunkeln. Es wird jedoch immer wieder von **beunruhigenden Eeignissen** in und rund um die Zone berichtet. So sollen angeblich etwa auch **mutierte Wölfe wie Bären** in und um der Zone ihr Unwesen treiben. 
+Wie und warum diese Verseuchung entstanden ist, oder wer sie verursacht hat, ist Gegenstand wilder Spekulationen. Sogar die genaue Art der Verseuchung liegt mangels seriöser Forschungskapazitäten im Dunkeln. Es wird jedoch immer wieder von **beunruhigenden Ereignissen** in und rund um die Zone berichtet. So sollen angeblich etwa auch **mutierte Wölfe wie Bären** in und um der Zone ihr Unwesen treiben. 
 
-An den Lagerfeuern ist auch immer wieder die Rede davon, dass sich im Inneren der Toxc-Zone ein mysteriöser Schatz aus der Zeit *davor* befinden soll, vielleicht sogar ein **Heilmittel** für die *Infektion*.
+An den Lagerfeuern ist auch immer wieder die Rede davon, dass sich im Inneren der Toxic-Zone ein mysteriöser Schatz aus der Zeit *davor* befinden soll, vielleicht sogar das **Heilmittel** für die *Infektion*.
 
 ## Lage
-Glückicherweise bewegt sich diese Zone nicht und scheint unbewegt von Wind und Wetter geradezu stoisch **im Westen von Vavilovo** auf unvorsichtige Überlebende zu warten. Die Toxic-Tone ist dermaßen berüchtigt, dass ihre Position auf den meisten Karten von Chernarus verzeichnet ist.
+Glücklicherweise breitet sich die Zone nicht weiter aus und scheint unbewegt von Wind und Wetter geradezu stoisch **im Westen von Vavilovo** auf unvorsichtige Überlebende zu warten. Die Toxic-Zone ist dermaßen berüchtigt, dass ihre Position auf den meisten Karten von Chernarus verzeichnet ist.
 
 ## Schutz <img src="https://i.imgur.com/wF0kY03.png" width="300" align="right" style="vertical-align:middle;margin:100px 50px">
 Dieser Zone sollte man sich nur mit Atemschutzmaske und einem ABC- oder NBC-**Schutzanzug** nähern, aber selbst mit einem kompletten Schutzanzug ist ein Betreten oder gar längerer Aufenthalt in dieser Zone nicht ratsam! Leider sind die meisten verfügbaren Anzugteile mittlerweile dermaßen in die Jahre gekommen, dass sie keinen hundertprozentigen Schutz mehr gegen den **aggressiven Giftnebel** der Zone bieten. Die einzelnen Anzugteile sind sehr selten in Chernarus zu finden, am ehesten wohl noch in Regierungseinrichtungen aus der Zeit *davor*, wie bspw. Militärbereiche oder medizinischen Gebäuden. Von intakten Maskenfiltern erst gar nicht zu sprechen...
 
-Kommt man der Zone ungeschützt zu nahe oder beginnt der Schutzanzug durchlässig zu werden und es zu ersten Vergiftungserscheinungen kommt, können rechtzeitig applizierte **Toxic Sticks** die letzte Rettung sein. Glaubt man den Augenzeugenberichten ist jede Hilfe zu spät, wenn man einmal begonnen hat, aus Augen und Ohren zu bluten. Unglücklierweise sind auch diese Sticks äußerst selten zu finden.
+Kommt man der Zone ungeschützt zu nahe oder beginnt der Schutzanzug durchlässig zu werden und erste Vergiftungserscheinungen treten auf, können rechtzeitig verabreichte **Toxic Sticks** die letzte Rettung sein. Glaubt man den Augenzeugenberichten ist jede Hilfe zu spät, wenn man einmal begonnen hat, aus Augen und Ohren zu bluten. Dummerweise sind auch diese Sticks wohl äußerst selten zu finden.
 
 ## Loot
 Es gibt Geschichten, denen zufolge angebliche Rückkehrer **Kisten voller fantastischer Waffen** und anderen wertvollen Gegenständen **tief innerhalb der Zone** gefunden hätten. Dass diese immer wieder gerne vor allem abends nach reichlichem Genuss vom **Selbstgebranntem** erzählt werden, ist ihrer Glaubwürdigkeit nicht gerade zuträglich.
