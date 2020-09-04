@@ -1,12 +1,10 @@
 ```diff
 TEMPORÄRER HINWEIS:
-+ Erledigt: tw. Rewording vorhandener Text, Verfassen neuer Texte, Gliederung, alle Grafiken: imgur
-+ Artikelstatus: bis Feedback kommt vorerst fertig (30%)
-- FEHLT: INFOS zu ToxicZone, tw. Rewording vorhandener Text, Verfassen neuer Texte, Formatierung (ongoing @l0ki)
-- ABSCHLUSS: REVIEW (@all) und ANPASSUNG gem. Feedback (@l0ki)
-- @all: Bitte um INFOS & FEEDBACK direkt an l0ki (Teamspeak oder Direktnachricht in Steam bzw. Discord)
++ Erledigt: Rewording vorhandener Text, Verfassen neuer Texte, Gliederung, alle Grafiken: imgur
++ Artikelstatus: bis Feedback kommt vorerst fertig (95%)
+- @all: Bitte um REVIEW & FEEDBACK direkt an l0ki (Teamspeak oder Direktnachricht in Steam bzw. Discord)
+  Ist etwas falsch? Fehlt etwas? Ist etwas besser/klarer formulierbar oder darstellbar?
 ```
-
 
 <img src="https://i.imgur.com/6Ct4fyV.png" width="300" align="right" style="vertical-align:middle;margin:100px 50px">
 
@@ -20,26 +18,37 @@ TEMPORÄRER HINWEIS:
 
 
 # Allgemeine Infos zur Toxic-Zone
-Bei dieser Zone handelt es sich um einen Bereich, der durch giftige grüne Dämpfe verseucht wurde und dieser ist lebensgefährlich. 
 
+Bei dieser Zone handelt es sich um einen **lebensgefährlichen Bereich**, der durch giftige grüne Dämpfe verseucht ist. 
+
+Wie und warum diese Verseuchung entstanden ist, oder wer sie verursacht hat, ist Gegenstand wilder Spekulationen. Sogar die genaue Art der Verseuchung liegt mangels seriöser Forschungskapazitäten im Dunkeln. Es wird jedoch immer wieder von **beunruhigenden Eeignissen** in und rund um die Zone berichtet. So sollen angeblich etwa auch **mutierte Wölfe wie Bären** in und um der Zone ihr Unwesen treiben. 
+
+An den Lagerfeuern ist auch immer wieder die Rede davon, dass sich im Inneren der Toxc-Zone ein mysteriöser Schatz aus der Zeit *davor* befinden soll, vielleicht sogar ein **Heilmittel** für die *Infektion*.
 
 ## Lage
-Die Toxic - Zone findet ihr westlich von Vavilovo. Die Position der Toxic - Zone ist aber auch in der Ingamekarte eingetragen.
+Glückicherweise bewegt sich diese Zone nicht und scheint unbewegt von Wind und Wetter geradezu stoisch **im Westen von Vavilovo** auf unvorsichtige Überlebende zu warten. Die Toxic-Tone ist dermaßen berüchtigt, dass ihre Position auf den meisten Karten von Chernarus verzeichnet ist.
 
 ## Schutz <img src="https://i.imgur.com/wF0kY03.png" width="300" align="right" style="vertical-align:middle;margin:100px 50px">
-Diese Zone sollte nur mit einem kompletten Schutzanzug betreten werden. Aber auch ein längerer Aufenthalt mit einem Schutzanzug in dieser Zone ist nicht ratsam! Auch die Anzüge sind nicht resistent gegen die giftigen Dämpfe. Die Teile für die Anzüge findet ihr sehr selten auf der Karte vorzugsweise in Militärbereichen und den Gebäuden wo auch Medical - Items zu finden sind. Solltet Ihr anfangen krank zu werden sind Toxic Sticks die letzte Rettung. Leider sind auch diese äußerst selten zu finden!
+Dieser Zone sollte man sich nur mit Atemschutzmaske und einem ABC- oder NBC-**Schutzanzug** nähern, aber selbst mit einem kompletten Schutzanzug ist ein Betreten oder gar längerer Aufenthalt in dieser Zone nicht ratsam! Leider sind die meisten verfügbaren Anzugteile mittlerweile dermaßen in die Jahre gekommen, dass sie keinen hundertprozentigen Schutz mehr gegen den **aggressiven Giftnebel** der Zone bieten. Die einzelnen Anzugteile sind sehr selten in Chernarus zu finden, am ehesten wohl noch in Regierungseinrichtungen aus der Zeit *davor*, wie bspw. Militärbereiche oder medizinischen Gebäuden. Von intakten Maskenfiltern erst gar nicht zu sprechen...
+
+Kommt man der Zone ungeschützt zu nahe oder beginnt der Schutzanzug durchlässig zu werden und es zu ersten Vergiftungserscheinungen kommt, können rechtzeitig applizierte **Toxic Sticks** die letzte Rettung sein. Glaubt man den Augenzeugenberichten ist jede Hilfe zu spät, wenn man einmal begonnen hat, aus Augen und Ohren zu bluten. Unglücklierweise sind auch diese Sticks äußerst selten zu finden.
 
 ## Loot
-Als Lohn für die Mühe spawnen in der Toxic - Zone regelmäßig Kisten mit wertvollen Items
-wie z:B. M4A1_MulticamBlack, MK17, PKM und M249 welche ihr nur dort bekommt.
-Aber Vorsicht! rund um die Toxic - Zone wurden verstärkt auch Wolfsrudel gesichtet.
+Es gibt Geschichten, denen zufolge angebliche Rückkehrer **Kisten voller fantastischer Waffen** und anderen wertvollen Gegenständen **tief innerhalb der Zone** gefunden hätten. Dass diese immer wieder gerne vor allem abends nach reichlichem Genuss vom **Selbstgebranntem** erzählt werden, ist ihrer Glaubwürdigkeit nicht gerade zuträglich.
 
+Aber davon unabhängig ist zugegebenermaßen auch manchmal (tagsüber) von Überlebenden die Rede, die wohl **voller Stolz** eigentlich verlorengegangene Waffen getragen hätten. Doch leider weichen diese Berichte dann doch wieder von einander ab, wenn es darum geht, welche das denn nun genau sein soll: mal hört man von einer Rarität wie der **M4A1_MulticamBlack** oder einer **MK17**, dann wieder von einer **PKM**, ein anderes Mal soll es dann sogar ein **M249** gewesen sein... doch gemein ist ihnen allen, dass Aussehen und **Zustand makellos** sein sollen.
 
 
 ***
 
 #### Mods
 * **ToxicZone** by TheDmitri - https://steamcommunity.com/sharedfiles/filedetails/?id=1752669393
+
+
+
+
+
+
 
 
 
