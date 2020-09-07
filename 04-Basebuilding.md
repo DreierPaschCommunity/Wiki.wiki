@@ -37,7 +37,7 @@ Diese Vorgaben gelten für die GESAMTE Karte und das Umgehen dieser Regelung ink
 Simple Base erweitert das ursprüngliche Basebuilding von DayZ (Vanilla) um einige zusätzliche Elemente: 
 
 
-SIMPLE BASE Bau Element          | Logs   | Bretter   | Metall   | Nägel   | Sonstiges    
+SIMPLE BASE Bau Element          | Logs   | Bretter   | Metall   | Nägel   | zusätzlich    
 -------------------------------- | ------ | --------- | -------- | ------- | ---------
 **Half Wall Kit**                | -      | 5         | -        | 15      | -        
 +Log Reinforcements              | 1      | -         | -        | 10      | -        
