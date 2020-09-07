@@ -1,18 +1,10 @@
-```diff
-TEMPORÄRER HINWEIS:
-+ Erledigt: Einfügen & Rewording Texte, Gliederung & Formatierung, alle Grafiken: imgur
-+ Artikelstatus: bis Feedback kommt vorerst fertig (95%)
-- FRAGE: Nur geparkte, unbesetzte Fahrzeuge dürfen nicht beschädigt werden - sobald jemand drin sitzt, darf es doch beschossen werden?
-- @all: Bitte um REVIEW & FEEDBACK direkt an l0ki (Teamspeak oder Direktnachricht in Steam bzw. Discord)
-  Ist etwas falsch? Fehlt etwas? Ist etwas besser/klarer formulierbar oder darstellbar?
-```
 
 <img src="https://imgur.com/hu8UOQ2.png" width="300" align="right" style="vertical-align:middle;margin:100px 50px">
 
 <table border="0"><tr><td><b>Inhalt</b><br />
 <a href="#Über-dieses-wiki">Über dieses Wiki</a><br />
 <a href="#allgemeine-serverregeln">Allgemeine Serverregeln</a><br />
-<a href="https://github.com/DreierPaschCommunity/Wiki/wiki/04-Basebuilding#basebauregeln">Basebauregeln</a><br />
+<a href="#basebauregeln">Basebauregeln</a><br />
 <a href="#pve-regeln-">PVE Regeln</a><br />
 &nbsp;&nbsp;&nbsp;<a href="#purge-day">Purge Day</a><br />
 <a href="#pvp-regeln-">PVP Regeln</a><br />
@@ -24,7 +16,7 @@ TEMPORÄRER HINWEIS:
 
 # Über dieses Wiki
 
-Dieses Wiki dient primär als **serverspezifische Dokumentation der Regeln, Einstellungen und Mods der DreierPasch DayZ Standalone Server** sowie als Hilfsmittel und Nachschlagewerk **für unsere Community**. 
+Dieses Wiki dient primär als **serverspezifische Dokumentation der Regeln, Einstellungen und Mods der DreierPasch DayZ Standalone Server**, sowie als Hilfsmittel und Nachschlagewerk **für unsere Community**. 
 * Allgemeine Infos und Spielmechaniken der ursprünglichen unmodifizierten DayZ Standalone ("Vanilla") werden größtenteils vorausgesetzt und können im Bedarfsfall gegoogelt oder bspw. bei [Gamepedia Wiki](https://dayz.gamepedia.com) nachgelesen werden.
 * **Einige der im DayZ Spiel implementierten und hier beschriebenen Spielmechaniken stellen extrem vereinfachte, realitätsferne, schlichtweg fiktive oder sogar lebensgefährdende Sachverhalte dar und es sei hiermit ausdrücklich davon abgeraten, diese so oder so ähnlich im *echten Leben* nachzumachen!**  Es ist genau das: ein Spiel, also esst bitte keine rohen Kartoffeln oder versucht bspw. nicht Cholera mit Kohletabletten zu kurieren. ;-)
 * Das Wiki befindet sich aktuell (September 2020) in Erstellung/Überarbeitung und wird laufend erweitert.
@@ -45,11 +37,11 @@ So sympathisch und erwachsen unsere Community auch ist: ein gewisses Set an Rege
   * **Kein Camping** der Übergänge zu den PVP/PVE Zonen und der [Savezone](https://github.com/DreierPaschCommunity/Wiki/wiki/06-Trader#safezones) des [PVP Traders](https://github.com/DreierPaschCommunity/Wiki/wiki/06-Trader#trader%C3%BCbersicht)! "Campen" bedeutet sich für längere Zeit dort aufzuhalten (wer länger als 10 Minuten einen Ausgang/Eingang becampt wird verwarnt).
 
 <table border="2"><tr><td><b>WICHTIG!</b><br />
-Nur weil eine Regel hier nicht angeführt ist, heißt das nicht, dass es grundsätzlich erlaubt ist! <b>FairPlay ist zu jeder Zeit geboten und andere Spieler so behandeln, wie man auch selbst behandelt werden möchte.</b> Benutzt bitte gesunden Menschenverstand!</b></td></tr></table>
+Nur weil eine Regel hier nicht angeführt ist, heißt das nicht, dass es grundsätzlich erlaubt ist! <b>FairPlay ist zu jeder Zeit geboten und behandelt andere Spieler so, wie man auch selbst behandelt werden möchte.</b> Benutzt bitte gesunden Menschenverstand!</b></td></tr></table>
 
 # Basebauregeln
 
-* siehe Rubrik [**Basebuilding**](https://github.com/DreierPaschCommunity/Wiki/wiki/04-Basebuilding#basebauregeln)
+* siehe [**Basebuilding**](https://github.com/DreierPaschCommunity/Wiki/wiki/04-Basebuilding#basebauregeln)
 
 
 # PVE Regeln <img src="https://i.imgur.com/W9PxZTc.jpg" width="300" align="right" style="vertical-align:middle;margin:100px 50px">
@@ -156,8 +148,6 @@ Oder unsere Steamgruppe [DreierPasch Community](https://steamcommunity.com/profi
 | **Ü** | Chat Schriftgröße verkleinern |
 | **+** | Chat Schriftgröße vergrößern |
 | **.** | Emote Rad |
-
-
 
 
 
