@@ -1,4 +1,3 @@
-
 <img src="https://imgur.com/hu8UOQ2.png" width="300" align="right" style="vertical-align:middle;margin:100px 50px">
 
 <table border="0"><tr><td><b>Inhalt</b><br />
@@ -78,7 +77,7 @@ Das [PVP Gebiet](https://imgur.com/iSmrgWW.jpg) befindet sich **links bzw. westl
 * Ausnahme: alle **RP-Fahrzeuge**, wie z.B. Spielertaxis, Polizeiautos oder Sanitäterfahrzeuge sind tabu und dürfen auch im PVP-Bereich **nicht überfallen, beschossen oder deren RP-Insassen verletzt** werden!
 
 Selbstverständlich kann auch im **PVP Gebiet eine eigene Base/Zelt** errichtet oder Fässer aufgetellt werden.
-Ausserhalb des PurgeDays sind Codelocks unzerstörbar. Das macht die **Basen im PVP Gebiet relativ sicher** und ein Raiden ist nur durch Baufehler möglich. Beachtet jedoch: für die **Sicherung von Basen oder Fahrzeuge ist jeder Spieler selbst verantwortlich**!
+Ausserhalb des Purge Day sind Codelocks unzerstörbar. Das macht die **Basen im PVP Gebiet relativ sicher** und ein Raiden ist nur durch Baufehler möglich. Beachtet jedoch: für die **Sicherung von Basen oder Fahrzeuge ist jeder Spieler selbst verantwortlich**!
 
 Das **Raiden und Plündern von Basen im PVP Bereich ist generell erlaubt** und **Fahrzeuge im PVP Gebiet dürfen grundsätzlich erbeutet bzw. beschädigt** werden (ausgenommen RP-Fahrzeuge).
 Dabei ist es egal, ob sich diese in einer Safezone befinden, oder nicht.
@@ -89,7 +88,7 @@ Dabei ist es egal, ob sich diese in einer Safezone befinden, oder nicht.
 
 Für etwas Abwechslung mit Spannung und Adrenalin sorgen unsere regelmäßigen Purge Days.
 
-PurgeDay ist an jedem **LETZTEN Samstag im Monat von 16.00 Uhr bis 24.00 Uhr**. In dieser Zeit gelten ausnahmslos folgende Regeln für den gesamten Server:
+Purge Day ist an jedem **LETZTEN Samstag im Monat von 16.00 Uhr bis 24.00 Uhr**. In dieser Zeit gelten ausnahmslos folgende Regeln für den gesamten Server:
 * auf der **gesamten Map ist in dieser Zeit PVP erlaubt**!
 * **Baseraiden** ist auf der gesamten Map erlaubt jedoch mit
 
@@ -101,13 +100,13 @@ folgenden **Einschränkungen**:
 * **Kein absichtliches Entleeren** von fremden Speichermedien, nehmt nur was Ihr benötigt!
 * **Kein Demontieren bzw. Zerstören** von Basebauelementen zum Zweck der **Baumaterialgewinnung**! Ausnahme ist hier das Demontieren von Basebauelementen um eine geraidete Base wieder zu verlassen zu können.
   * **Speichermedien und Basegestaltungselemente** aller Art wie Kisten, Zelte, Fässer, Waffenständer, Waffenwände, Kühlschränke oder Schränke dürfen geplündert, aber **NICHT abgebaut oder entwendet** werden!
-* **Keine Beschädigungen an (geparkte, unbesetzte?) Fahrzeugen**, das beinhaltet auch Entwendung von für den Betrieb der Fahrzeuge notwendigen Anbauteile!
-  * Fahrzeuginhalte dürfen geplündert, die Fahrzeuge selbst dürfen aber nicht entwendet werden!
-  * **Schlüssel** müssen nach eventueller Plünderung eines Fahrzeuges immer **in der Base bleiben** oder nach dem Purge Day **an einen Admin oder Supporter** übergeben werden!
+* **Keine Beschädigungen an geparkten, unbesetzten Fahrzeugen**, das beinhaltet auch Entwendung von für den Betrieb der Fahrzeuge notwendigen Anbauteile!
+  * Fahrzeuginsassen dürfen beschossen, Fahrzeuginhalte geplündert, aber die **Fahrzeuge selbst dürfen nicht entwendet** werden!
+  * **Schlüssel** müssen nach eventueller Plünderung eines Fahrzeuges immer **in der Base bleiben** oder gleich nach dem Purge Day **an einen Admin oder Supporter** übergeben werden!
 * **Keine permanenten Übernahmen kompletter Basen**, fremde Basen sind spätestens zum Ende des Purge Days wieder zu verlassen! Es darf zwar aus taktischen Gründen ein eigenes Codelock während eines Raids an fremden Basen angebracht werden, nicht jedoch aus böswiller Absicht!
 * **Kein Zurückbauen** der Tore oder Eingänge zum Purge Day - jede Base muss **mindestens einen raidbaren/legitimen Eingang** besitzen!
   * Während des Purge Day dürfen innerhalb einer Base **maximal 5 Tore mit angebrachten Codelocks** vorhanden sein, weitere gebaute Tore dürfen keine Codelocks oder Combinationsschlösser haben. Codelocks an Zelten fallen nicht unter diese Regelung.
-  * Codelocks sind nur innerhalb der PurgeDays mit einer Säge zerstörbar. Die Sägezeit beträgt ca. 15 Minuten.
+  * Codelocks sind nur innerhalb der Purge Days mit einer Säge zerstörbar. Die Sägezeit beträgt ca. 15 Minuten.
 * **Kein Blockieren** von Eingängen mit nicht entfernbaren Gegenständen wie z.B. Autos, Zelte etc. und baut keine Zelte ineinander.
 
 **Raidet und kämpft so, dass es allen Spaß macht!**
@@ -148,8 +147,6 @@ Oder unsere Steamgruppe [DreierPasch Community](https://steamcommunity.com/profi
 | **Ü** | Chat Schriftgröße verkleinern |
 | **+** | Chat Schriftgröße vergrößern |
 | **.** | Emote Rad |
-
-
 
 
 
