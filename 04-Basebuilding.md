@@ -65,7 +65,7 @@ Window Bars                      | -      | -         | 2        | 20      | -
 
 ## Schrittweise Bauanleitung
 
-1. **Craften** des Elements (z.B. ein Fenster)
+1. **Craften** des Elements
    - Komponente 1 in die Hand nehmen, per Drag&Drop Komponente 2 auf "Kombinieren"-Fläche der Hand ziehen
    - Gecraftete Simple Base Elemente sehen immer aus wie Sägen und lassen sich in Rucksäcken oder anderen Containern verstauen
 2. **Platzieren**
@@ -83,7 +83,12 @@ Window Bars                      | -      | -         | 2        | 20      | -
    - jede Verstärkung eines Elements muß bei Abbau seperat demontiert werden
    - etwa 30% der verwendeten Ressourcen gehen bei Demontage verloren
 
-Die Basebauelemente aus dem DayZ Grundspiel (Vanilla) und Simple Base verfügen standardmäßig über eine Lifetime von 45 Tagen.
+**Beispiel**: ein Simple Base Gate wird gecraftet<br />
+<br />
+<img src="https://i.imgur.com/t0XBqdw.jpg" width="900" align="" style="vertical-align:middle;margin:100px 50px"><br />
+(um das Bild in voller Größe anzuzeigen, Bild rechtsklicken und 'Grafik anzeigen' wählen)<br />
+<br />
+Die **Basebauelemente** aus dem DayZ Grundspiel (Vanilla) und Simple Base verfügen standardmäßig über eine **Lifetime von 45 Tagen**.
 
 ## Weitere Rezepte
 
