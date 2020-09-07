@@ -15,7 +15,7 @@ Bei dieser Zone handelt es sich um einen **lebensgefährlichen Bereich**, der du
 
 Wie und warum diese **Verseuchung** entstanden ist, oder wer sie verursacht hat, ist Gegenstand wilder Spekulationen. Sogar die genaue Art der Verseuchung liegt mangels seriöser Forschungskapazitäten im Dunkeln. Es wird jedoch immer wieder von **beunruhigenden Ereignissen** in und rund um die Zone berichtet. So sollen angeblich Banditen oder etwa auch **mutierte Wölfe wie Bären** in und um der Zone ihr Unwesen treiben. 
 
-An den Lagerfeuern ist aber auch immer wieder die Rede davon, dass sich im Inneren der Toxic-Zone ein mysteriöser Schatz aus der Zeit *davor* befinden soll, vielleicht sogar **das Heilmittel** für die *Infektion*.
+An den Lagerfeuern ist aber auch immer wieder die Rede davon, dass sich im Inneren der Toxic-Zone ein mysteriöser Schatz aus der Zeit *davor* befinden soll, vielleicht sogar ***das Heilmittel*** für die *Infektion*.
 
 ## Lage
 Glücklicherweise breitet sich die Zone nicht weiter aus und scheint unbewegt von Wind und Wetter geradezu stoisch **im Westen von Vavilovo** auf unvorsichtige Überlebende zu warten. Die Toxic-Zone ist dermaßen berüchtigt, dass ihre Position auf den meisten Karten von Chernarus verzeichnet ist.
@@ -29,6 +29,8 @@ Kommt man der Zone ungeschützt zu nahe oder beginnt der Schutzanzug durchlässi
 Es gibt Geschichten, denen zufolge angebliche Rückkehrer **Kisten voller fantastischer Waffen** und anderen wertvollen Gegenständen **tief innerhalb der Zone** gefunden hätten. Dass diese immer wieder gerne vor allem abends nach reichlichem Genuss vom **Selbstgebranntem** erzählt werden, ist ihrer Glaubwürdigkeit nicht unbedingt zuträglich.
 
 Aber davon unabhängig ist zugegebenermaßen auch manchmal tagsüber von Überlebenden die Rede, die wohl **voller Stolz** *verschollene Waffen* getragen hätten. Doch leider weichen diese Berichte dann doch immer von einander ab, wenn es darum geht, welche das denn nun genau gewesen sein sollen: mal hört man von einer Rarität wie der **M4A1_MulticamBlack** oder einer **MK17**, dann wieder von einer **PKM**, ein anderes Mal soll es dann sogar ein **M249** gewesen sein... doch gemein ist ihnen allen, dass Aussehen und Zustand stets als **makellos** beschrieben wurden.
+
+Von dem *Heilmittel* jedoch nach wie vor keine Spur...
 
 
 ***
