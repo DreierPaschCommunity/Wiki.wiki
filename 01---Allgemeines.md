@@ -100,7 +100,7 @@ folgenden **Einschränkungen**:
 * **Kein absichtliches Entleeren** von fremden Speichermedien, nehmt nur was Ihr benötigt!
 * **Kein Demontieren bzw. Zerstören** von Basebauelementen zum Zweck der **Baumaterialgewinnung**! Ausnahme ist hier das Demontieren von Basebauelementen um eine geraidete Base wieder zu verlassen zu können.
   * **Speichermedien und Basegestaltungselemente** aller Art wie Kisten, Zelte, Fässer, Waffenständer, Waffenwände, Kühlschränke oder Schränke dürfen geplündert, aber **NICHT abgebaut oder entwendet** werden!
-* **Keine Beschädigungen an geparkten, unbesetzten Fahrzeugen**, das beinhaltet auch Entwendung von für den Betrieb der Fahrzeuge notwendigen Anbauteile!
+* **Keine Beschädigungen an geparkten, unbesetzten Fahrzeugen**, das beinhaltet auch die Entwendung von für den Betrieb der Fahrzeuge notwendigen Anbauteile!
   * Fahrzeuginsassen dürfen beschossen, Fahrzeuginhalte geplündert, aber die **Fahrzeuge selbst dürfen nicht entwendet** werden!
   * **Schlüssel** müssen nach eventueller Plünderung eines Fahrzeuges immer **in der Base bleiben** oder gleich nach dem Purge Day **an einen Admin oder Supporter** übergeben werden!
 * **Keine permanenten Übernahmen kompletter Basen**, fremde Basen sind spätestens zum Ende des Purge Days wieder zu verlassen! Es darf zwar aus taktischen Gründen ein eigenes Codelock während eines Raids an fremden Basen angebracht werden, nicht jedoch aus böswiller Absicht!
