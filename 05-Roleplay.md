@@ -1,11 +1,6 @@
 ```diff
 TEMPORÄRER HINWEIS:
-+ Erledigt: Rewording vorhandener Texte, Verfassen Basistexte, Gliederung, Formatierung, alle Grafiken: imgur
-+ Artikelstatus: bis Feedback kommt vorerst fertig (95%)
-- FEHLT: INFOS zu verwendeten MODS
 - FEHLT: erweiterte Texte von @Future
-- @all: Bitte um REVIEW & FEEDBACK direkt an l0ki (Teamspeak oder Direktnachricht in Steam bzw. Discord)
-  Ist etwas falsch? Fehlt etwas? Ist etwas besser/klarer formulierbar oder darstellbar?
 ```
 
 <img src="https://imgur.com/f7e1bgH.png" width="300" align="right" style="vertical-align:middle;margin:100px 50px">
