@@ -1,11 +1,3 @@
-```diff
-TEMPORÄRER HINWEIS:
-+ Erledigt: Übersetzung Modtexte, Verfassen neuer Texte, Gliederung, Formatierung, alle Grafiken: imgur
-+ Artikelstatus: bis Feedback kommt vorerst fertig (95%)
-- @all: Bitte um REVIEW & FEEDBACK direkt an l0ki (Teamspeak oder Direktnachricht in Steam bzw. Discord)
-  Ist etwas falsch? Fehlt etwas? Ist etwas besser/klarer formulierbar oder darstellbar?
-```
-
 <img src="https://imgur.com/sg7faZc.png" width="300" align="right" style="vertical-align:middle;margin:100px 50px">
 
 <table border="0"><tr><td><b>Inhalt</b><br />
