@@ -37,30 +37,30 @@ Diese Vorgaben gelten für die GESAMTE Karte und das Umgehen dieser Regelung ink
 Simple Base erweitert das ursprüngliche Basebuilding von DayZ (Vanilla) um einige zusätzliche Elemente: 
 
 
-SIMPLE BASE Bau Element          | Logs   | Bretter   | Metall   | Nägel   | zusätzlich    
--------------------------------- | ------ | --------- | -------- | ------- | ---------
-**Half Wall Kit**                | -      | 5         | -        | 15      | -        
-+Log Reinforcements              | 1      | -         | -        | 10      | -        
-+Metal Reinforcements            | -      | -         | 3        | 20      | -         
-**Wall Kit**                     | -      | 10        | -        | 30      | -         
-+Log Reinforcements              | 2      | -         | -        | 20      | -         
-+Metal Reinforcements            | -      | -         | 6        | 40      | -         
-**Floor Kit**                    | -      | 10        | -        | 30      | -         
-**Staircase Attachment**         | -      | 10        | -        | -       | 10 Wall Brackets
-**Staircase Kit**                | -      | -         | -        | -       | 1 Floor Kit + 1 Staircase Attachment
-**Door/Window Kit**              | -      | 10        | -        | -       | 2 Hinges
-+Log Reinforcements              | 2      | -         | -        | 20      | -         
-+Metal Reinforcements            | -      | -         | 4        | 30      | -         
-Door/Shutter                     | -      | 6         | -        | 10      | -         
-+Log Reinforcements              | 1      | -         | -        | 20      | -         
-+Metal Reinforcements            | -      | -         | 2        | 20      | -         
-Window Bars                      | -      | -         | 2        | 20      | -         
-**Gate Kit**                     | -      | 10        | -        | -       | -         
-+Gate                            | -      | 15        | -        | 30      | 1 Metalldraht
-**Roof Kit**                     | -      | 10        | -        | 30      | -         
-+Metal Reinforcements            | -      | -         | 6        | 40      | -         
-**Half Pillar Kit** x2           | 1      | -         | -        | 10      | -         
-**Wood Pillar Kit**              | 1      | -         | -        | 10      | -         
+SIMPLE BASE Element \ Komponente  | Logs   | Bretter   | Metall   | Nägel   | zusätzlich    
+--------------------------------- | ------ | --------- | -------- | ------- | ---------
+**Half Wall Kit**                 | -      | 5         | -        | 15      | -        
++Log Half Wall Reinforcements     | 1      | -         | -        | 10      | -        
++Metal Half Wall Reinforcements   | -      | -         | 3        | 20      | -         
+**Wall Kit**                      | -      | 10        | -        | 30      | -         
++Log Wall Reinforcements          | 2      | -         | -        | 20      | -         
++Metal Wall Reinforcements        | -      | -         | 6        | 40      | -         
+**Floor Kit**                     | -      | 10        | -        | 30      | -         
+**Staircase Attachment**          | -      | 10        | -        | -       | 10 Wall Brackets
+**Staircase Kit**                 | -      | -         | -        | -       | 1 Floor Kit + 1 Staircase Attachment
+**Door/Window Kit**               | -      | 10        | -        | -       | 2 Hinges
++Log Frame Reinforcements         | 2      | -         | -        | 20      | -         
++Metal Frame Reinforcements       | -      | -         | 4        | 30      | -         
+Door/Shutter                      | -      | 6         | -        | 10      | -         
++Log Door/Shutter Reinforcements  | 1      | -         | -        | 20      | -         
++Metal Door/Shutter Reinforcements| -      | -         | 2        | 20      | -         
+Window Bars                       | -      | -         | 2        | 20      | -         
+**Gate Kit**                      | -      | 10        | -        | -       | -         
++Gate                             | -      | 15        | -        | 30      | 1 Metalldraht
+**Roof Kit**                      | -      | 10        | -        | 30      | -         
++Metal Roof Reinforcements        | -      | -         | 6        | 40      | -         
+**Half Pillar Kit** x2            | 1      | -         | -        | 10      | -         
+**Wood Pillar Kit**               | 1      | -         | -        | 10      | -         
 
 
 ## Schrittweise Bauanleitung
