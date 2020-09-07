@@ -3,7 +3,8 @@
 
 # DreierPasch Community Chernarus Server PVE/PVP/RP
 
-Play your game as you want: unser Serverkonzept erlaubt Euch **alle Aspekte von DayZ** zu spielen und zu erleben. 
+**Play your game as you want**:<br />
+Unser Serverkonzept erlaubt Euch **alle Aspekte von DayZ** zu spielen und zu erleben. 
 
 <img src="https://i.imgur.com/wQS2zrg.jpg" alt="DPC Karte" width="300" align="right" style="vertical-align:middle;margin:100px 50px">
 
