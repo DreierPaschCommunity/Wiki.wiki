@@ -85,7 +85,7 @@ Window Bars                       | -      | -         | 2        | 20      | -
 
 **Beispiel**: ein Simple Base Gate wird gecraftet<br />
 <br />
-<img src="https://i.imgur.com/t0XBqdw.jpg" width="900" align="" style="vertical-align:middle;margin:100px 50px"><br />
+<img src="https://i.imgur.com/KuvFD8X.jpg" width="900" align="" style="vertical-align:middle;margin:100px 50px"><br />
 (um das Bild in voller Größe anzuzeigen, Bild rechtsklicken und 'Grafik anzeigen' wählen)<br />
 <br />
 Die **Basebauelemente** aus dem DayZ Grundspiel (Vanilla) und Simple Base verfügen standardmäßig über eine **Lifetime von 45 Tagen**.
