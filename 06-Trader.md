@@ -1,12 +1,3 @@
-```diff
-TEMPORÄRER HINWEIS:
-+ Erledigt: Anpassung Modtexte, Verfassen Basistexte, Gliederung, Formatierung, alle Grafiken: imgur
-+ Artikelstatus: bis Feedback kommt vorerst fertig (95%)
-- @all: Bitte um REVIEW, INFOS & FEEDBACK direkt an l0ki (Teamspeak oder Direktnachricht in Steam bzw. Discord)
-  Ist etwas falsch? Fehlt etwas? Ist etwas besser/klarer formulierbar oder darstellbar?
-```
-
-
 <img src="https://imgur.com/Ebj2tmN.png" width="300" align="right" style="vertical-align:middle;margin:100px 50px">
 
 <table border="0"><tr><td><b>Inhalt</b><br />
