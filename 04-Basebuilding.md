@@ -1,12 +1,3 @@
-```diff
-TEMPORÄRER HINWEIS:
-+ Erledigt: Rewording vorhandener Texte, Verfassen neuer Texte, Gliederung, Formatierung, alle Grafiken: imgur
-+ Artikelstatus: bis Feedback kommt vorerst fertig (95%)
-- @Forrie - bitte um genauere Infos zu den Lifetimes (45d, 2d, ??d (weitere?), ev. Abbildung in Tabelle)
-- @all: Bitte um REVIEW & FEEDBACK direkt an l0ki (Teamspeak oder Direktnachricht in Steam bzw. Discord)
-  Ist etwas falsch? Fehlt etwas? Ist etwas besser/klarer formulierbar oder darstellbar?
-```
-
 <img src="https://i.imgur.com/mYCV7uZ.png" width="300" align="right" style="vertical-align:middle;margin:100px 50px">
 
 <table border="0"><tr><td><b>Inhalt</b><br />
@@ -46,28 +37,31 @@ Diese Vorgaben gelten für die GESAMTE Karte und das Umgehen dieser Regelung ink
 Simple Base erweitert das ursprüngliche Basebuilding von DayZ (Vanilla) um einige zusätzliche Elemente: 
 
 
-SIMPLE BASE Bau Element          | Logs   | Bretter   | Metall   | Nägel   | Hinges    | Wall Brackets | Floor Kit   | Staircase Attachment
--------------------------------- | ------ | --------- | -------- | ------- | --------- | ------------- | ----------- | --------------------
-**Half Wall Kit**                | -      | 5         | -        | 15      | -         | -             | -           | - 
-+Log Reinforcements              | 1      | -         | -        | 10      | -         | -             | -           | - 
-+Metal Reinforcements            | -      | -         | 3        | 20      | -         | -             | -           | -
-**Wall Kit**                     | -      | 10        | -        | 30      | -         | -             | -           | - 
-+Log Reinforcements              | 2      | -         | -        | 20      | -         | -             | -           | - 
-+Metal Reinforcements            | -      | -         | 6        | 40      | -         | -             | -           | - 
-**Floor Kit**                    | -      | 10        | -        | 30      | -         | -             | -           | - 
-**Staircase Attachment**         | -      | 10        | -        | -       | -         | 10            | -           | - 
-**Staircase Kit**                | -      | -         | -        | -       | -         | -             | 1           | 1 
-**Door/Window Kit**              | -      | 10        | -        | -       | 2         | -             | -           | - 
-+Log Reinforcements              | 2      | -         | -        | 20      | -         | -             | -           | - 
-+Metal Reinforcements            | -      | -         | 4        | 30      | -         | -             | -           | - 
-Door/Shutter                     | -      | 6         | -        | 10      | -         | -             | -           | - 
-+Log Reinforcements              | 1      | -         | -        | 20      | -         | -             | -           | - 
-+Metal Reinforcements            | -      | -         | 2        | 20      | -         | -             | -           | - 
-Window Bars                      | -      | -         | 2        | 20      | -         | -             | -           | -
-**Roof Kit**                     | -      | 10        | -        | 30      | -         | -             | -           | - 
-+Metal Reinforcements            | -      | -         | 6        | 40      | -         | -             | -           | - 
-**Half Pillar Kit** x2           | 1      | -         | -        | 10      | -         | -             | -           | - 
-**Wood Pillar Kit**              | 1      | -         | -        | 10      | -         | -             | -           | - 
+SIMPLE BASE Bau Element          | Logs   | Bretter   | Metall   | Nägel   | Sonstiges    
+-------------------------------- | ------ | --------- | -------- | ------- | ---------
+**Half Wall Kit**                | -      | 5         | -        | 15      | -        
++Log Reinforcements              | 1      | -         | -        | 10      | -        
++Metal Reinforcements            | -      | -         | 3        | 20      | -         
+**Wall Kit**                     | -      | 10        | -        | 30      | -         
++Log Reinforcements              | 2      | -         | -        | 20      | -         
++Metal Reinforcements            | -      | -         | 6        | 40      | -         
+**Floor Kit**                    | -      | 10        | -        | 30      | -         
+**Staircase Attachment**         | -      | 10        | -        | -       | 10 Wall Brackets
+**Staircase Kit**                | -      | -         | -        | -       | 1 Floor Kit + 1 Staircase Attachment
+**Door/Window Kit**              | -      | 10        | -        | -       | 2 Hinges
++Log Reinforcements              | 2      | -         | -        | 20      | -         
++Metal Reinforcements            | -      | -         | 4        | 30      | -         
+Door/Shutter                     | -      | 6         | -        | 10      | -         
++Log Reinforcements              | 1      | -         | -        | 20      | -         
++Metal Reinforcements            | -      | -         | 2        | 20      | -         
+Window Bars                      | -      | -         | 2        | 20      | -         
+**Gate Kit**                     | -      | 10        | -        | -       | -         
++Gate                            | -      | 15        | -        | 30      | 1 Metalldraht
+**Roof Kit**                     | -      | 10        | -        | 30      | -         
++Metal Reinforcements            | -      | -         | 6        | 40      | -         
+**Half Pillar Kit** x2           | 1      | -         | -        | 10      | -         
+**Wood Pillar Kit**              | 1      | -         | -        | 10      | -         
+
 
 ## Schrittweise Bauanleitung
 
@@ -89,10 +83,12 @@ Window Bars                      | -      | -         | 2        | 20      | -  
    - jede Verstärkung eines Elements muß bei Abbau seperat demontiert werden
    - etwa 30% der verwendeten Ressourcen gehen bei Demontage verloren
 
+Die Basebauelemente aus dem DayZ Grundspiel (Vanilla) und Simple Base verfügen standardmäßig über eine Lifetime von 45 Tagen.
+
 ## Weitere Rezepte
 
 * Gunwall wood&metal: 10 Bretter + 5 Metallplatten
-* Makeshift Tent 1&2: 2 Kurze Stöcke + 1 Langer Stock (Improvisiertes Zelt)
+* Makeshift Tent 1&2: 2 Kurze Stöcke + 1 Langer Stock (Lifetime Improvisiertes Zelt: 2 Tage)
 * Joint: Cannabis + Zizla
 * Stacheldraht Baseball Bat: Baseball Bat + Stacheldraht
 * Poncho Ghillie: Camonet + Messer
