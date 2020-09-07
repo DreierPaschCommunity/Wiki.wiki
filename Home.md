@@ -34,7 +34,7 @@ Es kann auch auf der gesamten Karte im Rahmen der Möglichkeiten von DayZ **Role
 Für **Fragen, Mitspielersuche oder Anregungen** steht Euch unser **Dreierpasch-Teamspeak (IP 194.26.183.8:9987)** mit aktiven Admins und Supportern zur Verfügung.
 Aktuelle Informationen zum Server, Veranstaltungen oder Fragen und Anregungen findet Ihr in unserer Steamgruppe [DreierPasch Community](https://steamcommunity.com/profiles/76561198967909657/) bzw. auf [Discord](https://discord.gg/Sfzfmut): https://discord.me/dreierpasch 
 
-## Wir wünschen Euch viel Spaß auf unserem Server!
+## Wir wünschen Euch viel Spaß auf unserem Server - Play your game as you want !
 
 * [Steamgruppe](https://steamcommunity.com/profiles/76561198967909657/)
 * Teamspeak - 194.26.183.8:9987
