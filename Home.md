@@ -1,16 +1,9 @@
-```diff
-TEMPORÄRER HINWEIS:
-+ Erledigt: Rewording, Gliederung, Formatierung, alle Grafiken: imgur
-+ Artikelstatus: bis Feedback kommt vorerst fertig (95%)
-- @all: Bitte um REVIEW & FEEDBACK direkt an l0ki (Teamspeak oder Direktnachricht in Steam bzw. Discord)
-  Ist etwas falsch? Fehlt etwas? Ist etwas besser/klarer formulierbar oder darstellbar?
-```
 
 ![](https://i.imgur.com/vJSXq84.png)
 
 # DreierPasch Community Chernarus Server PVE/PVP/RP
 
-Unser Serverkonzept erlaubt Euch **alle Aspekte von DayZ** zu spielen und zu erleben. 
+Play your game as you want: unser Serverkonzept erlaubt Euch **alle Aspekte von DayZ** zu spielen und zu erleben. 
 
 <img src="https://i.imgur.com/wQS2zrg.jpg" alt="DPC Karte" width="300" align="right" style="vertical-align:middle;margin:100px 50px">
 
@@ -34,10 +27,10 @@ Es kann auch auf der gesamten Karte im Rahmen der Möglichkeiten von DayZ **Role
 Für **Fragen, Mitspielersuche oder Anregungen** steht Euch unser **Dreierpasch-Teamspeak (IP 194.26.183.8:9987)** mit aktiven Admins und Supportern zur Verfügung.
 Aktuelle Informationen zum Server, Veranstaltungen oder Fragen und Anregungen findet Ihr in unserer Steamgruppe [DreierPasch Community](https://steamcommunity.com/profiles/76561198967909657/) bzw. auf [Discord](https://discord.gg/Sfzfmut): https://discord.me/dreierpasch 
 
-## Wir wünschen Euch viel Spaß auf unserem Server - Play your game as you want !
+### Wir wünschen Euch viel Spaß auf unserem Server!
 
-* [Steamgruppe](https://steamcommunity.com/profiles/76561198967909657/)
-* Teamspeak - 194.26.183.8:9987
-* [Discord](https://discord.gg/Sfzfmut)
-* [Facebook](https://steamcommunity.com/linkfilter/?url=https://www.facebook.com/DreierPasch-Community-109406667126984/)
+
+
+
+
 
