@@ -5,9 +5,9 @@
 <a href="#allgemeine-serverregeln">Allgemeine Serverregeln</a><br />
 <a href="#basebauregeln">Basebauregeln</a><br />
 <a href="#pve-regeln-">PVE Regeln</a><br />
-&nbsp;&nbsp;&nbsp;<a href="#purge-day">Purge Day</a><br />
-<a href="#pvp-regeln-">PVP Regeln</a><br />
 &nbsp;&nbsp;&nbsp;<a href="#survival-day">Survival Day</a><br />
+<a href="#pvp-regeln-">PVP Regeln</a><br />
+&nbsp;&nbsp;&nbsp;<a href="#purge-day">Purge Day</a><br />
 <a href="#allgemeine-tipps-und-tricks">Allgemeine Tipps und Tricks</a><br />
 &nbsp;&nbsp;&nbsp;<a href="#maus--tastatur">Maus & Tastatur</a><br />
 &nbsp;&nbsp;&nbsp;<a href="#tastaturkommandos">Tastaturkommandos</a></td></tr></table>
@@ -51,7 +51,6 @@ Das [PVE Gebiet](https://i.imgur.com/W9PxZTc.jpg) befindet sich **rechts bzw. ö
 * **Kein** Legen von **Bärenfallen oder Landminen** im PVE Gebiet
 * **Kein Plündern oder Betreten fremder Basen oder Zelte im PVE-Bereich** *auch* wenn diese nicht verschlossen sind - improvisierte Zelte oder vergrabene Speicher gelten ebenfalls als Base
 * **Kein Entwenden oder Beschädigen** von im PVE Gebiet **abgestellten Fahrzeugen** inklusive Inhalte
-* **Kein dauerhaftes Abstellen von Fahrzeugen in den Trader-Savezones** (länger als 2 Tage) - frei abgestellte Fahrzeuge welche längere Zeit (4 Tage) nicht bewegt werden, können **abgeschleppt** und nach einer angemessenen Wartezeit samt Inhalt **versteigert** werden
 * **Kein Looten von Spielerleichen im PVE Gebiet** ohne Erlaubnis des betreffenden Spielers
 
 ## Survival Day
@@ -147,7 +146,6 @@ Oder unsere Steamgruppe [DreierPasch Community](https://steamcommunity.com/profi
 | **Ü** | Chat Schriftgröße verkleinern |
 | **+** | Chat Schriftgröße vergrößern |
 | **.** | Emote Rad |
-
 
 
 
