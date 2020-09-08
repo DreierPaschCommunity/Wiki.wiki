@@ -19,7 +19,7 @@
 
 Sie sind bequem, geräumig, und alles geht schneller mit ihnen. 
 
-Fahrzeuge sind vor allem aus balancetechnischen Gründen vor allem **beim Cartrader erhältlich** und können nicht gefunden bzw. aus einzelnen Fahrzeugteilen zusammengebaut werden. Sie benötigen zum Betrieb eine **Autobatterie, Motoröl und Benzin**. Letzteres kann üblicherweise in **Kanistern** gefunden oder gekauft werden. Zum Betanken einfach einen mit Kraftstoff gefüllten Kanister in die Hand nehmen und beim Tankdeckel des Fahrzeugs die entsprechende Option wählen. Ist ein Kanister leer, kann er bei **Tankstellen-Zapfsäulen wiederaufgefüllt** werden.
+Fahrzeuge sind vor allem aus balancetechnischen Gründen **beim Cartrader erhältlich** und können nicht gefunden bzw. aus einzelnen Fahrzeugteilen zusammengebaut werden. Sie benötigen zum Betrieb eine **Autobatterie, Motoröl und Benzin**. Letzteres kann üblicherweise in **Kanistern** gefunden oder gekauft werden. Zum Betanken einfach einen mit Kraftstoff gefüllten Kanister in die Hand nehmen und beim Tankdeckel des Fahrzeugs die entsprechende Option wählen. Ist ein Kanister leer, kann er bei **Tankstellen-Zapfsäulen wiederaufgefüllt** werden.
 
 
 ## Fahrzeugregelung
@@ -44,7 +44,7 @@ Da **Schlüssel NICHT von Admins/Supportern erstellt oder ersetzt** werden könn
 ## Auto fahren
 
 <table border="1"><tr><td><b>WICHTIG!</b><br />
-Ab etwa <b>40 Spielern</b> auf dem Server besteht eine <b>erhöhte Gefahr durch Micro-Lags, Base-Lags oder sonstige belastungsbedingte Spielefehler</b>, sodass Fahrzeuge zunehmend unkontrollierbar und durch unbeabsichtigte <b>Unfälle</b> zerstört werden können. Daher sollten in Peak-Zeiten die Spielerzahlen in regelmäßigen Abständen im Auge behalten werden (Pause/Break-Taste) bzw. die Fahrzeuge ggfs. <b>besser stehen gelassen</b> werden!</td></tr></table>
+Ab etwa <b>40 Spielern</b> auf dem Server besteht eine <b>erhöhte Gefahr durch Micro-Lags, Base-Lags oder sonstige belastungsbedingte Spielefehler</b>, sodass Fahrzeuge zunehmend unkontrollierbar und durch unbeabsichtigte <b>Unfälle</b> zerstört werden können. Daher sollte zu Peak-Zeiten die Spieleranzahl regelmäßig im Auge behalten werden (Pause/Break-Taste) bzw. die Fahrzeuge ggfs. <b>besser stehen gelassen</b> werden!</td></tr></table>
 
 * das Fahren im **roten Drehzahlbereich schadet** bestimmten Fahrzeugbauteilen und sollte vermieden werden 
 * bleibt das Fahrzeug durch Unfall oder unsachgemäßen Umgang liegen, kontrolliert am besten **Reifen, Kühler, Batterie und Zündkerze** bzw. ersetzt diese bei Bedarf
