@@ -24,8 +24,8 @@ Fahrzeuge sind vor allem aus balancetechnischen Gründen vor allem **beim Cartra
 
 ## Fahrzeugregelung
 
-* **pro Spieler ist ausnahmslos nur ein Fahrzeug** erlaubt (kein Multi-Accounting!)
-* **bei Gruppen** über 3 Spielern sind **maximal 3 Fahrzeuge** zulässig
+* **pro Spieler ist ausnahmslos nur ein Fahrzeug** zulässig (kein Multi-Accounting!)
+* **bei Gruppen** über 3 Spielern sind **maximal 3 Fahrzeuge** erlaubt
 * **kein längeres Abstellen von Fahrzeugen in den Trader-Savezones** (länger als 2 Tage)
   * Fahrzeuge, die **dauerhaft (4 Tage) unbewegt wild auf der Karte stehen oder bei einem Trader** geparkt sind, werden **abgeschleppt** und können nur mit dem passenden Schlüssel und **gegen Gebühr wieder ausgelöst** werden.
   * Werden Fahrzeuge nicht ausgelöst, kommt es nach einer angemessenen Wartezeit samt Inhalt zur **Versteigerung oder Verschrottung**. 
