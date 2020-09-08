@@ -44,7 +44,7 @@ Da **Schlüssel NICHT von Admins/Supportern erstellt oder ersetzt** werden könn
 ## Auto fahren
 
 <table border="1"><tr><td><b>WICHTIG!</b><br />
-Ab etwa <b>40 Spielern</b> auf dem Server besteht eine <b>erhöhte Gefahr durch Micro-Lags, Base-Lags oder sonstige belastungsbedingte Spielefehler</b>, sodass Fahrzeuge zunehmend unkontrollierbar und durch unbeabsichtigte <b>Unfälle</b> zerstört werden können. Daher sollten in Peak-Zeiten die Spielerzahlen in regelnmäßigen Abständen im Auge behalten werden (Pause/Break-Taste) bzw. die Fahrzeuge ggfs. <b>besser stehen gelassen</b> werden!</td></tr></table>
+Ab etwa <b>40 Spielern</b> auf dem Server besteht eine <b>erhöhte Gefahr durch Micro-Lags, Base-Lags oder sonstige belastungsbedingte Spielefehler</b>, sodass Fahrzeuge zunehmend unkontrollierbar und durch unbeabsichtigte <b>Unfälle</b> zerstört werden können. Daher sollten in Peak-Zeiten die Spielerzahlen in regelmäßigen Abständen im Auge behalten werden (Pause/Break-Taste) bzw. die Fahrzeuge ggfs. <b>besser stehen gelassen</b> werden!</td></tr></table>
 
 * das Fahren im **roten Drehzahlbereich schadet** bestimmten Fahrzeugbauteilen und sollte vermieden werden 
 * bleibt das Fahrzeug durch Unfall oder unsachgemäßen Umgang liegen, kontrolliert am besten **Reifen, Kühler, Batterie und Zündkerze** bzw. ersetzt diese bei Bedarf
