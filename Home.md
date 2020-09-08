@@ -28,6 +28,8 @@ Es kann auch auf der gesamten Karte im Rahmen der Möglichkeiten von DayZ **Role
 
 Ermöglicht wird das alles u.a. durch handverlesene Mods, sorgfältig gestaltetem Content und performanter Serverhardware. Damit das auch so bleibt, finden regelmäßige **Server-Restarts** im Abstand von vier Stunden statt, beginnend mit 12 Uhr MEZ, also jeweils um **12.00, 18.00, 22.00, 24.00, 04.00, und 08.00 Uhr**.
 
+### Community
+
 Für **Fragen, Mitspielersuche oder Anregungen** steht Euch unser **Dreierpasch-Teamspeak (IP 194.26.183.8:9987)** mit aktiven Admins und Supportern zur Verfügung.
 Aktuelle Informationen zum Server, Veranstaltungen oder Fragen und Anregungen findet Ihr in unserer Steamgruppe [DreierPasch Community](https://steamcommunity.com/profiles/76561198967909657/) bzw. auf [Discord](https://discord.gg/Sfzfmut): https://discord.me/dreierpasch 
 
