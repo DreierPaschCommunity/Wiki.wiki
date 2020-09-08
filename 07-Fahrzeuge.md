@@ -3,6 +3,7 @@
 
 <table border="0"><tr><td><b>Inhalt</b><br />
 <a href="#allgemeine-infos-zu-fahrzeugen">Allgemeine Infos zu Fahrzeugen</a><br />
+&nbsp;&nbsp;&nbsp;<a href="#fahrzeugregelung">Fahrzeugregelung</a><br />
 &nbsp;&nbsp;&nbsp;<a href="#fahrzeugkauf">Fahrzeugkauf</a><br />
 &nbsp;&nbsp;&nbsp;<a href="#auto-fahren">Auto fahren</a><br />
 &nbsp;&nbsp;&nbsp;<a href="#sicher-parken">Sicher parken</a><br />
@@ -17,12 +18,16 @@
 
 # Allgemeine Infos zu Fahrzeugen
 
-* Beim Cartrader erhältlich, können nicht gefunden werden
-* Können repariert werden - **bestimmtes Werkzeug dazu erforderlich??**
-* Müssen betankt werden (Benzinkanister)
-  * **Sind Zapfsäulen in der Standalone funktional?**
-  * **Brauchen Autos auch Öl?**
-* Regel: ausnahmslos nur ein Fahrzeug pro Spieler! (kein Multi-Accounting!)
+Sie sind bequem, geräumig, und alles geht schneller mit ihnen. 
+
+Fahrzeuge sind vor allem aus balancetechnischen Gründen vor allem **beim Cartrader erhältlich** und können nicht gefunden bzw. aus einzelnen Fahrzeugteilen zusammengebaut werden. Sie benötigen zum Betrieb eine **Autobatterie, Motoröl und Benzin**. Letzteres kann üblicherweise in **Kanistern** gefunden oder gekauft werden. Zum Betanken einfach einen mit Kraftstoff gefüllten Kanister in die Hand nehmen und beim Tankdeckel des Fahrzeugs die entsprechende Option wählen. Ist ein Kanister leer, kann er bei **Tankstellen-Zapfsäulen wiederaufgefüllt** werden.
+
+
+## Fahrzeugregelung
+
+* **pro Spieler ist ausnahmslos nur ein Fahrzeug** erlaubt (kein Multi-Accounting!)
+* **bei Gruppen** über 3 Spielern sind **maximal 3 Fahrzeuge** zulässig
+* Fahrzeuge zählen nicht als Speichermedium! Beachtet bitte zusätzlich die fahrzeugrelevanten [Purge Day Regeln](https://github.com/DreierPaschCommunity/Wiki/wiki/01---Allgemeines#purge-day)!
 
 
 ## Fahrzeugkauf
@@ -39,10 +44,10 @@ Da **Schlüssel NICHT von Admins/Supportern erstellt oder ersetzt** werden könn
 <table border="1"><tr><td><b>WICHTIG!</b><br />
 Ab etwa <b>40 Spielern</b> auf dem Server besteht eine <b>erhöhte Gefahr durch Micro-Lags, Base-Lags oder sonstige belastungsbedingte Spielefehler</b>, sodass Fahrzeuge zunehmend unkontrollierbar und durch unbeabsichtigte <b>Unfälle</b> zerstört werden können. Daher sollten in Peak-Zeiten die Spielerzahlen in regelnmäßigen Abständen im Auge behalten werden (Pause/Break-Taste) bzw. die Fahrzeuge ggfs. <b>besser stehen gelassen</b> werden!</td></tr></table>
 
-* das Fahren im **roten Drehzahlbereich schadet** bestimmten Autoteilen und sollte vermieden werden 
-* bleibt das Fahrzeug durch Unfall oder unsachgemäßen Umgang liegen, kontrolliert am besten **Kühler, Batterie und Zündkerze** bzw. ersetzt diese bei Bedarf
+* das Fahren im **roten Drehzahlbereich schadet** bestimmten Fahrzeugbauteilen und sollte vermieden werden 
+* bleibt das Fahrzeug durch Unfall oder unsachgemäßen Umgang liegen, kontrolliert am besten **Reifen, Kühler, Batterie und Zündkerze** bzw. ersetzt diese bei Bedarf
 * ist das Fahrzeug einmal **festgefahren**, ist es nicht ratsam zu versuchen dieses selbst zu befreien. Nutzt stattdessen besser die fachgerechten Dienste des **Motorcenters oder Serversupports**!
-* fahrt nicht zu schnell und **achtet auf andere Spieler**! Im Bedarfsfall einfach mal ne Runde Need For Speed oder Wreckfest in Betracht ziehen ;-)
+* fahrt nicht zu schnell und **achtet auf andere Spieler**! Im Zweifelsfall einfach mal ne Runde Need For Speed oder Wreckfest in Erwägung ziehen ;-)
 
 ## Sicher parken
 
@@ -51,7 +56,7 @@ Es wird empfohlen, **Fahrzeuge nur auf ebenen, hindernisfreien Flächen abzustel
 * schiefe, abfallende Flächen oder Hindernisse sowie erhöhte Böden bergen für dort geparkte Autos bei Serverrestarts die **Gefahr abzurutschen, umzukippen und/oder zerstört** zu werden.
 * Fahrzeuge bitte **nicht dauerhaft in Trader-Safezones abstellen**
   * 'dauerhaft' meint hier länger als 2 Tage, siehe [**PVE Regeln**](https://github.com/DreierPaschCommunity/Wiki/wiki/01---Allgemeines#pve-regeln-). Die Safezones schützen zudem auch keine Fahrzeuge vor Schaden, sondern ausschließlich Spieler.
-  * Fahrzeuge, die für **längere Zeit unbewegt wild auf der Karte stehen oder bei einem Trader** geparkt sind, werden abgeschleppt und können nur mit dem passenden Schlüssel und **gegen Gebühr wieder ausgelöst** werden. Werden Fahrzeuge nicht ausgelöst, kommt es nach einer angemessenen Wartezeit samt Inhalt zur **Versteigerung oder wird verschrottet**. 
+  * Fahrzeuge, die für **längere Zeit unbewegt wild auf der Karte stehen oder bei einem Trader** geparkt sind, werden abgeschleppt und können nur mit dem passenden Schlüssel und **gegen Gebühr wieder ausgelöst** werden. Werden Fahrzeuge nicht ausgelöst, kommt es nach einer angemessenen Wartezeit samt Inhalt zur **Versteigerung oder Verschrottung**. 
 
 
 # Verfügbare Fahrzeuge
@@ -124,6 +129,7 @@ Ebenfalls deutsche Wertarbeit aus der Zeit *davor*. Seit 1990 luxuriöses Status
 
 #### Mods
 * **DPC_ServerpackV4** by Forrester - https://steamcommunity.com/sharedfiles/filedetails/?id=2020982132
+
 
 
 
