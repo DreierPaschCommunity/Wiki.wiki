@@ -36,7 +36,9 @@ Da **Schlüssel NICHT von Admins/Supportern erstellt oder ersetzt** werden könn
 
 ## Auto fahren
 
-* **WICHTIG**: ab etwa **40 Spielern** auf dem Server besteht eine **erhöhte Gefahr durch Micro-Lags, Base-Lags oder sonstige belastungsbedingte Spielefehler**, sodass Fahrzeuge zunehmend unkontrollierbar und durch unbeabsichtigte **Unfälle** zerstört werden können. Daher sollten in Peak-Zeiten die Spielerzahlen in regelnmäßigen Abständen im Auge behalten werden (Pause/Break-Taste) bzw. die Fahrzeuge ggfs. **besser stehen gelassen** werden!
+<table border="1"><tr><td><b>WICHTIG!</b><br />
+Ab etwa <b>40 Spielern</b> auf dem Server besteht eine <b>erhöhte Gefahr durch Micro-Lags, Base-Lags oder sonstige belastungsbedingte Spielefehler</b>, sodass Fahrzeuge zunehmend unkontrollierbar und durch unbeabsichtigte <b>Unfälle</b> zerstört werden können. Daher sollten in Peak-Zeiten die Spielerzahlen in regelnmäßigen Abständen im Auge behalten werden (Pause/Break-Taste) bzw. die Fahrzeuge ggfs. <b>besser stehen gelassen</b> werden!</td></tr></table>
+
 * das Fahren im **roten Drehzahlbereich schadet** bestimmten Autoteilen und sollte vermieden werden 
 * bleibt das Fahrzeug durch Unfall oder unsachgemäßen Umgang liegen, kontrolliert am besten **Kühler, Batterie und Zündkerze** bzw. ersetzt diese bei Bedarf
 * ist das Fahrzeug einmal **festgefahren**, ist es nicht ratsam zu versuchen dieses selbst zu befreien. Nutzt stattdessen besser die fachgerechten Dienste des **Motorcenters oder Serversupports**!
@@ -48,7 +50,7 @@ Es wird empfohlen, **Fahrzeuge nur auf ebenen, hindernisfreien Flächen abzustel
 
 * schiefe, abfallende Flächen oder Hindernisse sowie erhöhte Böden bergen für dort geparkte Autos bei Serverrestarts die **Gefahr abzurutschen, umzukippen und/oder zerstört** zu werden.
 * Fahrzeuge bitte **nicht dauerhaft in Trader-Safezones abstellen**
-  * 'dauerhaft' meint hier länger als 2 Tage, siehe [**PVE Regeln**](https://github.com/DreierPaschCommunity/Wiki/wiki/01--Allgemeines#pve-regeln-). Die Safezones schützen zudem auch keine Fahrzeuge vor Schaden, sondern ausschließlich Spieler.
+  * 'dauerhaft' meint hier länger als 2 Tage, siehe [**PVE Regeln**](https://github.com/DreierPaschCommunity/Wiki/wiki/01---Allgemeines#pve-regeln-). Die Safezones schützen zudem auch keine Fahrzeuge vor Schaden, sondern ausschließlich Spieler.
   * Fahrzeuge, die für **längere Zeit unbewegt wild auf der Karte stehen oder bei einem Trader** geparkt sind, werden abgeschleppt und können nur mit dem passenden Schlüssel und **gegen Gebühr wieder ausgelöst** werden. Werden Fahrzeuge nicht ausgelöst, kommt es nach einer angemessenen Wartezeit samt Inhalt zur **Versteigerung oder wird verschrottet**. 
 
 
