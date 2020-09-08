@@ -1,4 +1,3 @@
-
 <img src="https://i.imgur.com/mlgWMZR.png" width="300" align="right" style="vertical-align:middle;margin:100px 50px">
 
 <table border="0"><tr><td><b>Inhalt</b><br />
@@ -27,6 +26,9 @@ Fahrzeuge sind vor allem aus balancetechnischen Gründen vor allem **beim Cartra
 
 * **pro Spieler ist ausnahmslos nur ein Fahrzeug** erlaubt (kein Multi-Accounting!)
 * **bei Gruppen** über 3 Spielern sind **maximal 3 Fahrzeuge** zulässig
+* **kein längeres Abstellen von Fahrzeugen in den Trader-Savezones** (länger als 2 Tage)
+  * Fahrzeuge, die **dauerhaft (4 Tage) unbewegt wild auf der Karte stehen oder bei einem Trader** geparkt sind, werden **abgeschleppt** und können nur mit dem passenden Schlüssel und **gegen Gebühr wieder ausgelöst** werden.
+  * Werden Fahrzeuge nicht ausgelöst, kommt es nach einer angemessenen Wartezeit samt Inhalt zur **Versteigerung oder Verschrottung**. 
 * Fahrzeuge zählen nicht als Speichermedium! Beachtet bitte zusätzlich die fahrzeugrelevanten [Purge Day Regeln](https://github.com/DreierPaschCommunity/Wiki/wiki/01---Allgemeines#purge-day)!
 
 
@@ -51,12 +53,9 @@ Ab etwa <b>40 Spielern</b> auf dem Server besteht eine <b>erhöhte Gefahr durch 
 
 ## Sicher parken
 
-Es wird empfohlen, **Fahrzeuge nur auf ebenen, hindernisfreien Flächen abzustellen**, und möglichst keine Scheunen oder Hallen mit erhöhtem Boden als Garage zu verwenden.
-
+* es wird empfohlen, **Fahrzeuge nur auf ebenen, hindernisfreien Flächen abzustellen**, und möglichst keine Scheunen oder Hallen mit erhöhtem Boden als Garage zu verwenden.
 * schiefe, abfallende Flächen oder Hindernisse sowie erhöhte Böden bergen für dort geparkte Autos bei Serverrestarts die **Gefahr abzurutschen, umzukippen und/oder zerstört** zu werden.
-* Fahrzeuge bitte **nicht dauerhaft in Trader-Safezones abstellen**
-  * 'dauerhaft' meint hier länger als 2 Tage, siehe [**PVE Regeln**](https://github.com/DreierPaschCommunity/Wiki/wiki/01---Allgemeines#pve-regeln-). Die Safezones schützen zudem auch keine Fahrzeuge vor Schaden, sondern ausschließlich Spieler.
-  * Fahrzeuge, die für **längere Zeit unbewegt wild auf der Karte stehen oder bei einem Trader** geparkt sind, werden abgeschleppt und können nur mit dem passenden Schlüssel und **gegen Gebühr wieder ausgelöst** werden. Werden Fahrzeuge nicht ausgelöst, kommt es nach einer angemessenen Wartezeit samt Inhalt zur **Versteigerung oder Verschrottung**. 
+* Fahrzeuge bitte **nicht dauerhaft in Trader-Safezones abstellen** (siehe [oben](https://github.com/DreierPaschCommunity/Wiki/wiki/07-fahrzeuge#fahrzeugregelung))! Die Safezones schützen zudem auch keine Fahrzeuge vor Schaden, sondern ausschließlich Spieler.
 
 
 # Verfügbare Fahrzeuge
@@ -129,9 +128,6 @@ Ebenfalls deutsche Wertarbeit aus der Zeit *davor*. Seit 1990 luxuriöses Status
 
 #### Mods
 * **DPC_ServerpackV4** by Forrester - https://steamcommunity.com/sharedfiles/filedetails/?id=2020982132
-
-
-
 
 
 
