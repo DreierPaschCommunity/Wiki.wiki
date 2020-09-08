@@ -32,7 +32,7 @@ Da **Schlüssel NICHT von Admins/Supportern erstellt oder ersetzt** werden könn
 * beim Kauf eines Autos möglichst **keinen Gegenstand in der Hand** halten, sonst kann es passieren, dass trotz Kauf kein Schlüssel im Inventar erscheint
 * wenigstens **2 Slots frei** haben, optimalerweise im Hoseninventar
 * es wird beim Kauf eines Fahrzeuges empfohlen, auch gleich einen **Ersatzschlüssel** zu erwerben
-  * zum Kauf eines Ersatzschlüssels den Originalschlüssel in die Hand nehmen und im Tradermenü einen 'Duplicated Key' kaufen.
+  * zum Kauf eines Ersatzschlüssels den Originalschlüssel in die Hand nehmen und im Tradermenü einen '**Duplicated Key**' kaufen.
 
 ## Auto fahren
 
