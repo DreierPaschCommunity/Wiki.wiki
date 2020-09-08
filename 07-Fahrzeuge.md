@@ -3,6 +3,10 @@
 
 <table border="0"><tr><td><b>Inhalt</b><br />
 <a href="#allgemeine-infos-zu-fahrzeugen">Allgemeine Infos zu Fahrzeugen</a><br />
+&nbsp;&nbsp;&nbsp;<a href="#fahrzeugkauf">Fahrzeugkauf</a><br />
+&nbsp;&nbsp;&nbsp;<a href="#auto-fahren">Auto fahren</a><br />
+&nbsp;&nbsp;&nbsp;<a href="#sicher-parken">Sicher parken</a><br />
+<a href="#verfügbare-fahrzeuge">Verfügbare Fahrzeuge</a><br />
 &nbsp;&nbsp;&nbsp;<a href="#lada-offroad-hatchback-">Lada Offroad Hatchback</a><br />
 &nbsp;&nbsp;&nbsp;<a href="#golf-ii-">Golf II</a><br />
 &nbsp;&nbsp;&nbsp;<a href="#sedan-">Sedan</a><br />
@@ -20,6 +24,35 @@
   * **Brauchen Autos auch Öl?**
 * Regel: ausnahmslos nur ein Fahrzeug pro Spieler! (kein Multi-Accounting!)
 
+
+## Fahrzeugkauf
+
+Da **Schlüssel NICHT von Admins/Supportern erstellt oder ersetzt** werden können, folgende Empfehlungen:
+
+* beim Kauf eines Autos möglichst **keinen Gegenstand in der Hand** halten, sonst kann es passieren, dass trotz Kauf kein Schlüssel im Inventar erscheint
+* wenigstens **2 Slots frei** haben, optimalerweise im Hoseninventar
+* es wird beim Kauf eines Fahrzeuges empfohlen, auch gleich einen **Ersatzschlüssel** zu erwerben
+  * zum Kauf eines Ersatzschlüssels den Originalschlüssel in die Hand nehmen und im Tradermenü einen 'Duplicated Key' kaufen.
+
+## Auto fahren
+
+* **WICHTIG**: ab etwa **40 Spielern** auf dem Server besteht eine **erhöhte Gefahr durch Micro-Lags, Base-Lags oder sonstige belastungsbedingte Spielefehler**, sodass Fahrzeuge zunehmend unkontrollierbar und durch unbeabsichtigte **Unfälle** zerstört werden können. Daher sollten in Peak-Zeiten die Spielerzahlen in regelnmäßigen Abständen im Auge behalten werden (Pause/Break-Taste) bzw. die Fahrzeuge ggfs. **besser stehen gelassen** werden!
+* das Fahren im **roten Drehzahlbereich schadet** bestimmten Autoteilen und sollte vermieden werden 
+* bleibt das Fahrzeug durch Unfall oder unsachgemäßen Umgang liegen, kontrolliert am besten **Kühler, Batterie und Zündkerze** bzw. ersetzt diese bei Bedarf
+* ist das Fahrzeug einmal **festgefahren**, ist es nicht ratsam zu versuchen dieses selbst zu befreien. Nutzt stattdessen besser die fachgerechten Dienste des **Motorcenters oder Serversupports**!
+* fahrt nicht zu schnell und **achtet auf andere Spieler**! Im Bedarfsfall einfach mal ne Runde Need For Speed oder Wreckfest in Betracht ziehen ;-)
+
+## Sicher parken
+
+Es wird empfohlen, **Fahrzeuge nur auf ebenen, hindernisfreien Flächen abzustellen**, und möglichst keine Scheunen oder Hallen mit erhöhtem Boden als Garage zu verwenden.
+
+* schiefe, abfallende Flächen oder Hindernisse sowie erhöhte Böden bergen für dort geparkte Autos bei Serverrestarts die **Gefahr abzurutschen, umzukippen und/oder zerstört** zu werden.
+* Fahrzeuge bitte **nicht dauerhaft in Trader-Safezones abstellen**
+  * 'dauerhaft' meint hier länger als 2 Tage, siehe [**PVE Regeln**](https://github.com/DreierPaschCommunity/Wiki/wiki/01-Allgemeines#pve-regeln-). Die Safezones schützen zudem auch keine Fahrzeuge vor Schaden, sondern ausschließlich Spieler.
+  * Fahrzeuge, die für **längere Zeit unbewegt wild auf der Karte stehen oder bei einem Trader** geparkt sind, werden abgeschleppt und können nur mit dem passenden Schlüssel und **gegen Gebühr wieder ausgelöst** werden. Werden Fahrzeuge nicht ausgelöst, kommt es nach einer angemessenen Wartezeit samt Inhalt zur **Versteigerung oder wird verschrottet**. 
+
+
+# Verfügbare Fahrzeuge
 
 ### Lada Offroad Hatchback <img src="https://i.imgur.com/8LJbYGT.jpg" width="250" align="right" style="vertical-align:middle;margin:100px 50px">
 
@@ -89,6 +122,8 @@ Ebenfalls deutsche Wertarbeit aus der Zeit *davor*. Seit 1990 luxuriöses Status
 
 #### Mods
 * **DPC_ServerpackV4** by Forrester - https://steamcommunity.com/sharedfiles/filedetails/?id=2020982132
+
+
 
 
 
