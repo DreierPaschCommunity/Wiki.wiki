@@ -25,7 +25,7 @@ Die Bauverbotszonen sind auf der Karte "Serverzonen" eingezeichnet. (https://i.i
 * das Zubauen von Wegen und Durchfahrtsstraßen ist nicht erlaubt
 
 ## Speichermedien
-Diese Vorgaben gelten für die GESAMTE Karte und das Umgehen dieser Regelung inkl. der Fahrzeugregelung mittels mehrfachen Accounts ist verboten!
+Diese Vorgaben gelten für die GESAMTE Karte und das Umgehen dieser Regelung inkl. der [Fahrzeugregelung](https://github.com/DreierPaschCommunity/Wiki/wiki/07-fahrzeuge#fahrzeugregelung) mittels mehrfachen Accounts ist verboten!
  
 * **pro Spieler** sind 1 Zelt, 2 Fässer und eine craftbare Waffenwand erlaubt
 * **pro Spieler** sind zusätzlich 5 beliebige **Basegestaltungselemente** (Kühlschranke, Mülltonnen, Gunracks, Militärschränke, Werkbänke, Spinde, Wasserfässer) erlaubt (https://i.imgur.com/reXL38H.jpg)
@@ -114,6 +114,7 @@ Die **Basebauelemente** aus dem DayZ Grundspiel (Vanilla) und Simple Base verfü
 * **BuildAnywhere_v3** by [G.P.]NOlZZ(MC2) - https://steamcommunity.com/sharedfiles/filedetails/?id=1854626456
 * **MunghardsItempack** by Munghard - https://steamcommunity.com/sharedfiles/filedetails/?id=1734713776
 * **MuchStuffPack** by Helkhiana - https://steamcommunity.com/sharedfiles/filedetails/?id=1991570984
+
 
 
 
