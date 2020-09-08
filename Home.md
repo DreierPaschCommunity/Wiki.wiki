@@ -1,11 +1,10 @@
 
-
 ![](https://i.imgur.com/vJSXq84.png)
 
 # DreierPasch Community Chernarus Server PVE/PVP/RP
 
 **Play your game as you want**:<br />
-Unser Serverkonzept erlaubt Euch **alle Aspekte von DayZ** zu spielen und zu erleben. 
+Unser Serverkonzept erlaubt Euch **alle Aspekte von DayZ** zu spielen und zu erleben.
 
 <img src="https://i.imgur.com/wQS2zrg.jpg" alt="DPC Karte" width="300" align="right" style="vertical-align:middle;margin:100px 50px">
 
@@ -26,10 +25,13 @@ Es kann auch auf der gesamten Karte im Rahmen der Möglichkeiten von DayZ **Role
 
 ... und natürlich auch immer wieder Custom-Events mit verschiedensten Themen und/oder Settings!
 
+Ermöglicht wird das alles u.a. durch handverlesene Mods, sorgfältig gestaltetem Content und performanter Serverhardware. Damit das auch so bleibt, finden regelmäßige **Server-Restarts** im Abstand von vier Stunden statt, beginnend mit 12 Uhr MEZ, also jeweils um **12h, 18h, 22h, 24h, 4h und 8h**.
+
 Für **Fragen, Mitspielersuche oder Anregungen** steht Euch unser **Dreierpasch-Teamspeak (IP 194.26.183.8:9987)** mit aktiven Admins und Supportern zur Verfügung.
 Aktuelle Informationen zum Server, Veranstaltungen oder Fragen und Anregungen findet Ihr in unserer Steamgruppe [DreierPasch Community](https://steamcommunity.com/profiles/76561198967909657/) bzw. auf [Discord](https://discord.gg/Sfzfmut): https://discord.me/dreierpasch 
 
 ### Wir wünschen Euch viel Spaß auf unserem Server!
+
 
 
 
