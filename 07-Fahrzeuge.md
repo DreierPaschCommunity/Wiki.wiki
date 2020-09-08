@@ -48,7 +48,7 @@ Es wird empfohlen, **Fahrzeuge nur auf ebenen, hindernisfreien Flächen abzustel
 
 * schiefe, abfallende Flächen oder Hindernisse sowie erhöhte Böden bergen für dort geparkte Autos bei Serverrestarts die **Gefahr abzurutschen, umzukippen und/oder zerstört** zu werden.
 * Fahrzeuge bitte **nicht dauerhaft in Trader-Safezones abstellen**
-  * 'dauerhaft' meint hier länger als 2 Tage, siehe [**PVE Regeln**](https://github.com/DreierPaschCommunity/Wiki/wiki/01-Allgemeines#pve-regeln-). Die Safezones schützen zudem auch keine Fahrzeuge vor Schaden, sondern ausschließlich Spieler.
+  * 'dauerhaft' meint hier länger als 2 Tage, siehe [**PVE Regeln**](https://github.com/DreierPaschCommunity/Wiki/wiki/01--Allgemeines#pve-regeln-). Die Safezones schützen zudem auch keine Fahrzeuge vor Schaden, sondern ausschließlich Spieler.
   * Fahrzeuge, die für **längere Zeit unbewegt wild auf der Karte stehen oder bei einem Trader** geparkt sind, werden abgeschleppt und können nur mit dem passenden Schlüssel und **gegen Gebühr wieder ausgelöst** werden. Werden Fahrzeuge nicht ausgelöst, kommt es nach einer angemessenen Wartezeit samt Inhalt zur **Versteigerung oder wird verschrottet**. 
 
 
