@@ -72,12 +72,14 @@ Konsumiert man **alkoholische Getränke** wird der Charakter berauscht.
 * Keine Medizin verschwenden - **mehrere Pillen** des selben Typs kurz hintereinander zu nehmen bringt **keine Wirkungssteigerung**. Es wird daher empfohlen abzuwarten, bis das Pillensymbol nach Einnahme verschwindet, bevor man bei Bedarf eine weitere Pille nimmt.
 * Am erholsamsten ist **Schlaf an einem warmen Feuer in der Nacht** - damit ist eine 100%-Erholung möglich. Schläft man tagsüber in der Nähe eines Feuers, erreicht man eine 75%-Erholung - fehlt unabhängig von der Tageszeit das Feuer ganz, ist maximal eine 50%-Erholung möglich. Zusätzlich besteht die Gefahr einer Erkältung/Grippe.
 
-<table border="2"><tr><td><b>WICHTIG VOR SERVER-RESTART</b><br />
+<table border="1"><tr><td><b>WICHTIG vor Server-Restart</b><br />
 <br />
-Behaltet die Uhrzeit im Auge bzw. die Restart-Benachrichtigungen des Servers! Der Charakter sollte <b>beim Server-Restart nicht ohnmächtig/bewußtlos</b>, und eine <b>Blutmenge von mindestens 3000</b> haben (Blut-Symbol blinkt nicht), <b>sonst</b> erwacht der Charakter erst wieder als <b>neuer BAMBI/Freshspawn</b>!</td></tr></table>
+Behaltet die Uhrzeit im Auge bzw. die Restart-Benachrichtigungen des Servers. Der Charakter sollte <b>beim Server-Restart nicht ohnmächtig/bewußtlos</b>, und eine <b>Blutmenge von mindestens 3000</b> haben (Blut-Symbol blinkt nicht) um zu vermeiden, dass der Charakter als <b>Bambi</b> wiedererwacht! Fragt im Notfall einfach rechtzeitig nach Hilfe.</td></tr></table>
 
 
 ***
 
 #### Mods
 * **MedicalAttention** by Lucian - https://steamcommunity.com/sharedfiles/filedetails/?id=1735691552
+
+
