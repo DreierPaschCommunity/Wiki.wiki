@@ -24,7 +24,7 @@ Es kann auch auf der gesamten Karte im Rahmen der Möglichkeiten von DayZ **Role
 
 ... und natürlich auch immer wieder Custom-Events mit verschiedensten Themen und/oder Settings!
 
-Ermöglicht wird das alles u.a. durch handverlesene Mods, sorgfältig gestaltetem Content und performanter Serverhardware. Regelmäßige **[Server-Restarts](https://github.com/DreierPaschCommunity/Wiki/wiki/03-Gesundheit#wichtige-hinweise)** im Abstand von vier Stunden beginnend mit 12 Uhr MEZ begünstigen die Performance zusätzlich, also jeweils um **12.00, 16.00, 20.00, 24.00, 04.00, und 08.00 Uhr**.
+Ermöglicht wird das alles u.a. durch handverlesene Mods, sorgfältig gestalteten Content und performanter Serverhardware. Regelmäßige **[Server-Restarts](https://github.com/DreierPaschCommunity/Wiki/wiki/03-Gesundheit#wichtige-hinweise)** im Abstand von vier Stunden beginnend mit 12 Uhr MEZ begünstigen die Performance zusätzlich, also jeweils um **12.00, 16.00, 20.00, 24.00, 04.00, und 08.00 Uhr**.
 
 ### Community
 
