@@ -6,7 +6,7 @@
 &nbsp;&nbsp;&nbsp;<a href="#fahrzeugkauf">Fahrzeugkauf</a><br />
 &nbsp;&nbsp;&nbsp;<a href="#auto-fahren">Auto fahren</a><br />
 &nbsp;&nbsp;&nbsp;<a href="#sicher-parken">Sicher parken</a><br />
-<a href="#verfügbare-fahrzeuge">Verfügbare Fahrzeuge</a><br />
+<a href="#erhältliche-fahrzeuge">Erhältliche Fahrzeuge</a><br />
 &nbsp;&nbsp;&nbsp;<a href="#lada-offroad-hatchback-">Lada Offroad Hatchback</a><br />
 &nbsp;&nbsp;&nbsp;<a href="#golf-ii-">Golf II</a><br />
 &nbsp;&nbsp;&nbsp;<a href="#sedan-">Sedan</a><br />
@@ -58,7 +58,7 @@ Ab etwa <b>40 Spielern</b> auf dem Server besteht eine <b>erhöhte Gefahr durch 
 * Fahrzeuge bitte **nicht dauerhaft in Trader-Safezones abstellen** (siehe [oben](https://github.com/DreierPaschCommunity/Wiki/wiki/07-fahrzeuge#fahrzeugregelung))! Die Safezones schützen zudem auch keine Fahrzeuge vor Schaden, sondern ausschließlich Spieler.
 
 
-# Verfügbare Fahrzeuge
+# Erhältliche Fahrzeuge
 
 ### Lada Offroad Hatchback <img src="https://i.imgur.com/8LJbYGT.jpg" width="250" align="right" style="vertical-align:middle;margin:100px 50px">
 
