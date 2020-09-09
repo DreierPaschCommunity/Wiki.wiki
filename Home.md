@@ -29,7 +29,7 @@ Ermöglicht wird das alles u.a. durch handverlesene Mods, sorgfältig gestaltete
 ### Community
 
 Für **Fragen, Mitspielersuche oder Anregungen** steht Euch unser **Dreierpasch-Teamspeak (IP 194.26.183.8:9987)** mit aktiven Admins und Supportern zur Verfügung.
-Aktuelle Informationen zum Server, Veranstaltungen oder Fragen und Anregungen findet Ihr in unserer Steamgruppe [DreierPasch Community](https://steamcommunity.com/profiles/76561198967909657/) bzw. auf [Discord](https://discord.gg/Sfzfmut): https://discord.me/dreierpasch - keine Scheu, komm einfach mit dazu!
+Aktuelle Informationen zum Server, Veranstaltungen oder Fragen und Anregungen findet Ihr in unserer Steamgruppe [DreierPasch Community](https://steamcommunity.com/profiles/76561198967909657/) bzw. auf [Discord](https://discord.gg/Sfzfmut): discord.me/dreierpasch - keine Scheu, komm einfach mit dazu!
 
 ### Wir wünschen Euch viel Spaß auf unserem Server!<br />
 <br />
