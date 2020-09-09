@@ -1,8 +1,3 @@
-```diff
-TEMPORÄRER HINWEIS:
-- FEHLT: erweiterte Texte von @Future
-```
-
 <img src="https://imgur.com/f7e1bgH.png" width="300" align="right" style="vertical-align:middle;margin:100px 50px">
 
 <table border="0"><tr><td><b>Inhalt</b><br />
