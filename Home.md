@@ -1,5 +1,3 @@
-
-
 ![](https://i.imgur.com/vJSXq84.png)
 
 # DreierPasch Community Chernarus Server PVE/PVP/RP
@@ -17,24 +15,25 @@ Die Regeln für das PVE und PVP Gebiet findet Ihr auch unter der Rubrik [**Allge
 
 ### RP
 
-Es kann auch auf der gesamten Karte im Rahmen der Möglichkeiten von DayZ **RolePlay** (Rollenspiel) betrieben werden. Wer am RolePlay nicht teilnehmen möchte, kann ingame "Bitte kein Roleplay!" schreiben/sagen und die Roleplayer werden Euch nicht weiter in die RP-Situation einbinden. Welche <b>RP-Rollen</b> auf unserem Server verfügbar sind, könnt Ihr unter <a href="https://github.com/DreierPaschCommunity/Wiki/wiki/01---roleplay" target="_self"><b>Roleplay</b></a> nachlesen.
+Es kann auch auf der gesamten Karte im Rahmen der Möglichkeiten von DayZ **RolePlay** (Rollenspiel) betrieben werden. Wer am RolePlay nicht teilnehmen möchte, kann ingame "Bitte kein Roleplay!" verlautbaren und die Roleplayer werden Euch nicht weiter in die RP-Situation einbinden. Welche <b>RP-Rollen</b> auf unserem Server verfügbar sind, könnt Ihr unter <a href="https://github.com/DreierPaschCommunity/Wiki/wiki/01---roleplay" target="_self"><b>Roleplay</b></a> nachlesen.
 
 ### Events
 
-* jeden **ersten Samstag** im Monat ist von 12.00 Uhr bis 24.00 Uhr **Survival Day**!
-* jeden **letzten Samstag** im Monat ist von 16.00 Uhr bis 24.00 Uhr **Purge Day**!
+* jeden **ersten Samstag** im Monat ist von 12.00 Uhr bis 24.00 Uhr **[Survival Day](https://github.com/DreierPaschCommunity/Wiki/wiki/01---Allgemeines#survival-day)**!
+* jeden **letzten Samstag** im Monat ist von 16.00 Uhr bis 24.00 Uhr **[Purge Day](https://github.com/DreierPaschCommunity/Wiki/wiki/01---Allgemeines#purge-day)**!
 
 ... und natürlich auch immer wieder Custom-Events mit verschiedensten Themen und/oder Settings!
 
-Ermöglicht wird das alles u.a. durch handverlesene Mods, sorgfältig gestaltetem Content und performanter Serverhardware. Damit das auch so bleibt, finden regelmäßige **Server-Restarts** im Abstand von vier Stunden statt, beginnend mit 12 Uhr MEZ, also jeweils um **12.00, 18.00, 22.00, 24.00, 04.00, und 08.00 Uhr**.
+Ermöglicht wird das alles u.a. durch handverlesene Mods, sorgfältig gestaltetem Content und performanter Serverhardware. Regelmäßige **[Server-Restarts](https://github.com/DreierPaschCommunity/Wiki/wiki/03-Gesundheit#wichtige-hinweise)** im Abstand von vier Stunden beginnend mit 12 Uhr MEZ begünstigen die Performance zusätzlich, also jeweils um **12.00, 16.00, 20.00, 24.00, 04.00, und 08.00 Uhr**.
 
 ### Community
 
 Für **Fragen, Mitspielersuche oder Anregungen** steht Euch unser **Dreierpasch-Teamspeak (IP 194.26.183.8:9987)** mit aktiven Admins und Supportern zur Verfügung.
-Aktuelle Informationen zum Server, Veranstaltungen oder Fragen und Anregungen findet Ihr in unserer Steamgruppe [DreierPasch Community](https://steamcommunity.com/profiles/76561198967909657/) bzw. auf [Discord](https://discord.gg/Sfzfmut): https://discord.me/dreierpasch 
+Aktuelle Informationen zum Server, Veranstaltungen oder Fragen und Anregungen findet Ihr in unserer Steamgruppe [DreierPasch Community](https://steamcommunity.com/profiles/76561198967909657/) bzw. auf [Discord](https://discord.gg/Sfzfmut): https://discord.me/dreierpasch - keine Scheu, komm einfach mit dazu!
 
 ### Wir wünschen Euch viel Spaß auf unserem Server!<br />
 <br />
+
 
 
 
