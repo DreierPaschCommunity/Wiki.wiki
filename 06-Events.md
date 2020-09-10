@@ -2,8 +2,10 @@
 
 <table border="0"><tr><td><b>Inhalt</b><br />
 <a href="#allgemeine-serverregeln">Allgemeine Infos zu Events</a><br />
-<a href="#survival-day">Survival Day</a><br />
-<a href="#purge-day">Purge Day</a><br />
+<a href="#pve-events">PVE Events</a><br />
+&nbsp;&nbsp;&nbsp;<a href="#survival-day">Survival Day</a><br />
+<a href="#pvp-events">PVP Events</a><br />
+&nbsp;&nbsp;&nbsp;<a href="#purge-day">Purge Day</a><br />
 <a href="#mods">Mods</a></td></tr></table>
 
 
@@ -11,11 +13,12 @@
 
 > "The Regels sind the Regels." - Marc Terenzi, Stripper & RTL Dschungelkönig
 
-Kurz: axtschwingende Bambi-KillerZ wirst Du bei uns nicht finden. Und falls doch, dann nur für eine recht begrenzte Zeit. ;-)
+Kurz: axtschwingende Bambi-KillerZ wirst Du bei uns nicht finden. Und falls doch, dann muß es sich sicher um einen Eventschurken handeln. ;-)
 
 
+# PVE Events
 
-# Survival Day
+## Survival Day
 
 Damit PVE-bevorzugende Spieler auch gefahrlos in den PVP Bereich gehen können, haben wir den Survival Day eingeführt.
 
@@ -30,7 +33,9 @@ Da in dieser Zeit viele Spieler bei den Militär-Hotspots, Airdrops oder dem PVP
 **Wir wünschen Euch viel Spaß am Survival Day!**
 
 
-# Purge Day
+# PVP Events
+
+## Purge Day
 
 Für etwas Abwechslung mit Spannung und Adrenalin sorgen unsere regelmäßigen Purge Days.
 
