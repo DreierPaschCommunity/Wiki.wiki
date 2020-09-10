@@ -19,8 +19,8 @@ Es kann auch auf der gesamten Karte im Rahmen der Möglichkeiten von DayZ **Role
 
 ### Events
 
-* jeden **ersten Samstag** im Monat ist von 12.00 Uhr bis 24.00 Uhr **[Survival Day](https://github.com/DreierPaschCommunity/Wiki/wiki/01---Allgemeines#survival-day)**!
-* jeden **letzten Samstag** im Monat ist von 16.00 Uhr bis 24.00 Uhr **[Purge Day](https://github.com/DreierPaschCommunity/Wiki/wiki/01---Allgemeines#purge-day)**!
+* jeden **ersten Samstag** im Monat ist von 12.00 Uhr bis 24.00 Uhr **[Survival Day](https://github.com/DreierPaschCommunity/Wiki/wiki/06-Events#survival-day)**!
+* jeden **letzten Samstag** im Monat ist von 16.00 Uhr bis 24.00 Uhr **[Purge Day](https://github.com/DreierPaschCommunity/Wiki/wiki/06-Events#purge-day)**!
 
 ... und natürlich auch immer wieder Custom-Events mit verschiedensten Themen und/oder Settings!
 
