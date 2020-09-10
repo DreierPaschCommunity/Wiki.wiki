@@ -6,6 +6,7 @@
 <a href="#simple-base-bau">Simple Base Bau</a><br />
 &nbsp;&nbsp;&nbsp;<a href="#schrittweise-bauanleitung">Schrittweise Bauanleitung</a><br />
 &nbsp;&nbsp;&nbsp;<a href="#weitere-rezepte">Weitere Rezepte</a><br />
+<a href="#neu-mit-v109-flag-pole">NEU mit v1.09: Flag Pole</a><br />
 <a href="#mods">Mods</a></td></tr></table>
 
 # Basebauregeln
@@ -104,6 +105,25 @@ Die **Basebauelemente** aus dem DayZ Grundspiel (Vanilla) und Simple Base verfü
 * Bearfur cowl: Bärenpelz + Messer
 
 
+# NEU mit v1.09: Flag Pole
+
+Der Flag Pole (Flaggenmast) ist das **neueste Bauobjekt aus DayZ Vanilla**, dem Standalone Grundspiel. Der Mast **verhindert** bei voller Ausbaustufe durch volles Hissen der Flagge das **Despawnen anderer Elemente in einem Umkreis von 60 Metern**. Die Flaggenposition sinkt dabei langsam über die Zeit, kann jedoch jederzeit vom Spieler geändert werden, also weiter gehisst bzw. heruntergelassen werden. Befindet sich die Flagge in der niedrigsten Position erlischt der Despawn-Schutz (und muss neu gehisst werden).
+
+Der Flaggenmast wird in mehreren Schritten gebaut und besteht aus folgenden Komponenten:
+
+
+Flag Pole Element     | Werkzeuge                | Materialien  
+--------------------- | ------------------------ | ------------------------------------------ 
+*Flag Pole Kit*       | -                        | 3 Kurze Stöcke + 1 Seil
+Flag Pole **Base**    | Vorschlaghammer          | 1 Log
+Flag Pole **Support** | Schaufel oder Spitzhacke | 6 Logs + 32 Steine
+Flag Pole **Pole**    | Hammer oder Beil         | 3 Logs + 60 Nägel + 1 Metalldraht + 1 Seil
+
+
+Weitere Infos bei [Gamepedia](https://dayz.gamepedia.com/Flag_Pole).
+
+
+
 
 ***
 
@@ -114,6 +134,9 @@ Die **Basebauelemente** aus dem DayZ Grundspiel (Vanilla) und Simple Base verfü
 * **BuildAnywhere_v3** by [G.P.]NOlZZ(MC2) - https://steamcommunity.com/sharedfiles/filedetails/?id=1854626456
 * **MunghardsItempack** by Munghard - https://steamcommunity.com/sharedfiles/filedetails/?id=1734713776
 * **MuchStuffPack** by Helkhiana - https://steamcommunity.com/sharedfiles/filedetails/?id=1991570984
+
+
+
 
 
 
