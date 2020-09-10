@@ -18,6 +18,7 @@ TEMPORÄRER HINWEIS:
 * Air delivery of randomly selected loot containers to randomly selected locations scattered across PVP area(??). 
 
 <br /><br />
+<img src="https://i.imgur.com/ST4LsBu.png" width="300" align="right" style="vertical-align:middle;margin:100px 50px">
 <img src="https://i.imgur.com/9uRfprY.png" width="300" align="right" style="vertical-align:middle;margin:100px 50px">
 <img src="https://i.imgur.com/lBTyhou.png" width="300" align="right" style="vertical-align:middle;margin:100px 50px">
 
