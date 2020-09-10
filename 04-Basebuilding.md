@@ -26,7 +26,7 @@ Die Bauverbotszonen sind auf der Karte "Serverzonen" eingezeichnet. (https://i.i
 * das Zubauen von Wegen und Durchfahrtsstraßen ist nicht erlaubt
 
 ## Speichermedien
-Diese Vorgaben gelten für die GESAMTE Karte und das Umgehen dieser Regelung inkl. der [Fahrzeugregelung](https://github.com/DreierPaschCommunity/Wiki/wiki/07-fahrzeuge#fahrzeugregelung) mittels mehrfachen Accounts ist verboten!
+Diese Vorgaben gelten für die GESAMTE Karte und das Umgehen dieser Regelung inkl. der [Fahrzeugregelung](https://github.com/DreierPaschCommunity/Wiki/wiki/08-fahrzeuge#fahrzeugregelung) mittels mehrfachen Accounts ist verboten!
  
 * **pro Spieler** sind 1 Zelt, 2 Fässer und eine craftbare Waffenwand erlaubt
 * **pro Spieler** sind zusätzlich 5 beliebige **Basegestaltungselemente** (Kühlschranke, Mülltonnen, Gunracks, Militärschränke, Werkbänke, Spinde, Wasserfässer) erlaubt (https://i.imgur.com/reXL38H.jpg)
