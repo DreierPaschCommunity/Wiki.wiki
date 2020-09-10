@@ -3,11 +3,9 @@
 <table border="0"><tr><td><b>Inhalt</b><br />
 <a href="#Über-dieses-wiki">Über dieses Wiki</a><br />
 <a href="#allgemeine-serverregeln">Allgemeine Serverregeln</a><br />
-<a href="#basebauregeln">Basebauregeln</a><br />
-<a href="#pve-regeln-">PVE Regeln</a><br />
-&nbsp;&nbsp;&nbsp;<a href="#survival-day">Survival Day</a><br />
-<a href="#pvp-regeln-">PVP Regeln</a><br />
-&nbsp;&nbsp;&nbsp;<a href="#purge-day">Purge Day</a><br />
+&nbsp;&nbsp;&nbsp;<a href="#basebauregeln">Basebauregeln</a><br />
+&nbsp;&nbsp;&nbsp;<a href="#pve-regeln-">PVE Regeln</a><br />
+&nbsp;&nbsp;&nbsp;<a href="#pvp-regeln-">PVP Regeln</a><br />
 <a href="#allgemeine-tipps-und-tricks">Allgemeine Tipps und Tricks</a><br />
 &nbsp;&nbsp;&nbsp;<a href="#maus--tastatur">Maus & Tastatur</a><br />
 &nbsp;&nbsp;&nbsp;<a href="#tastaturkommandos">Tastaturkommandos</a></td></tr></table>
@@ -38,12 +36,12 @@ So sympathisch und erwachsen unsere Community auch ist: ein gewisses Set an Rege
 <table border="2"><tr><td><b>WICHTIG!</b><br />
 Nur weil eine Regel hier nicht angeführt ist, heißt das nicht, dass es grundsätzlich erlaubt ist! <b>FairPlay ist zu jeder Zeit geboten und behandelt andere Spieler so, wie man auch selbst behandelt werden möchte.</b> Benutzt bitte gesunden Menschenverstand!</b></td></tr></table>
 
-# Basebauregeln
+## Basebauregeln
 
 * siehe [**Basebuilding**](https://github.com/DreierPaschCommunity/Wiki/wiki/04-Basebuilding#basebauregeln)
 
 
-# PVE Regeln <img src="https://i.imgur.com/W9PxZTc.jpg" width="300" align="right" style="vertical-align:middle;margin:100px 50px">
+## PVE Regeln <img src="https://i.imgur.com/W9PxZTc.jpg" width="300" align="right" style="vertical-align:middle;margin:100px 50px">
 
 Das [PVE Gebiet](https://i.imgur.com/W9PxZTc.jpg) befindet sich **rechts bzw. östlich der Mauer**.
 
@@ -53,22 +51,8 @@ Das [PVE Gebiet](https://i.imgur.com/W9PxZTc.jpg) befindet sich **rechts bzw. ö
 * **Kein Entwenden oder Beschädigen** von im PVE Gebiet **abgestellten Fahrzeugen** inklusive Inhalte
 * **Kein Looten von Spielerleichen im PVE Gebiet** ohne Erlaubnis des betreffenden Spielers
 
-## Survival Day
 
-Damit PVE-bevorzugende Spieler auch gefahrlos in den PVP Bereich gehen können, haben wir den Survival Day eingeführt.
-
-Der Survival Day findet an jedem **ERSTEN Samstag im Monat von 12.00 Uhr bis 24.00 Uhr** statt. Während dieses Zeitraums **beachtet bitte**:
-
-* Es gelten am Survival Day ausnahmslos **auf der gesamten Karte PVE**-Regeln! Ausnahmslos kein Verletzen anderer Spieler!
-* Auch im PVP-Bereich der Karte gilt: **kein Betreten oder Raiden fremder Basen** in dieser Zeit!
-* **Fahrzeuge** im PVP-Bereich dürfen in dieser Zeit **nicht zerstört, geplündert oder entwendet** werden!
-
-Da in dieser Zeit viele Spieler bei den Militär-Hotspots, Airdrops oder dem PVP-Trader anzutreffen sind, verhaltet Euch bitte **umsichtig und freundlich**... so wie Ihr es aus dem PVE-Bereich gewohnt seid!
-
-**Wir wünschen Euch viel Spaß am Survival Day!**
-
-
-# PVP Regeln <img src="https://imgur.com/iSmrgWW.jpg" width="300" align="right" style="vertical-align:middle;margin:100px 50px">
+## PVP Regeln <img src="https://imgur.com/iSmrgWW.jpg" width="300" align="right" style="vertical-align:middle;margin:100px 50px">
 
 Das [PVP Gebiet](https://imgur.com/iSmrgWW.jpg) befindet sich **links bzw. westlich der Mauer**.
 
@@ -82,36 +66,7 @@ Das **Raiden und Plündern von Basen im PVP Bereich ist generell erlaubt** und *
 Dabei ist es egal, ob sich diese in einer Safezone befinden, oder nicht.
 
 
-
-## Purge Day
-
-Für etwas Abwechslung mit Spannung und Adrenalin sorgen unsere regelmäßigen Purge Days.
-
-Purge Day ist an jedem **LETZTEN Samstag im Monat von 16.00 Uhr bis 24.00 Uhr**. In dieser Zeit gelten ausnahmslos folgende Regeln für den gesamten Server:
-* auf der **gesamten Map ist in dieser Zeit PVP erlaubt**!
-* **Baseraiden** ist auf der gesamten Map erlaubt jedoch mit
-
-folgenden **Einschränkungen**:
-
-* **Keine** Nutzung von **Bugs oder Glitches** zum Raiden von Basen wie z.B. das Anlegen von Feldern!
-* **Keine Elemente** aus dem **"Simple Base"** Mod zum Raiden von Basen
-* **Kein Raiden von Roleplay Gebäuden**/Einrichtungen inkl. Mediccenter, Taxizentrale, Alcatraz und Radio Chernarus
-* **Kein absichtliches Entleeren** von fremden Speichermedien, nehmt nur was Ihr benötigt!
-* **Kein Demontieren bzw. Zerstören** von Basebauelementen zum Zweck der **Baumaterialgewinnung**! Ausnahme ist hier das Demontieren von Basebauelementen um eine geraidete Base wieder zu verlassen zu können.
-  * **Speichermedien und Basegestaltungselemente** aller Art wie Kisten, Zelte, Fässer, Waffenständer, Waffenwände, Kühlschränke oder Schränke dürfen geplündert, aber **NICHT abgebaut oder entwendet** werden!
-* **Keine Beschädigungen an geparkten, unbesetzten Fahrzeugen**, das beinhaltet auch die Entwendung von für den Betrieb der Fahrzeuge notwendigen Anbauteile!
-  * Fahrzeuginsassen dürfen beschossen, Fahrzeuginhalte geplündert, aber die **Fahrzeuge selbst dürfen nicht entwendet** werden!
-  * **Schlüssel** müssen nach eventueller Plünderung eines Fahrzeuges immer **in der Base bleiben** oder gleich nach dem Purge Day **an einen Admin oder Supporter** übergeben werden!
-* **Keine permanenten Übernahmen kompletter Basen**, fremde Basen sind spätestens zum Ende des Purge Days wieder zu verlassen! Es darf zwar aus taktischen Gründen ein eigenes Codelock während eines Raids an fremden Basen angebracht werden, nicht jedoch aus böswiller Absicht!
-* **Kein Zurückbauen** der Tore oder Eingänge zum Purge Day - jede Base muss **mindestens einen raidbaren/legitimen Eingang** besitzen!
-  * Während des Purge Day dürfen innerhalb einer Base **maximal 5 Tore mit angebrachten Codelocks** vorhanden sein, weitere gebaute Tore dürfen keine Codelocks oder Combinationsschlösser haben. Codelocks an Zelten fallen nicht unter diese Regelung.
-  * Codelocks sind nur innerhalb der Purge Days mit einer Säge zerstörbar. Die Sägezeit beträgt ca. 15 Minuten.
-* **Kein Blockieren** von Eingängen mit nicht entfernbaren Gegenständen wie z.B. Autos, Zelte etc. und baut keine Zelte ineinander.
-
-**Raidet und kämpft so, dass es allen Spaß macht!**
-
-
-Generell gilt: **bei Regelverstößen meldet Euch bitte umgehend** bei den Admins oder Supportern im Teamspeak.
+Generell gilt: **meldet Euch bei Regelverstößen bitte umgehend** bei den Admins oder Supportern im Teamspeak.
 
 Für **Fragen, Mitspielersuche oder Anregungen** steht Euch unser **Dreierpasch-Teamspeak (IP 194.26.183.8:9987)** mit aktiven Admins und Supportern zur Verfügung.
 Oder unsere Steamgruppe [DreierPasch Community](https://steamcommunity.com/profiles/76561198967909657/) bzw. [Discord](https://discord.gg/Sfzfmut): https://discord.me/dreierpasch 
