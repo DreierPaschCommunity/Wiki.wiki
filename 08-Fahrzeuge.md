@@ -29,7 +29,7 @@ Fahrzeuge sind vor allem aus balancetechnischen Gründen **beim Cartrader erhäl
 * **kein längeres Abstellen von Fahrzeugen in den Trader-Savezones** (länger als 2 Tage)
   * Fahrzeuge, die **dauerhaft (4 Tage) unbewegt wild auf der Karte stehen oder bei einem Trader** geparkt sind, werden **abgeschleppt** und können nur mit dem passenden Schlüssel und **gegen Gebühr wieder ausgelöst** werden.
   * Werden Fahrzeuge nicht ausgelöst, kommt es nach einer angemessenen Wartezeit samt Inhalt zur **Versteigerung oder Verschrottung**. 
-* Fahrzeuge zählen nicht als Speichermedium! Beachtet bitte zusätzlich die fahrzeugrelevanten [Purge Day Regeln](https://github.com/DreierPaschCommunity/Wiki/wiki/01---Allgemeines#purge-day)!
+* Fahrzeuge zählen nicht als Speichermedium! Beachtet bitte zusätzlich die fahrzeugrelevanten [Purge Day Regeln](https://github.com/DreierPaschCommunity/Wiki/wiki/06-Events#purge-day)!
 
 
 ## Fahrzeugkauf
