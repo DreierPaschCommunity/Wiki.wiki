@@ -31,7 +31,7 @@ So sympathisch und erwachsen unsere Community auch ist: ein gewisses Set an Rege
   * **Kein Streamsnipen, Cheaten oder Glitchen**
   * **Kein Lootcycling oder Powerlooten**, also kein wiederholtes Ausräumen von Lootplätzen innerhalb kürzester Zeit
   * **Kein Multi-Accounting** also das Nutzen mehrerer Spielkonten um Regelungen zu umgehen oder sich Vorteile zu verschaffen
-  * **Kein Camping** der Übergänge zu den PVP/PVE Zonen und der [Savezone](https://github.com/DreierPaschCommunity/Wiki/wiki/06-Trader#safezones) des [PVP Traders](https://github.com/DreierPaschCommunity/Wiki/wiki/06-Trader#trader%C3%BCbersicht)! "Campen" bedeutet sich für längere Zeit dort aufzuhalten (wer länger als 10 Minuten einen Ausgang/Eingang becampt wird verwarnt).
+  * **Kein Camping** der Übergänge zu den PVP/PVE Zonen und der [Savezone](https://github.com/DreierPaschCommunity/Wiki/wiki/07-Trader#safezones) des [PVP Traders](https://github.com/DreierPaschCommunity/Wiki/wiki/07-Trader#trader%C3%BCbersicht)! "Campen" bedeutet sich für längere Zeit dort aufzuhalten (wer länger als 10 Minuten einen Ausgang/Eingang becampt wird verwarnt).
 
 <table border="2"><tr><td><b>WICHTIG!</b><br />
 Nur weil eine Regel hier nicht angeführt ist, heißt das nicht, dass es grundsätzlich erlaubt ist! <b>FairPlay ist zu jeder Zeit geboten und behandelt andere Spieler so, wie man auch selbst behandelt werden möchte.</b> Benutzt bitte gesunden Menschenverstand!</b></td></tr></table>
