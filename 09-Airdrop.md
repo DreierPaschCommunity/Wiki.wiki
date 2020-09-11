@@ -12,7 +12,7 @@ Von wem, für wen oder warum genau die Hilfslieferungen abgeworfen werden ist ni
 
 Als gesichert gelten aber **folgende Fakten**:
 
-* **einmal am Tag** *(pro [Server-Restart](https://github.com/DreierPaschCommunity/Wiki/wiki/01---Allgemeines#server-restart))* überfliegt eine C130 Chernarus
+* **einmal pro [Server-Restart](https://github.com/DreierPaschCommunity/Wiki/wiki/01---Allgemeines#server-restart))** überfliegt eine C130 Chernarus
 * die Flugzeuge werfen eine **Hilfslieferung irgendwo im PVP Gebiet** ab
 * die Lieferung beinhaltet **verschiedenste Versorgungsgüter**
   * besondere Waffen und Waffenanbauteile (M110 desert & desert black, DMR - M14, AWM)
