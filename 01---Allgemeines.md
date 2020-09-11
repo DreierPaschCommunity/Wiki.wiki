@@ -37,7 +37,9 @@ Regelmäßige **Server-Restarts** finden **im Abstand von vier Stunden beginnend
 
 Damit Euch ein Restart im Eifer des Gefechts nicht "kalt erwischt", gibt es vor den Restarts immer mehrere **Admin-Servernachrichten**, die jeweils **15, 10 und 5 Minuten vor Restart** auf diesen hinweisen. Das ist ein perfekter Zeitpunkt, um Fahrzeuge zu **parken** und Gegenstände sicher im Inventar zu verstauen.
 
-**WICHTIG**: Behaltet bitte diese Restart-Benachrichtigungen des Servers stets im Auge bzw. die Uhrzeit. Der Charakter sollte **bei Server-Restart nicht bewußtlos**, und eine **Blutmenge von mindestens 3000** *(Check via Ingame ServerPanel bzw. Pause/Unterbr/Break-Taste)* haben um zu vermeiden, dass er als **Bambi** wiedererwacht! Fragt bei blinkendem Blut-Symbol oder Ohnmacht notfalls einfach rechtzeitig nach Hilfe.
+**WICHTIG**: Behaltet bitte diese Restart-Benachrichtigungen des Servers stets im Auge bzw. die Uhrzeit. Der Charakter sollte **bei Server-Restart nicht bewußtlos**, und eine **Blutmenge von mindestens 3000** *(Check via Ingame ServerPanel bzw. Pause/Unterbr/Break-Taste)* haben um zu vermeiden, dass er als **Bambi** wiedererwacht! 
+
+Fragt bei blinkendem Blut-Symbol oder Ohnmacht notfalls einfach rechtzeitig nach Hilfe.
 
 
 # Allgemeine Serverregeln
