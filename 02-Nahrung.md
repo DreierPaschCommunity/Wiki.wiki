@@ -1,4 +1,3 @@
-
 <img src="https://imgur.com/r7wIeMQ.png" width="300" align="right" style="vertical-align:middle;margin:100px 50px">
 
 <table border="0"><tr><td><b>Inhalt</b><br />
@@ -24,8 +23,7 @@ Diese Lebensmittel wurden in der Zeit *davor* produziert und sind anscheinend **
 
 ## Gartenbau
 
-Obst und Gemüse ist nicht nur **gesund und durstlöschend**,<br />
-sondern kann auch nahezu überall in Chernarus gefunden oder angebaut werden. Allerdings sollte es aufgrund **begrenzter Haltbarkeit** rasch verzehrt werden. Vorsicht geboten ist bei manchen Pilzarten: nicht alle sind bekömmlich oder ungiftig.
+Obst und Gemüse ist nicht nur **gesund und durstlöschend**, sondern kann auch nahezu überall in Chernarus gefunden oder angebaut werden. Allerdings sollte es aufgrund **begrenzter Haltbarkeit** rasch verzehrt werden. Vorsicht geboten ist bei manchen Pilzarten: nicht alle sind bekömmlich oder ungiftig.
 
 #### Obst- und Gemüsearten
 * Obst: Apfel, Birne, Pflaume
@@ -35,7 +33,7 @@ sondern kann auch nahezu überall in Chernarus gefunden oder angebaut werden. Al
 
 #### Anbau von Gemüse
 
-1. Fruchtbare Erde **umgraben**, entweder mit einer Schaufel, Gartenharke, Spitzhacke oder Eispickel. Für jeden Slot wiederholen.
+1. Fruchtbare Erde **umgraben**, entweder mit einer Schaufel oder Spitzhacke. Für jeden Slot wiederholen.
 2. (*optional*) Benutze Garden Lime (Gartenkalk) um die Erde des Feldes zu **düngen** und die Wachstumszeit zu reduzierten. Düngen verbraucht pro Slot 5% des Garden Limes.
 3. **Pflanze** Samen (z.B. Tomatensamen) auf jeden Slot des Feldes oder Gewächshauses.
 4. **Bewässere** die bepflanzten Slots mit etwa 200 mL Wasser (5 pro Plastikflasche, 4 pro Wasserflasche, 10 pro Kochtopf, 100 pro Benzinkanister). Pflanzen, die Regen abbekommen, benötigen keine zusätzliche Bewässerung. Werden Pflanzen über einen längeren Zeitraum nicht bewässert, gehen sie ein (verschwinden).
@@ -62,6 +60,7 @@ Gefischt werden kann mithilfe von **Angelruten** (Vanilla/Camo Angelrute, gecraf
 * Binnengewässer: Karpfen, Hecht
 
 # Verderblichkeit
+* ***Update v1.09: derzeit deaktiviert***
 * Rohe Nahrung fängt **nach 2 Echtzeit-Stunden zu verderben an** und erhält den Status "getrocknet", nach 2 weiteren Stunden ist die Nahrung "verrottet" und somit vollkommen ungenießbar.
 * Gebratene oder gekochte Nahrung ist für 8 Echtzeit-Stunden haltbar.
 * Im Spielerinventar **verdirbt Nahrung nicht solange dieser offline** ist. Das trifft jedoch nicht auf Nahrung zu, die in stationären Behältern wie Zelte, Spinde udgl. aufbewahrt wird.
@@ -81,4 +80,5 @@ Im Zuge dessen verliert das Salz im Zuge dessen abhänging von der Menge an hinz
 #### Mods
 * **PerishableFood** by Lucian - https://steamcommunity.com/sharedfiles/filedetails/?id=2001339014
 * **Zeroy-FishingZ** by ZeRoY - https://steamcommunity.com/sharedfiles/filedetails/?id=1850623448
+
 
