@@ -80,7 +80,7 @@ Deutsche Wertarbeit aus der Zeit *davor*. Klein aber fein.
 * Nachteile: mittlere Stabilität/Schadensrestistenz
 * Sitzplätze: 4
 * Inventarslots: 400
-* Höchsgeschwindigkeit: mittelschnell
+* Höchstgeschwindigkeit: mittelschnell
 * Verfügbare Lackierungen: **Rot**, Schwarz, Türkis, Violett
 * Zusatzinfo: leichte Verbesserung der Haltbarkeit der Anbauteile und des Motors
 
@@ -92,7 +92,7 @@ Vielleicht nicht das schnellste Fahrzeug, doch unschlagbar was den Preis & Stilf
 * Nachteile: Fahrverhalten
 * Sitzplätze: 4
 * Inventarslots: 400
-* Höchsgeschwindigkeit: langsam
+* Höchstgeschwindigkeit: langsam
 * Verfügbare Lackierungen: Darkgrey, Darkbronze, **Blue**
 * Zusatzinfo: leichte Verbesserung der Haltbarkeit der Anbauteile und des Motors
 
@@ -104,7 +104,7 @@ Fahrzeug mit dem größten Fassungsvermögen.
 * Nachteile: Behäbigkeit
 * Sitzplätze: 6
 * Inventarslots: 400
-* Höchsgeschwindigkeit: mittelschnell
+* Höchstgeschwindigkeit: mittelschnell
 * Verfügbare Lackierungen: CamoBlue, **CamoGreen**
 * Zusatzinfo: leichte Verbesserung der Haltbarkeit der Zündkerze
 
@@ -116,7 +116,7 @@ Ebenfalls deutsche Wertarbeit aus der Zeit *davor*. Seit 1990 luxuriöses Status
 * Nachteile: Preis
 * Sitzplätze: 4
 * Inventarslots: 400
-* Höchsgeschwindigkeit: schnell
+* Höchstgeschwindigkeit: schnell
 * Verfügbare Lackierungen: **Kitty**, Blau, Schwarz
 * Zusatzinfo: leichte Verbesserung der Haltbarkeit der Frontscheibe 
 
