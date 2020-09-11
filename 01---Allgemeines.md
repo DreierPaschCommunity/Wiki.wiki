@@ -27,12 +27,12 @@ Dieses Wiki dient primär als **serverspezifische Dokumentation der Regeln, Eins
 
 ## Server-Restart
 
-Regelmäßige **Server-Restarts** finden **im Abstand von vier Stunden beginnend mit 12 Uhr** MEZ statt. Die Restarts fördern nicht nur die Performance und Stabilität des Servers, es werden im Zuge dessen auch immer wieder Updates und andere Optimierungen eingespielt bzw. live genommen. 
+Regelmäßige **Server-Restarts** finden **im Abstand von vier Stunden beginnend mit 10 Uhr** MEZ statt. Die Restarts fördern nicht nur die Performance und Stabilität des Servers, es werden im Zuge dessen auch immer wieder Updates und andere Optimierungen eingespielt bzw. live genommen. 
 
 <table>
 <tr><td colspan="3"><b>Server-Restart Zeiten</b></td></tr>
-<tr><td>00.00 Uhr</td><td>04.00 Uhr</td><td>08.00 Uhr</td></tr>
-<tr><td>12.00 Uhr</td><td>16.00 Uhr</td><td>20.00 Uhr</td></tr>
+<tr><td>22.00 Uhr</td><td>02.00 Uhr</td><td>06.00 Uhr</td></tr>
+<tr><td>10.00 Uhr</td><td>14.00 Uhr</td><td>18.00 Uhr</td></tr>
 </table>
 
 Damit Euch ein Restart im Eifer des Gefechts nicht "kalt erwischt", gibt es vor den Restarts immer mehrere **Admin-Servernachrichten**, die jeweils **15, 10 und 5 Minuten vor Restart** auf diesen hinweisen. Das ist ein perfekter Zeitpunkt, um Fahrzeuge zu **parken** und Gegenstände sicher im Inventar zu verstauen.
@@ -102,11 +102,14 @@ Dabei ist es egal, ob sich diese in einer Safezone befinden, oder nicht.
 Generell gilt: **meldet Euch bei Regelverstößen bitte umgehend** bei den Admins oder Supportern im Teamspeak.
 
 Für **Fragen, Mitspielersuche oder Anregungen** steht Euch unser **Dreierpasch-Teamspeak (IP 194.26.183.8:9987)** mit aktiven Admins und Supportern zur Verfügung.
-Oder unsere Steamgruppe [DreierPasch Community](https://steamcommunity.com/profiles/76561198967909657/) bzw. [Discord](https://discord.gg/Sfzfmut): https://discord.me/dreierpasch 
+Oder unsere Steamgruppe [DreierPasch Community](https://steamcommunity.com/profiles/76561198967909657/) bzw. [Discord](https://discord.gg/Sfzfmut): [discord.me/dreierpasch](https://discord.me/dreierpasch)
 
 
 
 # Allgemeine Tipps und Tricks
+
+* Spieler starten/spawnen **immer im PVE Gebiet**
+* Essensdosen sind sehr selten zu finden und Nahrungsmittel nicht bei Tradern odgl. erhältlich - siehe [**Nahrungsmittel**](https://github.com/DreierPaschCommunity/Wiki/wiki/02-Nahrung#nahrungsmittel)
 
 ## Maus & Tastatur
 
