@@ -6,10 +6,10 @@
 &nbsp;&nbsp;&nbsp;<a href="#server-restart">Server-Restart</a><br />
 <a href="#allgemeine-serverregeln">Allgemeine Serverregeln</a><br />
 &nbsp;&nbsp;&nbsp;<a href="#basebauregeln">Basebauregeln</a><br />
-<a href="#pve-regeln-">PVE Regeln</a><br />
-&nbsp;&nbsp;&nbsp;<a href="#survival-day-regeln">Survival Day Regeln</a><br />
-<a href="#pvp-regeln-">PVP Regeln</a><br />
-&nbsp;&nbsp;&nbsp;<a href="#purge-day-regeln">Purge Day Regeln</a><br />
+&nbsp;&nbsp;&nbsp;<a href="#pve-regeln-">PVE Regeln</a><br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="#survival-day-regeln">Survival Day Regeln</a><br />
+&nbsp;&nbsp;&nbsp;<a href="#pvp-regeln-">PVP Regeln</a><br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="#purge-day-regeln">Purge Day Regeln</a><br />
 <a href="#allgemeine-tipps-und-tricks">Allgemeine Tipps und Tricks</a><br />
 &nbsp;&nbsp;&nbsp;<a href="#maus--tastatur">Maus & Tastatur</a><br />
 &nbsp;&nbsp;&nbsp;<a href="#tastaturkommandos">Tastaturkommandos</a></td></tr></table>
@@ -65,7 +65,7 @@ Nur weil eine Regel hier nicht angeführt ist, heißt das nicht, dass es grunds�
 * siehe [**Basebuilding**](https://github.com/DreierPaschCommunity/Wiki/wiki/04-Basebuilding#basebauregeln)
 
 
-# PVE Regeln <img src="https://i.imgur.com/W9PxZTc.jpg" width="300" align="right" style="vertical-align:middle;margin:100px 50px">
+## PVE Regeln <img src="https://i.imgur.com/W9PxZTc.jpg" width="300" align="right" style="vertical-align:middle;margin:100px 50px">
 
 Das [PVE Gebiet](https://i.imgur.com/W9PxZTc.jpg) befindet sich **rechts bzw. östlich der Mauer**.
 
@@ -75,12 +75,12 @@ Das [PVE Gebiet](https://i.imgur.com/W9PxZTc.jpg) befindet sich **rechts bzw. ö
 * **Kein Entwenden oder Beschädigen** von im PVE Gebiet **abgestellten Fahrzeugen** inklusive Inhalte
 * **Kein Looten von Spielerleichen im PVE Gebiet** ohne Erlaubnis des betreffenden Spielers
 
-## Survival Day Regeln
+### Survival Day Regeln
 
 * siehe [**Survival Day**](https://github.com/DreierPaschCommunity/Wiki/wiki/06-Events#survival-day)
 
 
-# PVP Regeln <img src="https://imgur.com/iSmrgWW.jpg" width="300" align="right" style="vertical-align:middle;margin:100px 50px">
+## PVP Regeln <img src="https://imgur.com/iSmrgWW.jpg" width="300" align="right" style="vertical-align:middle;margin:100px 50px">
 
 Das [PVP Gebiet](https://imgur.com/iSmrgWW.jpg) befindet sich **links bzw. westlich der Mauer**.
 
@@ -94,7 +94,7 @@ Das **Raiden und Plündern von Basen im PVP Bereich ist generell erlaubt** und *
 Dabei ist es egal, ob sich diese in einer Safezone befinden, oder nicht.
 
 
-## Purge Day Regeln
+### Purge Day Regeln
 
 * siehe [**Purge Day**](https://github.com/DreierPaschCommunity/Wiki/wiki/06-Events#purge-day)
 
