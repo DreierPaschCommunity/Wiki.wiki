@@ -41,7 +41,7 @@ Das Handelssystem ist recht einfach: sprecht einen Trader-NPC an und ein **Hande
 <tr><td><b>PVE Trader</b></td><td align="left">Kumyrna</td><td align="left">zivilen Gütern (Einkauf reduziert)</td><td align="center">ja</td><td align="center">Trader Hub</td></tr>
 <tr><td><b>PVP Trader</b></td><td align="left">Plotina Tishina</td><td align="left">zivilen und militärischen Gütern (Einkauf reduziert)</td><td align="center">ja</td><td align="center">Trader Hub</td></tr>
 <tr><td><b>Car & Furniture Trader</b></td><td align="left">Airstrip Krasnostav</td><td align="left">Fahrzeugen und Einrichtungsgegenständen</td><td align="center">ja</td><td align="center">Trader NPC</td></tr>
-<tr><td><b>Medic Center</b></td><td align="left">Novy Sobor</td><td align="left">medizinischen Gütern</td><td align="center">ja</td><td align="center">Trader NPC</td></tr>
+<tr><td><b>Medic Center</b></td><td align="left">Novy Sobor</td><td align="left">medizinischen Gütern (nur Einkauf)</td><td align="center">ja</td><td align="center">Trader NPC</td></tr>
 <tr><td><b>Grill Oase (nur bei Events)</b></td><td align="left">Grubyeskaly</td><td align="left">Nahrung?</td><td align="center">unbekannt</td><td align="center">Trader NPC</td></tr>
 <tr><td><b>Motortechnik (in Bearbeitung)</b></td><td align="left">Orlovets</td><td align="left">Fahrzeugersatzteilen?</td><td align="center">unbekannt</td><td align="center">Trader NPC</td></tr>
 </table>
@@ -52,6 +52,7 @@ Das Handelssystem ist recht einfach: sprecht einen Trader-NPC an und ein **Hande
 
 #### Mods
 * **Trader** by Dr_J0nes - https://steamcommunity.com/sharedfiles/filedetails/?id=1590841260
+
 
 
 
