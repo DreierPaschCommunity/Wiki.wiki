@@ -16,7 +16,7 @@ Als gesichert gelten aber **folgende Fakten**:
 * die Flugzeuge werfen eine **Hilfslieferung irgendwo im PVP Gebiet** ab
 * die Lieferung beinhaltet **verschiedenste Versorgungsgüter**
   * Waffen und Waffenanbauteile
-  * Basegestaltungselemente
+  * [Basegestaltungselemente](https://github.com/DreierPaschCommunity/Wiki/wiki/04-Basebuilding#speichermedien)
   * Kleidung 
 * **angekündigt werden Flug und Abwurf kurz vorher per Funk**
 * die Nachricht kann dabei von jedem **auch ohne Funkgerät** empfangen werden
