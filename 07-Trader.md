@@ -9,15 +9,16 @@
 
 # Allgemeine Infos zu Trader
 
-Trader kaufen und verkaufen unterschiedlichste Dinge und bieten nicht selten die Sicherheit einer Safezone oder komfortable Infrastruktur wie etwa ein Feuerfass, an dem man sich wärmen, oder schnell ein Stück Fleisch braten kann. Das macht die Trader grundsätzlich zu **beliebten Spielertreffpunkten**, an dem auch nicht selten RP stattfindet.
+Trader kaufen und verkaufen unterschiedlichste Dinge und bieten nicht selten die Sicherheit einer Safezone oder komfortable Infrastruktur wie etwa ein Feuerfass, an dem man schlafen,sich wärmen, oder schnell ein Stück Fleisch braten kann. Das macht die Trader grundsätzlich zu **beliebten Spielertreffpunkten**, an dem auch nicht selten RP stattfindet.
 
 
 ## Safezones
 
 Safezones bieten, wie der Name schon sagt Sicherheit: vor allem vor Verletzungen aufgrund von Fremdeinwirkung - also durch Infizierte, Tiere und unfreundlich gesinnte Mitspieler. 
 
-* Es ist innerhalb einer solchen Zone bspw. unmöglich eine **Waffe abzufeuern**, oder von außerhalb einen Spieler zu verletzen. 
-* Bewegt man sich **aus einer Safezone**, ist man noch für **etwa 30 Sekunden** geschützt. 
+* Es ist innerhalb einer solchen Zone bspw. unmöglich eine **Waffe abzufeuern**, oder von außerhalb einen Spieler zu verletzen.
+* Bewegt man sich **aus einer Safezone**, ist man noch für **etwa 30 Sekunden** geschützt.
+* Safezone verhindern eine Heilung oder Verschlechterung der Gesundheit
 * Bitte beachtet, dass es zu jeder Zeit **untersagt** ist, in der Nähe eines Traders **zu campen** (auf der Lauer zu liegen, um Spieler anzugreifen).
 
 
@@ -37,12 +38,12 @@ Das Handelssystem ist recht einfach: sprecht einen Trader-NPC an und ein **Hande
 
 <table border="0">
 <tr><td><b>Trader</b></td><td align="left"><b>Lage</b></td><td align="left"><b>Handel mit</b></td><td align="center"><b>Safezone</b></td><td align="center"><b>Händlertyp</b></td></tr>
-<tr><td><b>PVE Trader</b></td><td align="left">Kumyrna</td><td align="left">zivilen Gütern</td><td align="center">ja</td><td align="center">Trader Hub</td></tr>
-<tr><td><b>PVP Trader</b></td><td align="left">Plotina Tishina</td><td align="left">zivilen und militärischen Gütern</td><td align="center">ja</td><td align="center">Trader Hub</td></tr>
+<tr><td><b>PVE Trader</b></td><td align="left">Kumyrna</td><td align="left">zivilen Gütern (Einkauf reduziert)</td><td align="center">ja</td><td align="center">Trader Hub</td></tr>
+<tr><td><b>PVP Trader</b></td><td align="left">Plotina Tishina</td><td align="left">zivilen und militärischen Gütern (Einkauf reduziert)</td><td align="center">ja</td><td align="center">Trader Hub</td></tr>
 <tr><td><b>Car & Furniture Trader</b></td><td align="left">Airstrip Krasnostav</td><td align="left">Fahrzeugen und Einrichtungsgegenständen</td><td align="center">ja</td><td align="center">Trader NPC</td></tr>
 <tr><td><b>Medic Center</b></td><td align="left">Novy Sobor</td><td align="left">medizinischen Gütern</td><td align="center">ja</td><td align="center">Trader NPC</td></tr>
-<tr><td><b>Grill Oase</b></td><td align="left">Grubyeskaly</td><td align="left">Nahrung?</td><td align="center">unbekannt</td><td align="center">Trader NPC</td></tr>
-<tr><td><b>Motortechnik</b></td><td align="left">Orlovets</td><td align="left">Fahrzeugersatzteilen?</td><td align="center">unbekannt</td><td align="center">Trader NPC</td></tr>
+<tr><td><b>Grill Oase (nur bei Events)</b></td><td align="left">Grubyeskaly</td><td align="left">Nahrung?</td><td align="center">unbekannt</td><td align="center">Trader NPC</td></tr>
+<tr><td><b>Motortechnik (in Bearbeitung)</b></td><td align="left">Orlovets</td><td align="left">Fahrzeugersatzteilen?</td><td align="center">unbekannt</td><td align="center">Trader NPC</td></tr>
 </table>
 
 
@@ -51,5 +52,6 @@ Das Handelssystem ist recht einfach: sprecht einen Trader-NPC an und ein **Hande
 
 #### Mods
 * **Trader** by Dr_J0nes - https://steamcommunity.com/sharedfiles/filedetails/?id=1590841260
+
 
 
