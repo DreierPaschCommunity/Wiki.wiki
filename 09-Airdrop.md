@@ -12,7 +12,7 @@ Von wem, für wen oder warum genau die Hilfslieferungen abgeworfen werden ist ni
 
 Als gesichert gelten aber **folgende Fakten**:
 
-* **einmal am Tag (pro Serverrestart)** überfliegt eine C130 Chernarus
+* **einmal am Tag** *(pro Serverrestart)* überfliegt eine C130 Chernarus
 * die Flugzeuge werfen eine **Hilfslieferung irgendwo im PVP Gebiet** ab
 * die Lieferung beinhaltet **verschiedenste Versorgungsgüter**
   * Waffen und Waffenanbauteile
