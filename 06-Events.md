@@ -66,7 +66,7 @@ folgenden **Einschränkungen**:
 Generell gilt: **bei Regelverstößen meldet Euch bitte umgehend** bei den Admins oder Supportern im Teamspeak.
 
 Für **Fragen, Mitspielersuche oder Anregungen** steht Euch unser **Dreierpasch-Teamspeak (IP 194.26.183.8:9987)** mit aktiven Admins und Supportern zur Verfügung.
-Oder unsere Steamgruppe [DreierPasch Community](https://steamcommunity.com/profiles/76561198967909657/) bzw. [Discord](https://discord.gg/Sfzfmut): https://discord.me/dreierpasch 
+Oder unsere Steamgruppe [DreierPasch Community](https://steamcommunity.com/profiles/76561198967909657/) bzw. [Discord](https://discord.gg/Sfzfmut): [discord.me/dreierpasch](https://discord.me/dreierpasch) 
 
 
 ***
