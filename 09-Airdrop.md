@@ -12,17 +12,16 @@ Von wem, für wen oder warum genau die Hilfslieferungen abgeworfen werden ist ni
 
 Als gesichert gelten aber **folgende Fakten**:
 
-* **einmal am Tag (pro Serverrestart)** überfliegt eine C130 das Gebiet<br />
-von Chernarus
-* die Flugzeuge werfen üblicherweise eine **Hilfslieferung irgendwo
-<br />im PVP Gebiet** ab
-* die Lieferung landet mal da und mal dort und beinhaltet
-<br />**verschiedenste Versorgungsgüter**
+* **einmal am Tag (pro Serverrestart)** überfliegt eine C130 Chernarus
+* die Flugzeuge werfen eine **Hilfslieferung irgendwo im PVP Gebiet** ab
+* die Lieferung beinhaltet **verschiedenste Versorgungsgüter**
   * Waffen und Waffenanbauteile
   * Basegestaltungselemente
   * Kleidung 
-* **angekündigt werden Flug und Abwurf kurz vorher per Funk** - die Nachricht kann dabei von jedem **auch ohne Funkgerät** empfangen werden
-  * dementsprechend groß ist der Andrang der verbliebenen Chernarus-Überlebenden und **Kämpfe um die begehrten Drops** sind an der Tagesordnung 
+* **angekündigt werden Flug und Abwurf kurz vorher per Funk**
+* die Nachricht kann dabei von jedem **auch ohne Funkgerät** empfangen werden
+  * dementsprechend groß ist der Andrang der verbliebenen Chernarus-Überlebenden
+  * **Kämpfe um die begehrten Drops** sind an der Tagesordnung 
 
 Viel Glück- und: Waidmann's heil!
 
