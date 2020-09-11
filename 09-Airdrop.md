@@ -8,7 +8,7 @@
 
 # Allgemeine Infos zu Airdrops
 
-Von wem, für wen oder warum genau die Hilfslieferungen abgeworfen werden ist nicht bekannt.
+Von wem, für wen oder warum genau diese zufällig zusammengestellten Hilfslieferungen abgeworfen werden ist nicht bekannt.
 
 Als gesichert gelten aber **folgende Fakten**:
 
