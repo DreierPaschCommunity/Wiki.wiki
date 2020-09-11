@@ -17,20 +17,22 @@
 * in Militärbereichen, Feriencamps, Feuerwachen, Polizeistationen, Krankenhäusern oder Loot-Hotspots
 * ebenfalls nicht gestattet ist das Anlegen von Feldern und Plantagen im Umkreis von 500m um die Trader
 
-Die Bauverbotszonen sind auf der Karte "Serverzonen" eingezeichnet. (https://i.imgur.com/wQS2zrg.jpg)
+Die Bauverbotszonen sind auf der Karte "[Serverzonen](https://i.imgur.com/wQS2zrg.jpg)" eingezeichnet.
 
 ### Beachtet bitte
 * überdimensionale Basen schaden der Performance des Servers
 * Zäune dürfen maximal 2 Elemente hoch sein und doppelte Zäune um Basen sind verboten
-* Gebäude aus "Simple Base" Elementen dürfen maximal 2 Etagen hoch sein
+* Gebäude aus "Simple Base" Elementen dürfen maximal 2 ("bewohnbare") Etagen hoch sein
 * das Zubauen von Wegen und Durchfahrtsstraßen ist nicht erlaubt
 
 ## Speichermedien
 Diese Vorgaben gelten für die GESAMTE Karte und das Umgehen dieser Regelung inkl. der [Fahrzeugregelung](https://github.com/DreierPaschCommunity/Wiki/wiki/08-fahrzeuge#fahrzeugregelung) mittels mehrfachen Accounts ist verboten!
  
 * **pro Spieler** sind 1 Zelt, 2 Fässer und eine craftbare Waffenwand erlaubt
-* **pro Spieler** sind zusätzlich 5 beliebige **Basegestaltungselemente** (Kühlschranke, Mülltonnen, Gunracks, Militärschränke, Werkbänke, Spinde, Wasserfässer) erlaubt (https://i.imgur.com/reXL38H.jpg)
-* **pro Base** sind folgende **Baseerweiterungselemente** erlaubt: 1 Gewächshaus, 1 Pavillon sowie 1 Steinkamin (https://i.imgur.com/reXL38H.jpg)
+* **pro Spieler** sind zusätzlich 5 beliebige **[Basegestaltungselemente](https://i.imgur.com/reXL38H.jpg)** (Kühlschranke, Mülltonnen, Gunracks, Militärschränke, Werkbänke, Spinde, Wasserfässer) erlaubt
+* **pro Base** sind folgende **[Baseerweiterungselemente](https://i.imgur.com/reXL38H.jpg)** erlaubt: 1 Gewächshaus, 1 Pavillon sowie 1 Steinkamin 
+
+Speichermedien incl. Protectorbox, Ammobox und vergrabene Speicher verfügen über eine **Lifetime von 45 Tagen**. 
 
 
 # Simple Base Bau
@@ -75,7 +77,7 @@ Window Bars                       | -      | -         | 2        | 20      | -
    - mit der Taste **"F"** mögliche **Andockpunkte** durchschalten
    - ggfs. mit dem Mausrad feinjustieren
 3. **Bauen**
-   - zum Bauen von Simple Base Elementen benötigt man ausschließlich Hammer oder Beil
+   - zum Bauen von Simple Base Elementen benötigt man ausschließlich Hammer bzw. Beil und Zange
    - das Bauen von DayZ Vanilla-Elementen wie z.B. einem Tor ist selbstverständlich weiterhin möglich und ändert sich durch Simple Base nicht
 4. **Verstärken/Aufwerten**
    - das Element lässt sich nun über dessen eigene Itemslots mehrfach verstärken und/oder mit Attachments (bspw. Stacheldraht) ergänzen
@@ -84,18 +86,18 @@ Window Bars                       | -      | -         | 2        | 20      | -
    - jede Verstärkung eines Elements muß bei Abbau seperat demontiert werden
    - etwa 30% der verwendeten Ressourcen gehen bei Demontage verloren
 
-**Beispiel**: ein Simple Base Gate wird gecraftet<br />
+**Beispiel**: ein [Simple Base Gate](https://i.imgur.com/KuvFD8X.jpg) wird gecraftet<br />
 <br />
 <img src="https://i.imgur.com/KuvFD8X.jpg" width="900" align="" style="vertical-align:middle;margin:100px 50px"><br />
-(um das Bild in voller Größe anzuzeigen, Bild rechtsklicken und 'Grafik anzeigen' wählen)<br />
 <br />
-Die **Basebauelemente** aus dem DayZ Grundspiel (Vanilla) und Simple Base verfügen standardmäßig über eine **Lifetime von 45 Tagen**.
+* Basebaugrundstoffe können **nur gefunden bzw. abgebaut** werden und sind bei Tradern **nicht handelbar**
+* Die **Basebauelemente** aus dem DayZ Grundspiel (Vanilla) und Simple Base verfügen standardmäßig über eine **Lifetime von 45 Tagen**.
+
 
 ## Weitere Rezepte
 
 * Gunwall wood&metal: 10 Bretter + 5 Metallplatten
 * Makeshift Tent 1&2: 2 Kurze Stöcke + 1 Langer Stock (Lifetime Improvisiertes Zelt: 2 Tage)
-* Joint: Cannabis + Zizla
 * Stacheldraht Baseball Bat: Baseball Bat + Stacheldraht
 * Poncho Ghillie: Camonet + Messer
 * Decoygrenade: Getränkedose + Patrone
