@@ -3,6 +3,7 @@
 <table border="0"><tr><td><b>Inhalt</b><br />
 <a href="#Über-dieses-wiki">Über dieses Wiki</a><br />
 <a href="#allgemeine-serverinfos">Allgemeine Serverinfos</a><br />
+&nbsp;&nbsp;&nbsp;<a href="#serverkonzept">Serverkonzept</a><br />
 &nbsp;&nbsp;&nbsp;<a href="#server-restart">Server-Restart</a><br />
 <a href="#allgemeine-serverregeln">Allgemeine Serverregeln</a><br />
 &nbsp;&nbsp;&nbsp;<a href="#basebauregeln">Basebauregeln</a><br />
@@ -24,6 +25,12 @@ Dieses Wiki dient primär als **serverspezifische Dokumentation der Regeln, Eins
 
 
 # Allgemeine Serverinfos
+
+## Serverkonzept
+
+* Spieler starten/spawnen **immer im PVE Gebiet**
+* **Nahrungsmittel** sind nicht bei Tradern odgl. erhältlich und Essensdosen **sehr selten** zu finden - siehe [**Nahrungsmittel**](https://github.com/DreierPaschCommunity/Wiki/wiki/02-Nahrung#nahrungsmittel)
+
 
 ## Server-Restart
 
@@ -108,8 +115,7 @@ Oder unsere Steamgruppe [DreierPasch Community](https://steamcommunity.com/profi
 
 # Allgemeine Tipps und Tricks
 
-* Spieler starten/spawnen **immer im PVE Gebiet**
-* **Nahrungsmittel** sind nicht bei Tradern odgl. erhältlich und Essensdosen **sehr selten** zu finden - siehe [**Nahrungsmittel**](https://github.com/DreierPaschCommunity/Wiki/wiki/02-Nahrung#nahrungsmittel)
+
 
 ## Maus & Tastatur
 
@@ -137,7 +143,6 @@ Oder unsere Steamgruppe [DreierPasch Community](https://steamcommunity.com/profi
 | **Ü** | Chat Schriftgröße verkleinern |
 | **+** | Chat Schriftgröße vergrößern |
 | **.** | Emote Rad |
-
 
 
 
