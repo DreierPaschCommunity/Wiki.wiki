@@ -118,7 +118,7 @@ Flag Pole Element     | Werkzeuge                | Materialien
 --------------------- | ------------------------ | ------------------------------------------ 
 *Flag Pole Kit*       | -                        | 3 Kurze Stöcke + 1 Seil
 Flag Pole **Base**    | Vorschlaghammer          | 1 Log
-Flag Pole **Support** | Schaufel oder Spitzhacke | 6 Logs + 32 Steine
+Flag Pole **Support** | Schaufel oder Spitzhacke | 6 Logs + 32 Steine (groß)
 Flag Pole **Pole**    | Hammer oder Beil         | 3 Logs + 60 Nägel + 1 Metalldraht + 1 Seil
 
 
