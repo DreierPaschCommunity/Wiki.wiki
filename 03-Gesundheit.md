@@ -71,6 +71,7 @@ Konsumiert man **alkoholische Getränke** wird der Charakter berauscht.
 * Blutschnelltests geben nicht nur Klarheit über die genaue Blutgruppe des Getesteten inkl. Rhesusfaktor, sondern auch über den **aktuellen körperlichen Zustand** (Infekte, Krankheiten udgl.).
 * Keine Medizin verschwenden - **mehrere Pillen** des selben Typs kurz hintereinander zu nehmen bringt **keine Wirkungssteigerung**. Es wird daher empfohlen abzuwarten, bis das Pillensymbol nach Einnahme verschwindet, bevor man bei Bedarf eine weitere Pille nimmt.
 * Am erholsamsten ist **Schlaf an einem warmen Feuer in der Nacht** - damit ist eine 100%-Erholung möglich. Schläft man tagsüber in der Nähe eines Feuers, erreicht man eine 75%-Erholung - fehlt unabhängig von der Tageszeit das Feuer ganz, ist maximal eine 50%-Erholung möglich. Zusätzlich besteht die Gefahr einer Erkältung/Grippe.
+* Fragt im Bedarfsfall einfach mal im Chat oder auf TeamSpeak nach einem Medic bzw. [Sanitäter](https://github.com/DreierPaschCommunity/Wiki/wiki/05-Roleplay#sanit%C3%A4ter)!
 * Beachtet bitte auch die **wichtigen Hinweise zum [Server-Restart](https://github.com/DreierPaschCommunity/Wiki/wiki/01---Allgemeines#server-restart)**!
 
 
