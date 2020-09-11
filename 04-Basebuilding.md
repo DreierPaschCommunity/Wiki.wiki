@@ -86,7 +86,7 @@ Window Bars                       | -      | -         | 2        | 20      | -
    - jede Verstärkung eines Elements muß bei Abbau seperat demontiert werden
    - etwa 30% der verwendeten Ressourcen gehen bei Demontage verloren
 
-**Beispiel**: ein Simple Base Gate wird gecraftet ([Vollbild](https://i.imgur.com/KuvFD8X.jpg))<br />
+**Beispiel**: ein **Simple Base Gate** wird gecraftet ([Vollbild](https://i.imgur.com/KuvFD8X.jpg))<br />
 <br />
 <img src="https://i.imgur.com/KuvFD8X.jpg" width="900" align="" style="vertical-align:middle;margin:100px 50px"><br />
 <br />
