@@ -12,9 +12,12 @@ Von wem, für wen oder warum genau die Hilfslieferungen abgeworfen werden ist ni
 
 Als gesichert gelten aber **folgende Fakten**:
 
-* **einmal am Tag (pro Serverrestart)** überfliegt eine C130 das Gebiet von Chernarus
-* die Flugzeuge werfen üblicherweise eine **Hilfslieferung irgendwo im PVP Gebiet** ab
-* die Lieferung landet mal da und mal dort und beinhaltet **verschiedenste Versorgungsgüter**
+* **einmal am Tag (pro Serverrestart)** überfliegt eine C130 das Gebiet<br />
+von Chernarus
+* die Flugzeuge werfen üblicherweise eine **Hilfslieferung irgendwo
+<br />im PVP Gebiet** ab
+* die Lieferung landet mal da und mal dort und beinhaltet
+<br />**verschiedenste Versorgungsgüter**
   * Waffen und Waffenanbauteile
   * Basegestaltungselemente
   * Kleidung 
