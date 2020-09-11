@@ -2,6 +2,8 @@
 
 <table border="0"><tr><td><b>Inhalt</b><br />
 <a href="#Über-dieses-wiki">Über dieses Wiki</a><br />
+<a href="#allgemeine-serverinfos">Allgemeine Serverinfos</a><br />
+&nbsp;&nbsp;&nbsp;<a href="#server-restart">Server-Restart</a><br />
 <a href="#allgemeine-serverregeln">Allgemeine Serverregeln</a><br />
 &nbsp;&nbsp;&nbsp;<a href="#basebauregeln">Basebauregeln</a><br />
 <a href="#pve-regeln-">PVE Regeln</a><br />
@@ -19,6 +21,24 @@ Dieses Wiki dient primär als **serverspezifische Dokumentation der Regeln, Eins
 * Allgemeine Infos und Spielmechaniken der ursprünglichen unmodifizierten DayZ Standalone ("Vanilla") werden größtenteils vorausgesetzt und können im Bedarfsfall gegoogelt oder bspw. bei [Gamepedia Wiki](https://dayz.gamepedia.com) nachgelesen werden.
 * **Einige der im DayZ Spiel implementierten und hier beschriebenen Spielmechaniken stellen extrem vereinfachte, realitätsferne, schlichtweg fiktive oder sogar lebensgefährdende Sachverhalte dar und es sei hiermit ausdrücklich davon abgeraten, diese so oder so ähnlich im *echten Leben* nachzumachen!**  Es ist genau das: ein Spiel, also esst bitte keine rohen Kartoffeln oder versucht bspw. nicht Cholera mit Kohletabletten zu kurieren. ;-)
 * Das Wiki befindet sich aktuell (September 2020) in Erstellung/Überarbeitung und wird laufend erweitert.
+
+
+# Allgemeine Serverinfos
+
+## Server-Restart
+
+Regelmäßige **Server-Restarts** finden **im Abstand von vier Stunden beginnend mit 12 Uhr** MEZ statt. Die Restarts fördern nicht nur die Performance und Stabilität des Servers, es werden im Zuge dessen auch immer wieder Updates und andere Optimierungen eingespielt bzw. live genommen. 
+
+<table>
+<tr><td colspan="3"><b>Server-Restart Zeiten</b></td></tr>
+<tr><td>00.00 Uhr</td><td>04.00 Uhr</td><td>08.00 Uhr</td></tr>
+<tr><td>12.00 Uhr</td><td>16.00 Uhr</td><td>20.00 Uhr</td></tr>
+</table>
+
+Damit Euch ein Restart im Eifer des Gefechts nicht "kalt erwischt", gibt es vor den Restarts immer mehrere **Admin-Servernachrichten**, die jeweils **15, 10 und 5 Minuten vor Restart** auf diesen hinweisen. Das ist ein perfekter Zeitpunkt, um Fahrzeuge zu **parken** und Gegenstände sicher im Inventar zu verstauen.
+
+**WICHTIG**: Behaltet bitte diese Restart-Benachrichtigungen des Servers stets im Auge bzw. die Uhrzeit. Der Charakter sollte **bei Server-Restart nicht bewußtlos**, und eine **Blutmenge von mindestens 3000** *(Check via Ingame ServerPanel bzw. Pause/Unterbr/Break-Taste)* haben um zu vermeiden, dass er als **Bambi** wiedererwacht! Fragt bei blinkendem Blut-Symbol oder Ohnmacht notfalls einfach rechtzeitig nach Hilfe.
+
 
 # Allgemeine Serverregeln
 
