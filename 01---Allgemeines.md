@@ -122,10 +122,10 @@ Oder unsere Steamgruppe [DreierPasch Community](https://steamcommunity.com/profi
 * **Wolken** ziehen immer **Richtung Osten**, Stromleitungen führen immer in eine Stadt
 * **Handschuhe** halten die **Hände sauber und schützen** vor Verletzungen etwa beim Herunterrutschen von Leitern oder dem Zerlegen von Büschen ohne Werkzeug
 * Infizierte werden nicht nur von Geräuschen oder Licht angelockt, sondern auch von in ihre Nähe geworfenen Gegenständen und Einschüssen
-* Waffen mit Visier können **zwei unterschiedliche Zeroing- bzw. Nullungsweiten** haben: eine für Kimme&Korn/Iron Sights und eine andere für das Visier/Scope
+* Waffen mit Visier können **zwei unterschiedliche Zeroing- bzw. Nullungsweiten** nutzen: eine für Kimme&Korn/Iron Sights und eine andere für das Visier/Scope
 * Gummislugs können **Spieler ausknocken**. Beachtet jedoch bitte, dass dies **nur im PVP-Kontext** erlaubt ist.
 * **Leichen (Spieler, Infizierte)** lassen sich mithilfe einer Schaufel **vergraben**
-* Laufen ist trotz des Tragens **sperriger Gegenstände** mitunter möglich, wenn der Geegnstand **im Rucksack** verstaut werden kann
+* Laufen ist trotz des Tragens **sperriger Gegenstände** mitunter möglich, wenn der Gegenstand **im Rucksack** verstaut werden kann
 
 ## Maus & Tastatur
 
