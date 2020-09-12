@@ -13,18 +13,18 @@ Von wem, für wen oder warum genau die Hilfslieferungen abgeworfen werden ist zw
 
 ## Briefing
 
-* **pro [Server-Restart](https://github.com/DreierPaschCommunity/Wiki/wiki/01---Allgemeines#server-restart)** überfliegt eine C130 Chernarus
-* die Flugzeuge werfen eine **Hilfslieferung irgendwo im Westen** ab
+* **alle [vier Stunden](https://github.com/DreierPaschCommunity/Wiki/wiki/01---Allgemeines#server-restart)** überfliegt eine C130 Chernarus
+* die Flugzeuge werfen eine **Hilfslieferung irgendwo westlich der Mauer** ab
 * die Lieferung beinhaltet **verschiedenste Versorgungsgüter**
-  * besondere Waffen und Waffenanbauteile (M110 desert & desert black, DMR/M14, AWM)
-  * [Basegestaltungselemente](https://github.com/DreierPaschCommunity/Wiki/wiki/04-Basebuilding#speichermedien)
-  * Kleidung Medizin, Zelte und Werkzeug
+  * Spezialwaffen und Waffenanbauteile (M110 desert & desert black, DMR/M14, AWM)
+  * Zelte und [Basegestaltungselemente](https://github.com/DreierPaschCommunity/Wiki/wiki/04-Basebuilding#speichermedien)
+  * Kleidung, Medizin und Werkzeug
 * **angekündigt werden Flug und Abwurf kurz vorher**
 * die Ankündigung kann dabei von jedem **ohne Hilfsmittel** empfangen werden
   * dementsprechend groß ist der **Andrang** der verbliebenen Chernarus-Überlebenden
-  * Drops sind durch **roten Rauch** weithin sichtbar und **nach spätestens einer Stunde geplündert**
+  * Drops sind durch **roten Rauch** weithin sichtbar und im Normalfall **innerhalb einer Stunde geplündert**
   * der Drop zieht immer wieder **rund ein Dutzend Infizierte** an
-  * **Kämpfe um die begehrten Drops** sind an der Tagesordnung 
+  * mit **Kämpfen um die begehrten Drops** ist zu rechnen 
 
 Viel Glück- und: Waidmann's heil!
 
