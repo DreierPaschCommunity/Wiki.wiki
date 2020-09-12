@@ -2,7 +2,7 @@
 
 <table border="0"><tr><td><b>Inhalt</b><br />
 <a href="#allgemeine-infos-zu-airdrops">Allgemeine Infos zu Airdrops</a><br />
-&nbsp;&nbsp;&nbsp;<a href="#mods">Mods</a><br />
+&nbsp;&nbsp;&nbsp;<a href="#briefing">Briefing</a><br />
 <a href="#mods">Mods</a></td></tr></table>
 
 
