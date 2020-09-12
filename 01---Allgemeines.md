@@ -31,9 +31,9 @@ Dieses Wiki dient primär als **serverspezifische Dokumentation der Regeln, Eins
 Unser Serverkonzept zielt darauf ab, möglichst jedem Spieler/jeder Spielerin - **Neulingen wie Veteranen** - ein angenehmes wie spannendes Spielerlebnis zu bieten. 
 
 Das setzt natürlich einerseits eine gewisse **Reife** und andererseits eine fein tarierte (und zu tarierende) **Balance auf verschiedensten Ebenen** voraus, nicht zuletzt auch was Lootqualität und -menge angeht. Aus diesem Grund haben wir auch etwas mehr Augenmerk auf den **zentralen Survival-Aspekt** von DayZ gelegt, ohne jedoch das Überleben zur unüberwindbaren Hürde zu machen, der nur von langjährigen, hartgesottenen Überlebenden gemeistert werden kann. 
-So sind bspw. **[Nahrungsmittel](https://github.com/DreierPaschCommunity/Wiki/wiki/02-Nahrung#nahrungsmittel)** nicht bei **[Tradern](https://github.com/DreierPaschCommunity/Wiki/wiki/07-Trader)** odgl. erhältlich und Essensdosen **sehr selten** zu finden oder ist etwa stets auf die **[Gesundheit](https://github.com/DreierPaschCommunity/Wiki/wiki/03-Gesundheit)** zu achten oder - siehe [**Nahrungsmittel**](https://github.com/DreierPaschCommunity/Wiki/wiki/02-Nahrung#nahrungsmittel).
+So sind bspw. **[Nahrungsmittel](https://github.com/DreierPaschCommunity/Wiki/wiki/02-Nahrung#nahrungsmittel)** nicht bei **[Tradern](https://github.com/DreierPaschCommunity/Wiki/wiki/07-Trader)** odgl. erhältlich und Essensdosen **sehr selten** zu finden oder ist etwa stets auf die **[Gesundheit](https://github.com/DreierPaschCommunity/Wiki/wiki/03-Gesundheit)** zu achten.
 
-Ein feiner Grat.
+*Ein feiner Grat.*
 
 ## Server-Restart
 
