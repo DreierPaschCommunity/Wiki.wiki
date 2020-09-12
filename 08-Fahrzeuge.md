@@ -77,7 +77,7 @@ Kompakt. Kosteneffizient. 4WD Allrad!
 Deutsche Wertarbeit aus der Zeit *davor*. Klein aber fein.
 
 * Vorteile: gutmütiges Fahrverhalten
-* Nachteile: mittlere Stabilität/Schadensrestistenz
+* Nachteile: mittlere Stabilität/Schadensresistenz
 * Sitzplätze: 4
 * Inventarslots: 400
 * Höchstgeschwindigkeit: mittelschnell
@@ -100,7 +100,7 @@ Vielleicht nicht das schnellste Fahrzeug, doch unschlagbar was den Preis & Stilf
 
 Fahrzeug mit dem größten Fassungsvermögen.
 
-* Vorteile: stabilstes (schadensrestistentestes) Fahrzeug 
+* Vorteile: stabilstes (schadensresistentestes) Fahrzeug 
 * Nachteile: Behäbigkeit
 * Sitzplätze: 6
 * Inventarslots: 400
@@ -126,6 +126,7 @@ Ebenfalls deutsche Wertarbeit aus der Zeit *davor*. Seit 1990 luxuriöses Status
 
 #### Mods
 * **DPC_ServerpackV4** by Forrester - https://steamcommunity.com/sharedfiles/filedetails/?id=2020982132
+
 
 
 
