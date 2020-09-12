@@ -8,21 +8,22 @@
 
 # Allgemeine Infos zu Airdrops
 
-Von wem, für wen oder warum genau die Hilfslieferungen abgeworfen werden ist nicht bekannt.
+Von wem, für wen oder warum genau die Hilfslieferungen abgeworfen werden ist zwar unklar, es gelten jedoch einige Fakten als gesichert:
 
-Als gesichert gelten aber **folgende Fakten**:
 
-* **einmal am Tag** *(pro [Server-Restart](https://github.com/DreierPaschCommunity/Wiki/wiki/01---Allgemeines#server-restart))* überfliegt eine C130 Chernarus
-* die Flugzeuge werfen eine **Hilfslieferung irgendwo im PVP Gebiet** ab
+## Briefing
+
+* **pro [Server-Restart](https://github.com/DreierPaschCommunity/Wiki/wiki/01---Allgemeines#server-restart)** überfliegt eine C130 Chernarus
+* die Flugzeuge werfen eine **Hilfslieferung irgendwo im Westen** ab
 * die Lieferung beinhaltet **verschiedenste Versorgungsgüter**
-  * besondere Waffen und Waffenanbauteile (M110 desert & desert black, DMR - M14, AWM)
+  * besondere Waffen und Waffenanbauteile (M110 desert & desert black, DMR/M14, AWM)
   * [Basegestaltungselemente](https://github.com/DreierPaschCommunity/Wiki/wiki/04-Basebuilding#speichermedien)
   * Kleidung Medizin, Zelte und Werkzeug
 * **angekündigt werden Flug und Abwurf kurz vorher**
-* die Nachricht kann dabei von jedem **ohne Hilfsmittel** empfangen werden
-  * dementsprechend groß ist der Andrang der verbliebenen Chernarus-Überlebenden
-  * Drops sind durch roten Rauch weithin sichtbar und despawnen nach 60 Minuten
-  * um den Drop spawnen 10 Infizierte
+* die Ankündigung kann dabei von jedem **ohne Hilfsmittel** empfangen werden
+  * dementsprechend groß ist der **Andrang** der verbliebenen Chernarus-Überlebenden
+  * Drops sind durch **roten Rauch** weithin sichtbar und **nach spätestens einer Stunde geplündert**
+  * der Drop zieht immer wieder **rund ein Dutzend Infizierte** an
   * **Kämpfe um die begehrten Drops** sind an der Tagesordnung 
 
 Viel Glück- und: Waidmann's heil!
