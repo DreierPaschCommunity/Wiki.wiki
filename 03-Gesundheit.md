@@ -43,7 +43,7 @@ Je **verunreinigter/beschädigter Verbandsmaterial** ist, desto höher die Wahrs
 ## Erkältung/Grippe
 Ist die **Körpertemperatur zu niedrig** für länger als 20 Minuten bzw. schläft man ohne ein wärmendes Feuer kann man sich eine Erkältung oder Grippe zuziehen.
 * **Symptome**: das Niesen der gemeinen Erkältung kann zu Husten und Fieber führen, wenn es nicht behandelt wird.
-* **Behandlung**: Prävention mittels hoher Immunität. Vitamine helfen dabei die Immunität zu stärken und können ein Abklingen dieser Krankheit begünstigen. Auch Antibiotika helfen bei einer Behandlung. Eine Ansteckung kann durch Tragen von Masken vermieden werden.
+* **Behandlung**: Prävention mittels hoher Immunität. Vitamine helfen dabei die Immunität zu stärken und können ein Abklingen dieser Krankheit begünstigen. Auch Antibiotika helfen bei einer Behandlung. Eine Ansteckung kann durch Tragen von Masken vermieden werden. Verabreicht man anderen Spielern Antibiotika, sollten ebenfalls Vitamine gegeben werden, um eine Rückinfektion zu vermeiden.
 
 ## Gebrochene Knochen
 Knochen können **durch kritische Nahkampftreffer, großkalibrige Geschoße oder Explosionen** brechen. Zusätzlich können Beinbrüche durch Bärenfallen oder Stürze aus großen Höhen ausgelöst werden.
@@ -53,7 +53,7 @@ Knochen können **durch kritische Nahkampftreffer, großkalibrige Geschoße oder
 ## Hemolytische Reaktion
 Transfusionen mit **Blut einer inkompatiblen Blutgruppe** führt zu einer lebensbedrohlichen hemolytischen Reaktion (Blutvergiftung).
 * **Symptome**: Bewusstlosigkeit, abnehmende Blutmenge und wahrscheinlich Tod.
-* **Behandlung**: die Nutzung von Salzlösungen wirkt dem Blutverlust entgegen, und somit dem negativen Effekt der hemolytischen Reaktion und führt sogar zu einer geringen Zunahme der Blutmenge. Selbstverständlich kann diese Situation vermieden werden, indem man (sich) Blut der korrekten Blutgruppe verabreicht.
+* **Behandlung**: die Nutzung von Salzlösungen wirkt dem Blutverlust entgegen, und somit dem negativen Effekt der hemolytischen Reaktion und führt sogar zu einer geringen Zunahme der Blutmenge. Selbstverständlich kann diese Situation vermieden werden, indem man (sich) Blut der korrekten Blutgruppe verabreicht. Blutgruppe **AB+ ist Universalempfänger**, Blutgruppe **0- ist Universalspender**.
 
 ## Schlaf/Müdigkeit
 Spielercharaktere müssen regelmäßig "schlafen". Die Müdigkeitsanzeige (Halbmondsymbol links unten) nimmt über Zeit stetig ab und man sollte ca. alle 3,5 Stunden ruhen um zufälligen Sekundenschlaf und **etwaige Bewusstlosigkeit** zu vermeiden.
@@ -71,6 +71,10 @@ Konsumiert man **alkoholische Getränke** wird der Charakter berauscht.
 * Blutschnelltests geben nicht nur Klarheit über die genaue Blutgruppe des Getesteten inkl. Rhesusfaktor, sondern auch über den **aktuellen körperlichen Zustand** (Infekte, Krankheiten udgl.).
 * Keine Medizin verschwenden - **mehrere Pillen** des selben Typs kurz hintereinander zu nehmen bringt **keine Wirkungssteigerung**. Es wird daher empfohlen abzuwarten, bis das Pillensymbol nach Einnahme verschwindet, bevor man bei Bedarf eine weitere Pille nimmt.
 * Am erholsamsten ist **Schlaf an einem warmen Feuer in der Nacht** - damit ist eine 100%-Erholung möglich. Schläft man tagsüber in der Nähe eines Feuers, erreicht man eine 75%-Erholung - fehlt unabhängig von der Tageszeit das Feuer ganz, ist maximal eine 50%-Erholung möglich. Zusätzlich besteht die Gefahr einer Erkältung/Grippe.
+* **Koffeinhältige Getränke** können die Erholung kurzzeitig auffrischen
+* **Gekochte/gebratene Nahrung** in Jacken oder Hoseninventar **wärmt den Körper** etwa bei Regen oder während des Schwimmens
+* **Hinlegen reduziert** nicht nur den Kalorienverbrauch, sondern auch die **Wahrscheinlichkeit bewusstlos** zu werden
+* Wunden lassen sich **schneller mit Bandagen** verbinden als mit Stoffetzen
 * Fragt im Bedarfsfall einfach mal im Chat oder auf TeamSpeak nach einem Medic bzw. [Sanitäter](https://github.com/DreierPaschCommunity/Wiki/wiki/05-Roleplay#sanit%C3%A4ter)!
 * Beachtet bitte auch die **wichtigen Hinweise zum [Server-Restart](https://github.com/DreierPaschCommunity/Wiki/wiki/01---Allgemeines#server-restart)**!
 
@@ -80,5 +84,6 @@ Konsumiert man **alkoholische Getränke** wird der Charakter berauscht.
 
 #### Mods
 * **MedicalAttention** by Lucian - https://steamcommunity.com/sharedfiles/filedetails/?id=1735691552
+
 
 
