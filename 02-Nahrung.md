@@ -11,6 +11,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="#fischarten">Fischarten</a><br />
 <a href="#verderblichkeit">Verderblichkeit</a><br />
 &nbsp;&nbsp;&nbsp;<a href="#haltbarmachung-von-nahrung">Haltbarmachung von Nahrung</a><br />
+<a href="#tipps-und-tricks">Tipps und Tricks</a><br />
 <a href="#mods">Mods</a></td></tr></table>
 
 Nahrung ist ein fundamentaler Bestandteil des Überlebens. Nachdem die Infektion schon seit einigen Jahren wütet, ist **industriell hergestellte Nahrung selten** geworden und daher muss **regelmäßig gesammelt, gejagt, gefischt und/oder Gartenbau betrieben** werden. 
@@ -60,7 +61,7 @@ Gefischt werden kann mithilfe von **Angelruten** (Vanilla/Camo Angelrute, gecraf
 * Binnengewässer: Karpfen, Hecht
 
 # Verderblichkeit
-* ***Update v1.09: derzeit deaktiviert***
+***Update v1.09: derzeit deaktiviert***
 * Rohe Nahrung fängt **nach 2 Echtzeit-Stunden zu verderben an** und erhält den Status "getrocknet", nach 2 weiteren Stunden ist die Nahrung "verrottet" und somit vollkommen ungenießbar.
 * Gebratene oder gekochte Nahrung ist für 8 Echtzeit-Stunden haltbar.
 * Im Spielerinventar **verdirbt Nahrung nicht solange dieser offline** ist. Das trifft jedoch nicht auf Nahrung zu, die in stationären Behältern wie Zelte, Spinde udgl. aufbewahrt wird.
@@ -75,10 +76,32 @@ mit Salzkristallen (crystals) oder **Salz** Packungen (Pack).
 
 Im Zuge dessen verliert das Salz im Zuge dessen abhänging von der Menge an hinzugefügter Nahrung im Topf zunehmend an Wirkung, bis das Salz schließlich ruiniert ist. Grundsätzlich hält sich ein Fleischstück, das mit einem Salzkristall gekocht wurde 35 Echtzeit-Tage. Ein Salzkristall für 5 Fleischstücke konserviert das Fleisch für 7 Tage (35/5 = 7).
 
+# Tipps und Tricks
+
+**Basic Survival**
+* 1 Stein + 1 Stein = 1 Improvisiertes Messer
+* 6 Stoffetzen + 6 Stoffetzen = 1 Improvisiertes Seil
+* 1 Langer Stock + 1 (Improvisiertes) Seil = 1 Improvisierte Angelrute
+* 1 Tierknochen + 1 (Improvisiertes) Messer = 1 Improvisierter Angelhaken
+* 1 Stoffetzen/Stück Rinde + 1 Kurzer Stock = 1 Lagerfeuer
+* 1 Stück Rinde + 1 Kurzer Stock = 1 Feuerbohrer
+
+**Essen, Trinken & Kochen**
+* **Verwundete Tiere** können **verbluten**
+* **Rohes Fleisch** kann im Notfall folgenlos verzehrt werden, wenn zuvor eine **Vitamin**pille genommen wurde
+* **Feuer kann** mithilfe einer gefüllten Wasserflasche **gelöscht** werden, ein Lagerfeuer kann jedoch danach nicht mehr neu entfacht werden
+* Geht ein Lagerfeuer von alleine aus, kann auf dessen **Glut** noch kurze Zeit **weitergekocht/-gebraten** werden
+* Alkohol oder Desinfektionsmittel kann Wasser in gefundenen Flaschen von Cholerabakterien befreien
+* Einzig **saubere Wasserquellen** in Chernarus sind Brunnen
+  * nur mit sauberen Händen trinken (besser mittels Flasche oder Handschuhen)
+  * ggfs. vor dem Trinken die Hände am Brunnen waschen
+
+
 ***
 
 #### Mods
 * **PerishableFood** by Lucian - https://steamcommunity.com/sharedfiles/filedetails/?id=2001339014
 * **Zeroy-FishingZ** by ZeRoY - https://steamcommunity.com/sharedfiles/filedetails/?id=1850623448
+
 
 
