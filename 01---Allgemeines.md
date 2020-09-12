@@ -28,9 +28,12 @@ Dieses Wiki dient primär als **serverspezifische Dokumentation der Regeln, Eins
 
 ## Serverkonzept
 
-* Spieler starten/spawnen **immer im PVE Gebiet**
-* **Nahrungsmittel** sind nicht bei Tradern odgl. erhältlich und Essensdosen **sehr selten** zu finden - siehe [**Nahrungsmittel**](https://github.com/DreierPaschCommunity/Wiki/wiki/02-Nahrung#nahrungsmittel)
+Unser Serverkonzept zielt darauf ab, möglichst jedem Spieler/jeder Spielerin - **Neulingen wie Veteranen** - ein angenehmes wie spannendes Spielerlebnis zu bieten. 
 
+Das setzt natürlich einerseits eine gewisse **Reife** und andererseits eine fein tarierte (und zu tarierende) **Balance auf verschiedensten Ebenen** voraus, nicht zuletzt auch was Lootqualität und -menge angeht. Aus diesem Grund haben wir auch etwas mehr Augenmerk auf den **zentralen Survival-Aspekt** von DayZ gelegt, ohne jedoch das Überleben zur unüberwindbaren Hürde zu machen, der nur von langjährigen, hartgesottenen Überlebenden gemeistert werden kann. 
+So sind bspw. **[Nahrungsmittel](https://github.com/DreierPaschCommunity/Wiki/wiki/02-Nahrung#nahrungsmittel)** nicht bei **[Tradern](https://github.com/DreierPaschCommunity/Wiki/wiki/07-Trader)** odgl. erhältlich und Essensdosen **sehr selten** zu finden oder ist etwa stets auf die **[Gesundheit](https://github.com/DreierPaschCommunity/Wiki/wiki/03-Gesundheit)** zu achten oder - siehe [**Nahrungsmittel**](https://github.com/DreierPaschCommunity/Wiki/wiki/02-Nahrung#nahrungsmittel).
+
+Ein feiner Grat.
 
 ## Server-Restart
 
@@ -115,7 +118,14 @@ Oder unsere Steamgruppe [DreierPasch Community](https://steamcommunity.com/profi
 
 # Allgemeine Tipps und Tricks
 
-
+* Spieler starten/spawnen **immer im PVE Gebiet** in Blickrichtung Norden
+* **Wolken** ziehen immer **Richtung Osten**, Stromleitungen führen immer in eine Stadt
+* **Handschuhe** halten die **Hände sauber und schützen** vor Verletzungen etwa beim Herunterrutschen von Leitern oder dem Zerlegen von Büschen ohne Werkzeug
+* Infizierte werden nicht nur von Geräuschen oder Licht angelockt, sondern auch von in ihre Nähe geworfenen Gegenständen und Einschüssen
+* Waffen mit Visier können **zwei unterschiedliche Zeroing- bzw. Nullungsweiten** haben: eine für Kimme&Korn/Iron Sights und eine andere für das Visier/Scope
+* Gummislugs können **Spieler ausknocken**. Beachtet jedoch bitte, dass dies **nur im PVP-Kontext** erlaubt ist.
+* **Leichen (Spieler, Infizierte)** lassen sich mithilfe einer Schaufel **vergraben**
+* Laufen ist trotz des Tragens **sperriger Gegenstände** mitunter möglich, wenn der Geegnstand **im Rucksack** verstaut werden kann
 
 ## Maus & Tastatur
 
@@ -134,7 +144,7 @@ Oder unsere Steamgruppe [DreierPasch Community](https://steamcommunity.com/profi
 | **Pause/Untbr** | Ingame Information Panel: Charakter Stats, Serverinfos & Regeln |
 | **CapsLock** | Voice Chat ein/aus |
 | **^** | blendet Schnellzugriffsleiste ein/aus |
-| **C** | kurz: hinhocken, lang: hinlegen |
+| **C** | kurz: ducken, lang: hinlegen |
 | **K** | blendet Mapmarker ein/aus |
 | **L** | kurz: Licht ein/aus, lang: Nachtsicht ein/aus |
 | **V** | Wechsel 1st/3rd Person |
@@ -143,7 +153,6 @@ Oder unsere Steamgruppe [DreierPasch Community](https://steamcommunity.com/profi
 | **Ü** | Chat Schriftgröße verkleinern |
 | **+** | Chat Schriftgröße vergrößern |
 | **.** | Emote Rad |
-
 
 
 
