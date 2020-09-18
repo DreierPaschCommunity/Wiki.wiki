@@ -72,9 +72,9 @@ Window Bars                       | -      | -         | 2        | 20      | -
    - Komponente 1 in die Hand nehmen, per Drag&Drop Komponente 2 auf "Kombinieren"-Fläche der Hand ziehen
    - Gecraftete Simple Base Elemente sehen immer aus wie Sägen und lassen sich in Rucksäcken oder anderen Containern verstauen
 2. **Platzieren**
-   - Element in die Hand nehmen und auf der Tastatur die Taste **"K"** drücken, um auf das Element zu **fokussieren**
+   - Element in die Hand nehmen und auf der Tastatur die Taste **"K"** drücken, um das **Element auszuwählen**, an das gesnapped werden soll
    - in den **Snapping**-Modus mit der Taste **"B"** wechseln, um das Element lückenlos an einem bereits vorhandenen Objekt anzudocken 
-   - mit der Taste **"F"** mögliche **Andockpunkte** durchschalten
+   - mit der Taste **"F"** mögliche **Andockpunkte** des ausgewählten Elements durchschalten
    - ggfs. mit dem Mausrad feinjustieren
 3. **Bauen**
    - zum Bauen von Simple Base Elementen benötigt man ausschließlich Hammer bzw. Beil und Zange
@@ -100,9 +100,9 @@ Window Bars                       | -      | -         | 2        | 20      | -
 * Makeshift Tent 1&2: 2 Kurze Stöcke + 1 Langer Stock (Lifetime Improvisiertes Zelt: 2 Tage)
 * Stacheldraht Baseball Bat: Baseball Bat + Stacheldraht
 * Poncho Ghillie: Camonet + Messer
-* Decoygrenade: Getränkedose + Patrone
+* Decoygrenade: Getränkedose + Patrone (seit v1.09 ohne Funktion) 
 * Sandwich: Jests wonderbread + beliebiges Nahrungsmittel
-* Tripwiretrap: Stock + Metalldraht (kann eine Granate angefügt haben)
+* Tripwiretrap: 2 Kurze Stöcke + 1 Granate (nicht angepinnt)
 * Wolf-fur cowl: Wolfspelz + Messer
 * Bearfur cowl: Bärenpelz + Messer
 
