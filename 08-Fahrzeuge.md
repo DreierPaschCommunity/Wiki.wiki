@@ -68,7 +68,7 @@ Kompakt. Kosteneffizient. 4WD Allrad!
 * Nachteile: behäbiges Handling
 * Sitzplätze: 4
 * Inventarslots: 400
-* Geschwindigkeit: langsam
+* Geschwindigkeit: mittelschnell
 * Verfügbare Lackierungen: Grey, **Sand**, Grün
 * Zusatzinfo: leichte Verbesserung der Haltbarkeit der Anbauteile und des Motors
 
@@ -104,7 +104,7 @@ Fahrzeug mit dem größten Fassungsvermögen.
 * Nachteile: Behäbigkeit
 * Sitzplätze: 6
 * Inventarslots: 400
-* Geschwindigkeit: mittelschnell
+* Geschwindigkeit: schnell
 * Verfügbare Lackierungen: CamoBlue, **CamoGreen**
 * Zusatzinfo: leichte Verbesserung der Haltbarkeit der Zündkerze
 
@@ -116,7 +116,7 @@ Ebenfalls deutsche Wertarbeit aus der Zeit *davor*. Seit 1990 luxuriöses Status
 * Nachteile: Preis
 * Sitzplätze: 4
 * Inventarslots: 400
-* Geschwindigkeit: schnell
+* Geschwindigkeit: sehr schnell
 * Verfügbare Lackierungen: **Kitty**, Blau, Schwarz
 * Zusatzinfo: leichte Verbesserung der Haltbarkeit der Frontscheibe 
 
