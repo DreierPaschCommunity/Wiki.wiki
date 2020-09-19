@@ -99,6 +99,7 @@ Window Bars                       | -      | -         | 2        | 20      | -
 * Gunwall wood&metal: 10 Bretter + 5 Metallplatten
 * Makeshift Tent 1&2: 2 Kurze Stöcke + 1 Langer Stock (Lifetime Improvisiertes Zelt: 2 Tage)
 * Stacheldraht Baseball Bat: Baseball Bat + Stacheldraht
+* Applecrate: 2 Bretter + Hammer
 * Poncho Ghillie: Camonet + Messer
 * Decoygrenade: Getränkedose + Patrone (seit v1.09 ohne Funktion) 
 * Sandwich: Jests wonderbread + beliebiges Nahrungsmittel
