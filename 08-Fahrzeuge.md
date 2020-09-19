@@ -53,7 +53,7 @@ Ab etwa <b>40 Spielern</b> auf dem Server besteht eine <b>erhöhte Gefahr durch 
 
 ## Sicher parken
 
-* es wird empfohlen, **Fahrzeuge nur auf ebenen, hindernisfreien Flächen abzustellen**, und möglichst keine Scheunen oder Hallen mit erhöhtem Boden als Garage zu verwenden.
+* es wird empfohlen, **Fahrzeuge nur auf ebenen, gras- bzw. hindernisfreien Flächen abzustellen**, und möglichst keine Scheunen oder Hallen mit erhöhtem Boden als Garage zu verwenden - am sichersten ist das Parken auf asphaltierten Straßen oder Simple Base Floors
 * schiefe, abfallende Flächen oder Hindernisse sowie erhöhte Böden bergen für dort geparkte Autos bei Serverrestarts die **Gefahr abzurutschen, umzukippen und/oder zerstört** zu werden.
 * Fahrzeuge bitte **nicht dauerhaft in Trader-Safezones abstellen** (siehe [oben](https://github.com/DreierPaschCommunity/Wiki/wiki/07-fahrzeuge#fahrzeugregelung))! Die Safezones schützen zudem auch keine Fahrzeuge vor Schaden, sondern ausschließlich Spieler.
 
