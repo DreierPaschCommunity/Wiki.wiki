@@ -4,6 +4,7 @@
 <a href="#allgemeine-serverregeln">Allgemeine Infos zu Events</a><br />
 <a href="#pve-events">PVE Events</a><br />
 &nbsp;&nbsp;&nbsp;<a href="#survival-day">Survival Day</a><br />
+&nbsp;&nbsp;&nbsp;<a href="#fight-club">Fight Club</a><br />
 <a href="#pvp-events">PVP Events</a><br />
 &nbsp;&nbsp;&nbsp;<a href="#purge-day">Purge Day</a><br />
 <a href="#mods">Mods</a></td></tr></table>
@@ -31,6 +32,14 @@ Der Survival Day findet an jedem **ERSTEN Samstag im Monat von 12.00 Uhr bis 24.
 Da in dieser Zeit viele Spieler bei den Militär-Hotspots, Airdrops oder dem PVP-Trader anzutreffen sind, verhaltet Euch bitte **umsichtig und freundlich**... so wie Ihr es aus dem PVE-Bereich gewohnt seid!
 
 **Wir wünschen Euch viel Spaß am Survival Day!**
+
+
+## Fight Club
+
+> "Und die achte und letzte Regel: Wer neu ist im Fight Club, muss kämpfen." - Tyler Durden
+
+<img src="https://i.imgur.com/y9875lp.png" width="900" align="" style="vertical-align:middle;margin:100px 50px"><br />
+<br />
 
 
 # PVP Events
@@ -73,3 +82,8 @@ Oder unsere Steamgruppe [DreierPasch Community](https://steamcommunity.com/profi
 
 #### Mods
 * **DPC_ServerpackV4** by Forrester - https://steamcommunity.com/sharedfiles/filedetails/?id=2020982132
+
+
+
+
+
