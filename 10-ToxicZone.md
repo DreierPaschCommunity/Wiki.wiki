@@ -20,7 +20,7 @@ An den Lagerfeuern ist aber auch immer wieder die Rede davon, dass sich im Inner
 ## Lage
 Glücklicherweise breitet sich die Zone nicht weiter aus und scheint unbewegt von Wind und Wetter geradezu stoisch **im Westen von Vavilovo** auf unvorsichtige Überlebende zu warten. Die Toxic-Zone ist dermaßen berüchtigt, dass ihre Position auf den meisten Karten von Chernarus verzeichnet ist.
 
-## Schutz <img src="https://i.imgur.com/wF0kY03.png" width="300" align="right" style="vertical-align:middle;margin:100px 50px">
+## Schutz <img src="https://i.imgur.com/6TsdaMT.png" width="300" align="right" style="vertical-align:middle;margin:100px 50px">
 Der Toxic-Zone sollte man sich nur mit Atemschutzmaske und einem ABC- oder NBC-**Schutzanzug** nähern, aber selbst mit einem kompletten Anzug ist ein Betreten oder gar längerer Aufenthalt im Inneren der Zone nicht ratsam! Leider sind die meisten verfügbaren Anzugteile mittlerweile dermaßen in die Jahre gekommen, dass ein Schutzanzug wohl keinen hundertprozentigen Schutz gegen den **aggressiven Giftnebel** der Zone bieten kann. Darüber hinaus sind die einzelnen Teile sehr selten in Chernarus zu finden, am ehesten vielleicht noch in Regierungseinrichtungen aus der Zeit *davor*, wie etwa Militärbereichen oder medizinischen Gebäuden. Von intakten Maskenfiltern erst gar nicht zu sprechen...
 
 Kommt man der Zone ungeschützt zu nahe oder beginnt der Schutzanzug durchlässig zu werden und erste Vergiftungserscheinungen treten auf, können nur mehr **Toxic Sticks** helfen, falls diese rechtzeitig verabreicht werden. Glaubt man den Augenzeugenberichten ist jede Hilfe zu spät, wenn man einmal begonnen hat, aus Augen, Mund und Ohren zu bluten. Ungünstigerweise sind wohl auch diese Sticks äußerst selten zu finden.
