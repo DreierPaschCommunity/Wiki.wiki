@@ -33,11 +33,13 @@ Aber davon unabhängig ist zugegebenermaßen auch manchmal tagsüber von Überle
 Von dem *Heilmittel* jedoch nach wie vor keine Spur...
 
 
+<img src="https://i.imgur.com/rPJHney.png" width="900" align="" style="vertical-align:middle;margin:100px 50px">
+
+
 ***
 
 #### Mods
 * **ToxicZone** by TheDmitri - https://steamcommunity.com/sharedfiles/filedetails/?id=1752669393
-
 
 
 
