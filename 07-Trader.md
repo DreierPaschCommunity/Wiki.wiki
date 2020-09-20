@@ -1,4 +1,4 @@
-<img src="https://imgur.com/Ebj2tmN.png" width="300" align="right" style="vertical-align:middle;margin:100px 50px">
+<img src="https://i.imgur.com/fei9j55.png" width="300" align="right" style="vertical-align:middle;margin:100px 50px">
 
 <table border="0"><tr><td><b>Inhalt</b><br />
 <a href="#allgemeine-infos-zu-trader">Allgemeine Infos zu Trader</a><br />
@@ -22,7 +22,7 @@ Safezones bieten, wie der Name schon sagt Sicherheit: vor allem vor Verletzungen
 * Bitte beachtet, dass es zu jeder Zeit **untersagt** ist, in der Nähe eines Traders **zu campen** (auf der Lauer zu liegen, um Spieler anzugreifen).
 
 
-# Handelssystem<img src="https://imgur.com/wqvp87k.png" width="300" align="right" style="vertical-align:middle;margin:100px 50px">
+# Handelssystem<img src="https://i.imgur.com/r6Te6CJ.png" width="300" align="right" style="vertical-align:middle;margin:100px 50px">
 
 Das Handelssystem ist recht einfach: sprecht einen Trader-NPC an und ein **Handelsfenster** zum Kaufen ("Buy") und Verkaufen ("Sell") von Gegenständen des eigenen Inventars oder direkt aus der Hand. 
 
