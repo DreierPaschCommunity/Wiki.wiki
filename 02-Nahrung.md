@@ -74,7 +74,7 @@ mit Salzkristallen (crystals) oder **Salz** Packungen (Pack).
 * Lege rohe oder gekochte Nahrung in den Topf zusammen mit einem oder mehreren Salzkristallen.
 * Dadurch wird die Nahrung um einiges (bis zu 15 Tage) haltbarer, falls man sie auch gekocht.
 
-Im Zuge dessen verliert das Salz im Zuge dessen abhänging von der Menge an hinzugefügter Nahrung im Topf zunehmend an Wirkung, bis das Salz schließlich ruiniert ist. Grundsätzlich hält sich ein Fleischstück, das mit einem Salzkristall gekocht wurde 35 Echtzeit-Tage. Ein Salzkristall für 5 Fleischstücke konserviert das Fleisch für 7 Tage (35/5 = 7).
+Aber beachte, dass das Salz abhängig von der Menge an hinzugefügter Nahrung im Topf zunehmend an Wirkung verliert, bis das Salz schließlich ruiniert ist. Grundsätzlich hält sich ein Fleischstück, das mit einem Salzkristall gekocht wurde 35 Echtzeit-Tage. Ein Salzkristall für 5 Fleischstücke konserviert das Fleisch für 7 Tage (35/5 = 7).
 
 # Tipps und Tricks
 
