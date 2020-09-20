@@ -168,9 +168,10 @@ Oder unsere Steamgruppe [DreierPasch Community](https://steamcommunity.com/profi
 <br />
 <img src="https://i.imgur.com/Fa9d3TL.png" width="900" align="" style="vertical-align:middle;margin:100px 50px"><br />
 <br />
-4. mit '**OK**' bestätigen und testen! :-)<br />
+&nbsp;&nbsp;&nbsp;&nbsp;4. mit '**OK**' bestätigen und testen! :-)<br />
 <br />
 <br />
+
 
 
 
