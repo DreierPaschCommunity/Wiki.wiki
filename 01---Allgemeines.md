@@ -13,8 +13,8 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="#purge-day-regeln">Purge Day Regeln</a><br />
 <a href="#allgemeine-tipps-und-tricks">Allgemeine Tipps und Tricks</a><br />
 &nbsp;&nbsp;&nbsp;<a href="#maus--tastatur">Maus & Tastatur</a><br />
-&nbsp;&nbsp;&nbsp;<a href="#tastaturkommandos">Tastaturkommandos</a></td></tr></table>
-
+&nbsp;&nbsp;&nbsp;<a href="#tastaturkommandos">Tastaturkommandos</a><br />
+&nbsp;&nbsp;&nbsp;<a href="#teamspeak-push-to-mute">Teamspeak Push-To-Mute</a></td></tr></table>
 
 # Über dieses Wiki
 
@@ -153,6 +153,26 @@ Oder unsere Steamgruppe [DreierPasch Community](https://steamcommunity.com/profi
 | **Ü** | Chat Schriftgröße verkleinern |
 | **+** | Chat Schriftgröße vergrößern |
 | **.** | Emote Rad |
+
+## Teamspeak Push-To-Mute
+
+**Best Practice Tipp**: habt Ihr auf Teamspeak die **automatische Spracherkennung** aktiv (kein Push-To-Talk) und wollt **gleichzeitig ingame** mit Spielern sprechen, kann man mit dieser Hotkey-Einstellung verhindern, dass das Ingame-Gespräch das TS-Gespräch stört. Solange die Ingame-Voice-Taste (standardmäßig CapsLock/Feststelltaste) gedrückt wird, wird gleichzeitig die Stimmübertragung in Teamspeak unterdrückt und fungiert dabei als eine Art **Push-To-Mute**. <br />
+<br />
+<img src="https://i.imgur.com/iO3Ndoz.png" width="900" align="" style="vertical-align:middle;margin:100px 50px"><br />
+1. Teamspeak > '**Extras**' > '**Optionen**' > '**Hotkeys**'
+2. '**Hinzufügen**' > '**Beim Drücken der Taste**' > **Taste definieren** (bspw. Feststelltaste) > '**Mikrofon**' ausklappen > '**Mikrofon-Status umschalten**' auswählen und mit '**OK**' bestätigen
+3. '**Hinzufügen**' > '**Beim Loslassen der Taste**' > **Taste definieren** (selbe Taste wie vorher **ist sinnvoll**) > '**Mikrofon**' ausklappen > '**Mikrofon-Status umschalten**' auswählen und mit '**OK**' bestätigen
+
+**Ergebnis**:
+<br />
+<br />
+<img src="https://i.imgur.com/Fa9d3TL.png" width="900" align="" style="vertical-align:middle;margin:100px 50px"><br />
+<br />
+4. mit '**OK**' bestätigen und testen! :-)<br />
+<br />
+<br />
+
+
 
 
 
