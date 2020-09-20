@@ -35,7 +35,7 @@ Da in dieser Zeit viele Spieler bei den Militär-Hotspots, Airdrops oder dem PVP
 
 # PVP Events
 
-## Purge Day
+## Purge Day<img src="https://i.imgur.com/WDQEv8A.png" width="300" align="right" style="vertical-align:middle;margin:100px 50px">
 
 Für etwas Abwechslung mit Spannung und Adrenalin sorgen unsere regelmäßigen Purge Days.
 
@@ -56,8 +56,8 @@ folgenden **Einschränkungen**:
   * **Schlüssel** müssen nach eventueller Plünderung eines Fahrzeuges immer **in der Base bleiben** oder gleich nach dem Purge Day **an einen Admin oder Supporter** übergeben werden!
 * **Keine permanenten Übernahmen kompletter Basen**, fremde Basen sind spätestens zum Ende des Purge Days wieder zu verlassen! Es darf zwar aus taktischen Gründen ein eigenes Codelock während eines Raids an fremden Basen angebracht werden, nicht jedoch aus böswiller Absicht!
 * **Kein Zurückbauen** der Tore oder Eingänge zum Purge Day - jede Base muss **mindestens einen raidbaren/legitimen Eingang** besitzen!
-  * Während des Purge Day dürfen innerhalb einer Base **maximal 5 Tore/Türen mit angebrachten Codelocks** vorhanden sein, weitere gebaute Tore dürfen keine Codelocks oder Combinationsschlösser haben. Codelocks an Zelten fallen nicht unter diese Regelung.
-  * Codelocks sind nur innerhalb der Purge Days mit einer Säge zerstörbar. Die Sägezeit beträgt ca. 12 Minuten.
+  * Während des Purge Day dürfen innerhalb einer Base **maximal 5 Tore mit angebrachten Codelocks** vorhanden sein, weitere gebaute Tore dürfen keine Codelocks oder Combinationsschlösser haben. Codelocks an Zelten fallen nicht unter diese Regelung.
+  * Codelocks sind nur innerhalb der Purge Days mit einer Säge zerstörbar. Die Sägezeit beträgt ca. 15 Minuten.
 * **Kein Blockieren** von Eingängen mit nicht entfernbaren Gegenständen wie z.B. Autos, Zelte etc. und baut keine Zelte ineinander.
 
 **Raidet und kämpft so, dass es allen Spaß macht!**
@@ -73,5 +73,3 @@ Oder unsere Steamgruppe [DreierPasch Community](https://steamcommunity.com/profi
 
 #### Mods
 * **DPC_ServerpackV4** by Forrester - https://steamcommunity.com/sharedfiles/filedetails/?id=2020982132
-
-
