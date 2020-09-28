@@ -58,7 +58,11 @@ Door/Shutter                      | -      | 6         | -        | 10      | -
 +Log Door/Shutter Reinforcements  | 1      | -         | -        | 20      | -         
 +Metal Door/Shutter Reinforcements| -      | -         | 2        | 20      | -         
 Window Bars                       | -      | -         | 2        | 20      | -         
-**Gate Kit**                      | -      | 10        | -        | -       | -         
+**Gate Kit**                      | -      | 10        | -        | -       | 4 Hinges        
+Gate Frame                        | -      | 12        | -        | 20      | - 
++Log Gate Reinforcements          | 2      | -         | -        | 40      | -         
++Metal Gate Reinforcements        | -      | -         | 6        | 40      | -       
+**A Gate Kit**                    | -      | 10        | -        | -       | -         
 +Gate                             | -      | 15        | -        | 30      | 1 Metalldraht
 **Roof Kit**                      | -      | 10        | -        | 30      | -         
 +Metal Roof Reinforcements        | -      | -         | 6        | 40      | -         
@@ -86,7 +90,7 @@ Window Bars                       | -      | -         | 2        | 20      | -
    - jede Verstärkung eines Elements muß bei Abbau seperat demontiert werden
    - etwa 30% der verwendeten Ressourcen gehen bei Demontage verloren
 
-**Beispiel**: ein **Simple Base Gate** wird gecraftet ([Vollbild](https://i.imgur.com/KuvFD8X.jpg))<br />
+**Beispiel**: ein **A Simple Base Gate** wird gecraftet ([Vollbild](https://i.imgur.com/KuvFD8X.jpg))<br />
 <br />
 <img src="https://i.imgur.com/KuvFD8X.jpg" width="900" align="" style="vertical-align:middle;margin:100px 50px"><br />
 <br />
