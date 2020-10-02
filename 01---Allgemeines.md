@@ -11,10 +11,11 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="#survival-day-regeln">Survival Day Regeln</a><br />
 &nbsp;&nbsp;&nbsp;<a href="#pvp-regeln-">PVP Regeln</a><br />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="#purge-day-regeln">Purge Day Regeln</a><br />
-<a href="#allgemeine-tipps-und-tricks">Allgemeine Tipps und Tricks</a><br />
+<a href="#allgemeine-tipps-und-tricks-">Allgemeine Tipps und Tricks</a><br />
 &nbsp;&nbsp;&nbsp;<a href="#maus--tastatur">Maus & Tastatur</a><br />
 &nbsp;&nbsp;&nbsp;<a href="#tastaturkommandos">Tastaturkommandos</a><br />
-&nbsp;&nbsp;&nbsp;<a href="#teamspeak-push-to-mute">Teamspeak Push-To-Mute</a></td></tr></table>
+&nbsp;&nbsp;&nbsp;<a href="#teamspeak-push-to-mute">Teamspeak Push-To-Mute</a><br />
+<a href="#mods">Mods</a></td></tr></table>
 
 # Über dieses Wiki
 
@@ -116,7 +117,7 @@ Oder unsere Steamgruppe [DreierPasch Community](https://steamcommunity.com/profi
 
 
 
-# Allgemeine Tipps und Tricks
+# Allgemeine Tipps und Tricks <img src="https://i.imgur.com/9rjXHKL.png" width="300" align="right" style="vertical-align:middle;margin:100px 50px">
 
 * Spieler starten/spawnen **immer im PVE Gebiet** in Blickrichtung Norden
 * **Wolken** ziehen immer **Richtung Osten**, Stromleitungen führen immer in eine Stadt
@@ -126,6 +127,7 @@ Oder unsere Steamgruppe [DreierPasch Community](https://steamcommunity.com/profi
 * Gummislugs können **Spieler ausknocken**. Beachtet jedoch bitte, dass dies **nur im PVP-Kontext** erlaubt ist.
 * **Leichen (Spieler, Infizierte)** lassen sich mithilfe einer Schaufel **vergraben**
 * Laufen ist trotz des Tragens **sperriger Gegenstände** mitunter möglich, wenn der Gegenstand **im Rucksack** verstaut werden kann
+* Slots **Munghards Hikingbag** (Bild): mittleres Zelt, Camonet, Topf, Kochdreibein, Langwaffe, ~~Bärenfalle~~, First Aid Kit, Feldflasche, Orientierungskompass, Feldstecher, Öllampe/Gaskocher, Walkie Talkie, Taschenlampe, Trockensack
 
 ## Maus & Tastatur
 
@@ -173,6 +175,15 @@ Oder unsere Steamgruppe [DreierPasch Community](https://steamcommunity.com/profi
 **Vielen Dank** für diesen Tipp @**MSTRKRFT**!
 <br />
 <br />
+
+
+
+***
+
+#### Mods
+* **DPC_ServerpackV4** by Forrester - https://steamcommunity.com/sharedfiles/filedetails/?id=2020982132
+* **MunghardsItempack** by Munghard - https://steamcommunity.com/sharedfiles/filedetails/?id=1734713776
+
 
 
 
