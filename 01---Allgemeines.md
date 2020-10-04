@@ -38,12 +38,12 @@ So ist etwa stets auf die **[Gesundheit](https://github.com/DreierPaschCommunity
 
 ## Server-Restart
 
-Regelmäßige **Server-Restarts** finden **im Abstand von vier Stunden beginnend mit 10 Uhr** MEZ statt. Die Restarts fördern nicht nur die Performance und Stabilität des Servers, es werden im Zuge dessen auch immer wieder Updates und andere Optimierungen eingespielt bzw. live genommen. 
+Regelmäßige **Server-Restarts** finden **im Abstand von vier Stunden beginnend mit 12 Uhr** MEZ statt. Die Restarts fördern nicht nur die Performance und Stabilität des Servers, es werden im Zuge dessen auch immer wieder Updates und andere Optimierungen eingespielt bzw. live genommen. 
 
 <table>
 <tr><td colspan="3"><b>Server-Restart Zeiten</b></td></tr>
-<tr><td>22.00 Uhr</td><td>02.00 Uhr</td><td>06.00 Uhr</td></tr>
-<tr><td>10.00 Uhr</td><td>14.00 Uhr</td><td>18.00 Uhr</td></tr>
+<tr><td>12.00 Uhr</td><td>16.00 Uhr</td><td>20.00 Uhr</td></tr>
+<tr><td>24.00 Uhr</td><td>04.00 Uhr</td><td>08.00 Uhr</td></tr>
 </table>
 
 Damit Euch ein Restart im Eifer des Gefechts nicht "kalt erwischt", gibt es vor den Restarts immer mehrere **Admin-Servernachrichten**, die jeweils **15, 10 und 5 Minuten vor Restart** auf diesen hinweisen. Das ist ein perfekter Zeitpunkt, um Fahrzeuge zu **parken** und Gegenstände sicher im Inventar zu verstauen.
