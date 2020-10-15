@@ -22,7 +22,7 @@
 Dieses Wiki dient primär als **serverspezifische Dokumentation der Regeln, Einstellungen und Mods der DreierPasch DayZ Standalone Server**, sowie als Hilfsmittel und Nachschlagewerk **für unsere Community**. 
 * Allgemeine Infos und Spielmechaniken der ursprünglichen unmodifizierten DayZ Standalone ("Vanilla") werden größtenteils vorausgesetzt und können im Bedarfsfall gegoogelt oder bspw. bei [Gamepedia Wiki](https://dayz.gamepedia.com) nachgelesen werden.
 * **Einige der im DayZ Spiel implementierten und hier beschriebenen Spielmechaniken stellen extrem vereinfachte, realitätsferne, schlichtweg fiktive oder sogar lebensgefährdende Sachverhalte dar und es sei hiermit ausdrücklich davon abgeraten, diese so oder so ähnlich im *echten Leben* nachzumachen!**  Es ist genau das: ein Spiel, also esst bitte keine rohen Kartoffeln oder versucht bspw. nicht Cholera mit Kohletabletten zu kurieren. ;-)
-* Das Wiki befindet sich aktuell (September 2020) in Erstellung/Überarbeitung und wird laufend erweitert.
+* Das Wiki wird laufend bzw. bei Bedarf erweitert.
 
 
 # Allgemeine Serverinfos
