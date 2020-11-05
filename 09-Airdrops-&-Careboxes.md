@@ -31,11 +31,11 @@ Von wem, für wen oder warum genau die Hilfslieferungen abgeworfen werden ist zw
 
 # Infos zu Careboxes <img src="https://i.imgur.com/11rhfj6.png" width="300" align="right" style="vertical-align:middle;margin:100px 50px">
 
-Ähnlich wie bei den Helikopter Crashsites im PVP Gebiet, kann man bei Ortschaften, Miltärbereichen und Straßensperren auf der gesamten Karte Carepackages finden.
+Ähnlich wie bei den Helikopter Crashsites im PVP Gebiet, kann man **bei Ortschaften, Miltärbereichen und Straßensperren auf der gesamten Karte** Carepackages finden.
 
-* 20 Carepackages bei 270 möglichen Spawnpunkten im PVP und PVE Gebiet
-* Careboxes wechseln jede Stunde 
-* Carepackages beinhalten Waffen, die nicht in Toxic-Zone und Airdrops gefunden werden können, Medizin und Basegestaltungs- bzw. Erweiterungselemente
+* **20 Carepackages bei 270 möglichen Spawnpunkten** im PVP und PVE Gebiet
+* Careboxes **wechseln jede Stunde** 
+* Carepackages beinhalten **Waffen**, die nicht in Toxic-Zone und Airdrops gefunden werden können, **Medizin und Basegestaltungs- bzw. Erweiterungselemente**
 
 
 Viel Glück- und: Waidmann's heil!
@@ -49,6 +49,7 @@ Viel Glück- und: Waidmann's heil!
 #### Mods
 * **Airdrop-Upgraded** by DiGiaComTech - https://steamcommunity.com/sharedfiles/filedetails/?id=1870524790
 * **DPC_ServerpackV4** by Forrester - https://steamcommunity.com/sharedfiles/filedetails/?id=2020982132
+
 
 
 
