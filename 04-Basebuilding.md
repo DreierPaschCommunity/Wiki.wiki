@@ -23,7 +23,9 @@ Die Bauverbotszonen sind auf der Karte "[Serverzonen](https://i.imgur.com/wQS2zr
 * überdimensionale Basen schaden der Performance des Servers
 * Zäune dürfen maximal 2 Elemente hoch sein und doppelte Zäune um Basen sind verboten
 * Gebäude aus "Simple Base" Elementen dürfen maximal 2 ("bewohnbare") Etagen hoch sein
+  * dabei zählt unabhängig von der Wandhöhe ein Raum mit Speicherelementen als "bewohnbare" Etage - mehrere Treppen über einander bspw. zählen **nicht** als bewohnbare Etage
 * das Zubauen von Wegen und Durchfahrtsstraßen ist nicht erlaubt
+* um auf der sicheren Seite zu bleiben bitte im **Zweifelsfall** einfach kurz den Admin kontaktieren!
 
 ## Speichermedien
 Diese Vorgaben gelten für die GESAMTE Karte und das Umgehen dieser Regelung inkl. der [Fahrzeugregelung](https://github.com/DreierPaschCommunity/Wiki/wiki/08-fahrzeuge#fahrzeugregelung) mittels mehrfachen Accounts ist verboten!
