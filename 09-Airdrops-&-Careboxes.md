@@ -1,12 +1,13 @@
 <img src="https://i.imgur.com/9uRfprY.png" width="300" align="right" style="vertical-align:middle;margin:100px 50px">
 
 <table border="0"><tr><td><b>Inhalt</b><br />
-<a href="#allgemeine-infos-zu-airdrops">Allgemeine Infos zu Airdrops</a><br />
+<a href="#infos-zu-airdrops">Infos zu Airdrops</a><br />
 &nbsp;&nbsp;&nbsp;<a href="#briefing">Briefing</a><br />
+<a href="#infos-zu-careboxes">Infos zu Careboxes</a><br />
 <a href="#mods">Mods</a></td></tr></table>
 
 
-# Allgemeine Infos zu Airdrops
+# Infos zu Airdrops
 
 Von wem, für wen oder warum genau die Hilfslieferungen abgeworfen werden ist zwar unklar, es gelten jedoch einige Fakten als gesichert:
 
@@ -26,6 +27,17 @@ Von wem, für wen oder warum genau die Hilfslieferungen abgeworfen werden ist zw
   * der Drop zieht immer wieder **rund ein Dutzend Infizierte** an
   * mit **Kämpfen um die begehrten Drops** ist zu rechnen 
 
+
+
+# Infos zu Careboxes <img src="https://i.imgur.com/11rhfj6.png" width="300" align="right" style="vertical-align:middle;margin:100px 50px">
+
+Ähnlich wie bei den Helikopter Crashsites im PVP Gebiet, kann man bei Ortschaften, Miltärbereichen und Straßensperren auf der gesamten Karte Carepackages finden.
+
+* 20 Carepackages bei 270 möglichen Spawnpunkten im PVP und PVE Gebiet
+* Careboxes wechseln jede Stunde 
+* Carepackages beinhalten Waffen, die nicht in Toxic-Zone und Airdrops gefunden werden können, Medizin und Basegestaltungs- bzw. Erweiterungselemente
+
+
 Viel Glück- und: Waidmann's heil!
 
 
@@ -36,6 +48,7 @@ Viel Glück- und: Waidmann's heil!
 
 #### Mods
 * **Airdrop-Upgraded** by DiGiaComTech - https://steamcommunity.com/sharedfiles/filedetails/?id=1870524790
+* **DPC_ServerpackV4** by Forrester - https://steamcommunity.com/sharedfiles/filedetails/?id=2020982132
 
 
 
