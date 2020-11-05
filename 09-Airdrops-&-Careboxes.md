@@ -3,7 +3,7 @@
 <table border="0"><tr><td><b>Inhalt</b><br />
 <a href="#infos-zu-airdrops">Infos zu Airdrops</a><br />
 &nbsp;&nbsp;&nbsp;<a href="#briefing">Briefing</a><br />
-<a href="#infos-zu-careboxes">Infos zu Careboxes</a><br />
+<a href="#infos-zu-careboxes-">Infos zu Careboxes</a><br />
 <a href="#mods">Mods</a></td></tr></table>
 
 
