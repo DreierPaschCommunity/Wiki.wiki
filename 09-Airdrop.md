@@ -16,7 +16,7 @@ Von wem, für wen oder warum genau die Hilfslieferungen abgeworfen werden ist zw
 * **alle [vier Stunden](https://github.com/DreierPaschCommunity/Wiki/wiki/01---Allgemeines#server-restart)** überfliegt eine C130 Chernarus
 * die Flugzeuge werfen eine **Hilfslieferung irgendwo westlich der Mauer** ab
 * die Lieferung beinhaltet **verschiedenste Versorgungsgüter**
-  * Spezialwaffen und Waffenanbauteile (M110 desert & desert black, DMR/M14, AWM)
+  * Spezialwaffen und Waffenanbauteile
   * Zelte und [Basegestaltungselemente](https://github.com/DreierPaschCommunity/Wiki/wiki/04-Basebuilding#speichermedien)
   * Kleidung, Medizin und Werkzeug
 * **angekündigt werden Flug und Abwurf kurz vorher**
