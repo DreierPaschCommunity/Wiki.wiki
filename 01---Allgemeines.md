@@ -127,6 +127,7 @@ Oder unsere Steamgruppe [DreierPasch Community](https://steamcommunity.com/profi
 * Gummislugs können **Spieler ausknocken**. Beachtet jedoch bitte, dass dies **nur im PVP-Kontext** erlaubt ist.
 * **Leichen (Spieler, Infizierte)** lassen sich mithilfe einer Schaufel **vergraben**
 * Laufen ist trotz des Tragens **sperriger Gegenstände** mitunter möglich, wenn der Gegenstand **im Rucksack** verstaut werden kann
+* **Landminen** haben üblicherweise eine **Lebensspanne von zwei Stunden** (auch nach Serverrestart) - das Entschärfen mittels Schaufel o.ä. ist nicht empfholen ;-)
 * Slots **Munghards Hikingbag** (Bild): mittleres Zelt, Camonet, Topf, Kochdreibein, Langwaffe, ~~Bärenfalle~~, First Aid Kit, Feldflasche, Orientierungskompass, Feldstecher, Öllampe/Gaskocher, Walkie Talkie, Taschenlampe, Trockensack
 
 ## Maus & Tastatur
