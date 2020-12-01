@@ -128,10 +128,10 @@ DAS Arbeitstier mit kraftvollem Getriebe und sehr guter Geländefähigkeit.
 * Vorteile: Inventar
 * Nachteile: Geschwindigkeit
 * Sitzplätze: 2
-* Inventarslots: 400 + 2 Holzkisten mit je 50 Slots, + 40 Metallplatten + 100 Bretter + 50 Baumstämme
+* Inventarslots: 400
 * Geschwindigkeit: sehr langsam
 * Verfügbare Lackierungen: Camo, **Desert**, Blau, Grau
-* Zusatzinfo: leichte Verbesserung der Haltbarkeit der Frontscheibe 
+* Zusatzinfo: zusätzlich anbringbar sind 2 Holzkisten zu je 50 Slots + 40 Metallplatten + 100 Bretter + 50 Baumstämme
 
 
 
@@ -140,4 +140,8 @@ DAS Arbeitstier mit kraftvollem Getriebe und sehr guter Geländefähigkeit.
 
 #### Mods
 * **DPC_ServerpackV4** by Forrester - https://steamcommunity.com/sharedfiles/filedetails/?id=2020982132
+
+
+
+
 
