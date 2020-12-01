@@ -12,6 +12,7 @@
 &nbsp;&nbsp;&nbsp;<a href="#sedan-">Sedan</a><br />
 &nbsp;&nbsp;&nbsp;<a href="#buhanka-">Buhanka</a><br />
 &nbsp;&nbsp;&nbsp;<a href="#bmw-525i-e34-">BMW 525i E34 '90</a><br />
+&nbsp;&nbsp;&nbsp;<a href="#v3s-">V3S</a><br />
 <a href="#mods">Mods</a></td></tr></table>
 
 
@@ -60,7 +61,7 @@ Ab etwa <b>40 Spielern</b> auf dem Server besteht eine <b>erhöhte Gefahr durch 
 
 # Erhältliche Fahrzeuge
 
-### Lada Offroad Hatchback <img src="https://i.imgur.com/8LJbYGT.jpg" width="250" align="right" style="vertical-align:middle;margin:100px 50px">
+### Lada Offroad Hatchback <img src="https://i.imgur.com/IejHE91.png" width="250" align="right" style="vertical-align:middle;margin:100px 50px">
 
 Kompakt. Kosteneffizient. 4WD Allrad!
 
@@ -72,7 +73,7 @@ Kompakt. Kosteneffizient. 4WD Allrad!
 * Verfügbare Lackierungen: Grey, **Sand**, Grün
 * Zusatzinfo: leichte Verbesserung der Haltbarkeit der Anbauteile und des Motors
 
-### Golf II <img src="https://i.imgur.com/q4dzp38.jpg" width="250" align="right" style="vertical-align:middle;margin:100px 50px">
+### Golf II <img src="https://i.imgur.com/XU929xx.png" width="250" align="right" style="vertical-align:middle;margin:100px 50px">
 
 Deutsche Wertarbeit aus der Zeit *davor*. Klein aber fein.
 
@@ -84,7 +85,7 @@ Deutsche Wertarbeit aus der Zeit *davor*. Klein aber fein.
 * Verfügbare Lackierungen: **Rot**, Schwarz, Türkis, Violett
 * Zusatzinfo: leichte Verbesserung der Haltbarkeit der Anbauteile und des Motors
 
-### Sedan <img src="https://i.imgur.com/t4Cn4tr.jpg" width="250" align="right" style="vertical-align:middle;margin:100px 50px">
+### Sedan <img src="https://i.imgur.com/afbvOs1.png" width="250" align="right" style="vertical-align:middle;margin:100px 50px">
 
 Vielleicht nicht das schnellste Fahrzeug, doch unschlagbar was den Preis & Stilfaktor anbelangt.
 
@@ -96,7 +97,7 @@ Vielleicht nicht das schnellste Fahrzeug, doch unschlagbar was den Preis & Stilf
 * Verfügbare Lackierungen: Darkgrey, Darkbronze, **Blue**
 * Zusatzinfo: leichte Verbesserung der Haltbarkeit der Anbauteile und des Motors
 
-### Buhanka <img src="https://i.imgur.com/bXSnasq.jpg" width="250" align="right" style="vertical-align:middle;margin:100px 50px">
+### Buhanka <img src="https://i.imgur.com/SS4xRGc.png" width="250" align="right" style="vertical-align:middle;margin:100px 50px">
 
 Fahrzeug mit dem größten Fassungsvermögen.
 
@@ -108,7 +109,7 @@ Fahrzeug mit dem größten Fassungsvermögen.
 * Verfügbare Lackierungen: CamoBlue, **CamoGreen**
 * Zusatzinfo: leichte Verbesserung der Haltbarkeit der Zündkerze
 
-### BMW 525i E34 <img src="https://i.imgur.com/fcPtC6h.jpg" width="250" align="right" style="vertical-align:middle;margin:100px 50px">
+### BMW 525i E34 <img src="https://i.imgur.com/OeO3AfL.png" width="250" align="right" style="vertical-align:middle;margin:100px 50px">
 
 Ebenfalls deutsche Wertarbeit aus der Zeit *davor*. Seit 1990 luxuriöses Statussymbol, spiegelt sich das entsprechend im Kaufpreis wider.
 
@@ -117,8 +118,21 @@ Ebenfalls deutsche Wertarbeit aus der Zeit *davor*. Seit 1990 luxuriöses Status
 * Sitzplätze: 4
 * Inventarslots: 400
 * Geschwindigkeit: sehr schnell
-* Verfügbare Lackierungen: **Kitty**, Blau, Schwarz
+* Verfügbare Lackierungen: Schwarz, **Kitty**, Blau, Weiss
 * Zusatzinfo: leichte Verbesserung der Haltbarkeit der Frontscheibe 
+
+### V3S <img src="https://i.imgur.com/ICTipQN.png" width="250" align="right" style="vertical-align:middle;margin:100px 50px">
+
+DAS Arbeitstier mit kraftvollem Getriebe und sehr guter Geländefähigkeit.
+
+* Vorteile: Inventar
+* Nachteile: Geschwindigkeit
+* Sitzplätze: 2
+* Inventarslots: 400 + 2 Holzkisten mit je 50 Slots, + 40 Metallplatten + 100 Bretter + 50 Baumstämme
+* Geschwindigkeit: sehr langsam
+* Verfügbare Lackierungen: Camo, **Desert**, Blau, Grau
+* Zusatzinfo: leichte Verbesserung der Haltbarkeit der Frontscheibe 
+
 
 
 
@@ -126,11 +140,4 @@ Ebenfalls deutsche Wertarbeit aus der Zeit *davor*. Seit 1990 luxuriöses Status
 
 #### Mods
 * **DPC_ServerpackV4** by Forrester - https://steamcommunity.com/sharedfiles/filedetails/?id=2020982132
-
-
-
-
-
-
-
 
