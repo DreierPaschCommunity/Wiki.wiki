@@ -6,7 +6,7 @@
 <a href="#simple-base-bau">Simple Base Bau</a><br />
 &nbsp;&nbsp;&nbsp;<a href="#schrittweise-bauanleitung">Schrittweise Bauanleitung</a><br />
 &nbsp;&nbsp;&nbsp;<a href="#weitere-rezepte">Weitere Rezepte</a><br />
-<a href="#neu-mit-v109-flag-pole">NEU mit v1.09: Flag Pole</a><br />
+<a href="#flag-pole">Flag Pole</a><br />
 <a href="#mods">Mods</a></td></tr></table>
 
 # Basebauregeln
@@ -102,6 +102,11 @@ Gate Frame                        | -      | 12        | -        | 20      | -
 
 ## Weitere Rezepte
 
+* Improvised Shelter Kit: 4 Kurze Stöcke + 1 Seil
+* Fabric Shelter: 4 Lange Stöcke + 1 Fabric (Plane)
+* Stick Shelter: 4 Lange Stöcke + 50 Kurze Stöcke
+* Leather Shelter: 4 Lange Stöcke + 1 Tanned Leather (Gegerbtes Leder)
+* Tanned Leather: 1 Tierpelz + 1 Gartenkalk
 * Gunwall wood&metal: 10 Bretter + 5 Metallplatten
 * Makeshift Tent 1&2: 2 Kurze Stöcke + 1 Langer Stock (Lifetime Improvisiertes Zelt: 2 Tage)
 * Stacheldraht Baseball Bat: Baseball Bat + Stacheldraht
@@ -114,7 +119,7 @@ Gate Frame                        | -      | 12        | -        | 20      | -
 * Bearfur cowl: Bärenpelz + Messer
 
 
-# NEU mit v1.09: Flag Pole
+# Flag Pole
 
 Der Flag Pole (Flaggenmast) ist das **neueste Bauobjekt aus DayZ Vanilla**, dem Standalone Grundspiel. Der Mast **verhindert** bei voller Ausbaustufe durch volles Hissen der Flagge das **Despawnen anderer Elemente in einem Umkreis von 60 Metern**. Die Flaggenposition sinkt dabei langsam über die Zeit, kann jedoch jederzeit vom Spieler geändert werden, also weiter gehisst bzw. heruntergelassen werden. Befindet sich die Flagge in der niedrigsten Position erlischt der Despawn-Schutz (und muss neu gehisst werden).
 
@@ -144,6 +149,7 @@ Weitere Infos bei [Gamepedia](https://dayz.gamepedia.com/Flag_Pole).
 * **MunghardsItempack** by Munghard - https://steamcommunity.com/sharedfiles/filedetails/?id=1734713776
 * **MuchStuffPack** by Helkhiana - https://steamcommunity.com/sharedfiles/filedetails/?id=1991570984
 * **DPC_ServerpackV4** by Forrester - https://steamcommunity.com/sharedfiles/filedetails/?id=2020982132
+
 
 
 
