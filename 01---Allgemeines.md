@@ -130,7 +130,7 @@ Oder unsere Steamgruppe [DreierPasch Community](https://steamcommunity.com/profi
 * **Landminen** haben üblicherweise eine **Lebensspanne von zwei Stunden** (auch nach Serverrestart) - das Entschärfen mittels Schaufel o.ä. ist nicht empfohlen ;-)
 * Slots **Munghards Hikingbag** (Bild): mittleres Zelt, Camonet, Topf, Kochdreibein, Langwaffe, ~~Bärenfalle~~, First Aid Kit, Feldflasche, Orientierungskompass, Feldstecher, Öllampe/Gaskocher, Walkie Talkie, Taschenlampe, Trockensack
 
-* weitere nützliche Tipps & Tricks grafisch hervorragend aufbereitet von Asmondian auf seiner Steam-Artwork-Seite: [**Asmondian**](https://steamcommunity.com/id/Asmondian/images/?appid=221100)
+Weitere nützliche Tipps & Tricks grafisch hervorragend aufbereitet auf [**Asmondians** Steam-Artwork-Seite**](https://steamcommunity.com/id/Asmondian/images/?appid=221100)
 
 ## Maus & Tastatur
 
