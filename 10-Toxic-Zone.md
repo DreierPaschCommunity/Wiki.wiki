@@ -28,7 +28,7 @@ Kommt man der Zone ungeschützt zu nahe oder beginnt der Schutzanzug durchlässi
 ## Loot
 Es gibt Geschichten, denen zufolge angebliche Rückkehrer **Kisten voller fantastischer Waffen** und anderen wertvollen Gegenständen **tief innerhalb der Zone** gefunden hätten. Dass diese immer wieder gerne vor allem abends nach reichlichem Genuss vom **Selbstgebrannten** erzählt werden, ist ihrer Glaubwürdigkeit nicht unbedingt zuträglich.
 
-Aber davon unabhängig ist zugegebenermaßen auch manchmal tagsüber von Überlebenden die Rede, die wohl **voller Stolz** *verschollene Waffen* getragen hätten. Doch leider weichen diese Berichte dann doch immer von einander ab, wenn es darum geht, welche das denn nun genau gewesen sein sollen: mal hört man von einer Rarität wie der **AWM** oder einer **M14**, dann wieder von einer **PKM**, ein anderes Mal soll es dann sogar eine **M110** gewesen sein... doch gemein ist ihnen allen, dass Aussehen und Zustand stets als **makellos** beschrieben wurden.
+Aber davon unabhängig ist zugegebenermaßen auch manchmal tagsüber von Überlebenden die Rede, die wohl **voller Stolz** *verschollene Waffen* getragen hätten. Doch leider weichen diese Berichte dann doch immer von einander ab, wenn es darum geht, welche das denn nun genau gewesen sein sollen: mal hört man von einer Rarität wie der **M24** oder einer **M14**, dann wieder von einer **PKM**, ein anderes Mal soll es dann sogar eine **M110** gewesen sein... doch gemein ist ihnen allen, dass Aussehen und Zustand stets als **makellos** beschrieben wurden.
 
 Von dem *Heilmittel* jedoch nach wie vor keine Spur...
 
