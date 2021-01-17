@@ -20,13 +20,15 @@
 Die Bauverbotszonen sind auf der Karte "[Serverzonen](https://i.imgur.com/wQS2zrg.jpg)" eingezeichnet.
 
 ### Beachtet bitte
-* Bases (und sei es auch nur ein Zelt) müssen beim Admin angemeldet werden
-* überdimensionale Basen schaden der Performance des Servers
-* Zäune dürfen maximal 2 Elemente hoch sein und doppelte Zäune um Basen sind verboten
-* Gebäude aus "Simple Base" Elementen dürfen maximal 2 ("bewohnbare") Etagen hoch sein
+* Bases (und sei es auch nur ein Zelt) müssen **beim Admin angemeldet** werden
+* **überdimensionale Basen** schaden der Performance des Servers
+* **Zäune** dürfen maximal **2 Elemente hoch** sein und doppelte Zäune um Basen sind verboten
+* Gebäude aus "Simple Base" Elementen dürfen **maximal 2** ("bewohnbare") **Etagen hoch** sein
   * dabei zählt unabhängig von der Wandhöhe ein Raum mit Speicherelementen als "bewohnbare" Etage - also Flächen, die als Lagerplatz genutzt werden - mehrere Treppen über einander bspw. zählen **nicht** als bewohnbare Etage
-* das Zubauen von Wegen und Durchfahrtsstraßen ist nicht erlaubt
+* das **Zubauen von Wegen** und Durchfahrtsstraßen ist nicht erlaubt
 * um auf der sicheren Seite zu bleiben bitte im **Zweifelsfall** einfach kurz den Admin kontaktieren!
+* Basebaugrundstoffe können **nur gefunden bzw. abgebaut** werden und sind bei Tradern **nicht handelbar**
+* Die **Basebauelemente** aus dem DayZ Grundspiel (Vanilla) bzw. Simple Base und DPC_Doors verfügen standardmäßig über eine **Lifetime von 45 Tagen**.
 
 ## Speichermedien
 Diese Vorgaben gelten für die GESAMTE Karte und das Umgehen dieser Regelung inkl. der [Fahrzeugregelung](https://github.com/DreierPaschCommunity/Wiki/wiki/08-fahrzeuge#fahrzeugregelung) mittels mehrfachen Accounts ist verboten!
@@ -65,9 +67,13 @@ Window Bars                       | -      | -         | 2        | 20      | -
 Gate Frame                        | -      | 12        | -        | 20      | - 
 +Log Gate Reinforcements          | 2      | -         | -        | 40      | -         
 +Metal Gate Reinforcements        | -      | -         | 6        | 40      | -       
-**Forresters Gate Kit**           | -      | 10        | -        | -       | -         
-+Gate                             | -      | 15        | -        | 30      | 1 Metalldraht
-**Roof Kit**                      | -      | 10        | -        | 30      | -         
+**DPC_Doorkitbox**   		      | -      | -         | -        | -       | kann nur gefunden werden         
++DPC_DoorSmall_Blue               | -      | 10        | -        | 25      | 1 Metalldraht
++DPC_DoorWood_White               | -      | 15        | -        | 35      | 1 Metalldraht
++DPC_DoorWood_Green               | -      | 15        | -        | 35      | 1 Metalldraht
++DPC_DoorHall01                   | -      | 15        | 15       | 40      | 1 Metalldraht
++DPC_SimpleBaseGate               | -      | 15        | -        | 60      | 1 Metalldraht
+**Roof Kit**                      | -      | 20        | -        | 30      | -         
 +Metal Roof Reinforcements        | -      | -         | 6        | 40      | -         
 **Half Pillar Kit** x2            | 1      | -         | -        | 10      | -         
 **Wood Pillar Kit**               | 1      | -         | -        | 10      | -         
@@ -93,12 +99,17 @@ Gate Frame                        | -      | 12        | -        | 20      | -
    - jede Verstärkung eines Elements muß bei Abbau seperat demontiert werden
    - etwa 30% der verwendeten Ressourcen gehen bei Demontage verloren
 
-**Beispiel**: Crafting eines **Forresters A Simple Base Gate** ([Vollbild](https://i.imgur.com/KuvFD8X.jpg))<br />
+
+**DPC Türen & Tore** ([Vollbild](https://i.imgur.com/UsAmVU1.jpeg))<br />
 <br />
-<img src="https://i.imgur.com/KuvFD8X.jpg" width="900" align="" style="vertical-align:middle;margin:100px 50px"><br />
-<br />
-* Basebaugrundstoffe können **nur gefunden bzw. abgebaut** werden und sind bei Tradern **nicht handelbar**
-* Die **Basebauelemente** aus dem DayZ Grundspiel (Vanilla) und Simple Base verfügen standardmäßig über eine **Lifetime von 45 Tagen**.
+<img src="https://i.imgur.com/UsAmVU1.jpeg" width="900" align="" style="vertical-align:middle;margin:100px 50px"><br />
+
+* "DPC_Doorkit"s können **nicht gecraftet** oder beim Trader gekauft, sondern **nur auf der Map gefunden** werden: ein Pappkarton mit charakteristisch gelben Klebestreifen.
+* **Crafting**: um daraus eine platzierbare Tür oder ein Tor zu machen, muss entsprechendes Material (s. Tabelle oben bzw. Itembeschreibung) in die dafür vorgesehenen Slots der Box hinzugefügt werden.
+* **Platzieren** der Tür/des Tores mit der linken Maustaste, Drehen via Mausrad - es zeigt grundsätzlich die Innenseite der Tür/des Tores zum Charakter.
+* **Sichern**: das Inventar auf der Innenseite der Tür mit "Tab" öffnen, um dort in den entsprechenden Slot ein **Codelock** anzubringen und die Tür mit einem Passwort **verschließen**. 
+* **Abbauen** der Tür (nur ohne Codelock und von der Innenseite) mittels Schraubenzieher - das "DPC_Doorkit" wird mit einem Teil der Materialien zurückerhalten.
+
 
 
 ## Weitere Rezepte
@@ -142,7 +153,6 @@ Weitere Details zu Flag Poles bei [Gamepedia](https://dayz.gamepedia.com/Flag_Po
 Die Standard-Flaggenmotive sind soweit ganz nett, aber Du möchtest lieber Deine **eigene Flagge**? Kein Problem: es ist bei Wunsch auch möglich, **Flaggen individuell zu gestalten bzw. zu personalisieren**. Dazu einfach in den Channel *#fahnenbestellungen* unseres [Discord-Servers](https://discord.gg/Sfzfmut) schauen und direkt bestellen!
 
 
-
 ***
 
 #### Mods
@@ -153,6 +163,7 @@ Die Standard-Flaggenmotive sind soweit ganz nett, aber Du möchtest lieber Deine
 * **MunghardsItempack** by Munghard - https://steamcommunity.com/sharedfiles/filedetails/?id=1734713776
 * **MuchStuffPack** by Helkhiana - https://steamcommunity.com/sharedfiles/filedetails/?id=1991570984
 * **DPC_ServerpackV4** by Forrester - https://steamcommunity.com/sharedfiles/filedetails/?id=2020982132
+
 
 
 
