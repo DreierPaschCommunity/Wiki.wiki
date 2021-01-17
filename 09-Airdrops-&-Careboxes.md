@@ -19,7 +19,7 @@ Von wem, für wen oder warum genau die Hilfslieferungen abgeworfen werden ist zw
 * die Lieferung beinhaltet **verschiedenste Versorgungsgüter**
   * Spezialwaffen und Waffenanbauteile
   * Zelte und [Basegestaltungselemente](https://github.com/DreierPaschCommunity/Wiki/wiki/04-Basebuilding#speichermedien)
-  * Kleidung, Medizin und Werkzeug
+  * Kleidung und Werkzeug
 * **angekündigt werden Flug und Abwurf kurz vorher**
 * die Ankündigung kann dabei von jedem **ohne Hilfsmittel** empfangen werden
   * dementsprechend groß ist der **Andrang** der verbliebenen Chernarus-Überlebenden
@@ -33,9 +33,9 @@ Von wem, für wen oder warum genau die Hilfslieferungen abgeworfen werden ist zw
 
 Ähnlich wie bei den Helikopter Crashsites im PVP Gebiet, kann man **bei Ortschaften, Miltärbereichen und Straßensperren auf der gesamten Karte** Carepackages finden.
 
-* **20 Carepackages bei 270 möglichen Spawnpunkten** im PVP und PVE Gebiet
+* **15 Carepackages bei 220 möglichen Spawnpunkten** im PVP und PVE Gebiet
 * Careboxes **wechseln jede Stunde** 
-* Carepackages beinhalten **Waffen**, die nicht in Toxic-Zone und Airdrops gefunden werden können, **Medizin und Basegestaltungs- bzw. Erweiterungselemente**
+* Carepackages beinhalten **Basegestaltungs- bzw. Erweiterungselemente** sowie **Waffen**, die nicht in Toxic-Zone und Airdrops gefunden werden können 
 
 
 Viel Glück- und: Waidmann's heil!
@@ -49,8 +49,3 @@ Viel Glück- und: Waidmann's heil!
 #### Mods
 * **Airdrop-Upgraded** by DiGiaComTech - https://steamcommunity.com/sharedfiles/filedetails/?id=1870524790
 * **DPC_ServerpackV4** by Forrester - https://steamcommunity.com/sharedfiles/filedetails/?id=2020982132
-
-
-
-
-
