@@ -67,7 +67,7 @@ Window Bars                       | -      | -         | 2        | 20      | -
 Gate Frame                        | -      | 12        | -        | 20      | - 
 +Log Gate Reinforcements          | 2      | -         | -        | 40      | -         
 +Metal Gate Reinforcements        | -      | -         | 6        | 40      | -       
-**DPC_Doorkitbox**   		      | -      | -         | -        | -       | kann nur gefunden werden         
+**DPC_Doorkitbox**   		  | -      | -         | -        | -       | kann nur gefunden werden         
 +DPC_DoorSmall_Blue               | -      | 10        | -        | 25      | 1 Metalldraht
 +DPC_DoorWood_White               | -      | 15        | -        | 35      | 1 Metalldraht
 +DPC_DoorWood_Green               | -      | 15        | -        | 35      | 1 Metalldraht
@@ -150,8 +150,10 @@ Weitere Details zu Flag Poles bei [Gamepedia](https://dayz.gamepedia.com/Flag_Po
 
 **Flaggen Design** <img src="https://i.imgur.com/CYl9iCQ.png" width="300" align="right" style="vertical-align:middle;margin:100px 50px">
 
-Die Standard-Flaggenmotive sind soweit ganz nett, aber Du möchtest lieber Deine **eigene Flagge**? Kein Problem: es ist bei Wunsch auch möglich, **Flaggen individuell zu gestalten bzw. zu personalisieren**. Dazu einfach in den Channel *#fahnenbestellungen* unseres [Discord-Servers](https://discord.gg/Sfzfmut) schauen und direkt bestellen!
+Die Standard-Flaggenmotive sind soweit ganz nett, aber Du möchtest lieber Deine **eigene Flagge**? 
 
+Kein Problem: es ist bei Wunsch auch möglich, **Flaggen individuell zu gestalten bzw. zu personalisieren**. Dazu einfach in den Channel *#fahnenbestellungen* unseres [Discord-Servers](https://discord.gg/Sfzfmut) schauen und direkt bestellen!
+<br /><br /><br />
 
 ***
 
