@@ -100,9 +100,7 @@ Gate Frame                        | -      | 12        | -        | 20      | -
    - etwa 30% der verwendeten Ressourcen gehen bei Demontage verloren
 
 
-**DPC Türen & Tore** ([Vollbild](https://i.imgur.com/UsAmVU1.jpeg))<br />
-<br />
-<img src="https://i.imgur.com/UsAmVU1.jpeg" width="900" align="" style="vertical-align:middle;margin:100px 50px"><br />
+**DPC Türen & Tore** ([Vollbild](https://i.imgur.com/UsAmVU1.jpeg))<img src="https://i.imgur.com/UsAmVU1.jpeg" width="300" align="right" style="vertical-align:middle;margin:100px 50px">
 
 * "DPC_Doorkit"s können **nicht gecraftet** oder beim Trader gekauft, sondern **nur auf der Map gefunden** werden: ein Pappkarton mit charakteristisch gelben Klebestreifen.
 * **Crafting**: um daraus eine platzierbare Tür oder ein Tor zu machen, muss entsprechendes Material (s. Tabelle oben bzw. Itembeschreibung) in die dafür vorgesehenen Slots der Box hinzugefügt werden.
