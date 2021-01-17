@@ -148,7 +148,7 @@ Flag Pole **Pole**    | Hammer oder Beil         | 3 Logs + 60 Nägel + 1 Metall
 
 Weitere Details zu Flag Poles bei [Gamepedia](https://dayz.gamepedia.com/Flag_Pole).
 
-**Flaggen Design**
+**Flaggen Design** <img src="https://i.imgur.com/CYl9iCQ.png" width="300" align="right" style="vertical-align:middle;margin:100px 50px">
 
 Die Standard-Flaggenmotive sind soweit ganz nett, aber Du möchtest lieber Deine **eigene Flagge**? Kein Problem: es ist bei Wunsch auch möglich, **Flaggen individuell zu gestalten bzw. zu personalisieren**. Dazu einfach in den Channel *#fahnenbestellungen* unseres [Discord-Servers](https://discord.gg/Sfzfmut) schauen und direkt bestellen!
 
@@ -163,8 +163,6 @@ Die Standard-Flaggenmotive sind soweit ganz nett, aber Du möchtest lieber Deine
 * **MunghardsItempack** by Munghard - https://steamcommunity.com/sharedfiles/filedetails/?id=1734713776
 * **MuchStuffPack** by Helkhiana - https://steamcommunity.com/sharedfiles/filedetails/?id=1991570984
 * **DPC_ServerpackV4** by Forrester - https://steamcommunity.com/sharedfiles/filedetails/?id=2020982132
-
-
 
 
 
