@@ -142,9 +142,6 @@ Weitere Details zu Flag Poles bei [Gamepedia](https://dayz.gamepedia.com/Flag_Po
 Die Standard-Flaggenmotive sind soweit ganz nett, aber Du möchtest lieber Deine **eigene Flagge**? Kein Problem: es ist bei Wunsch auch möglich, **Flaggen individuell zu gestalten bzw. zu personalisieren**. Dazu einfach in den Channel *#fahnenbestellungen* unseres [Discord-Servers](https://discord.gg/Sfzfmut) schauen und direkt bestellen!
 
 
-***
-
-
 
 ***
 
