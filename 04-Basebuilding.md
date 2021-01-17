@@ -20,6 +20,7 @@
 Die Bauverbotszonen sind auf der Karte "[Serverzonen](https://i.imgur.com/wQS2zrg.jpg)" eingezeichnet.
 
 ### Beachtet bitte
+* Bases (und sei es auch nur ein Zelt) müssen beim Admin angemeldet werden
 * überdimensionale Basen schaden der Performance des Servers
 * Zäune dürfen maximal 2 Elemente hoch sein und doppelte Zäune um Basen sind verboten
 * Gebäude aus "Simple Base" Elementen dürfen maximal 2 ("bewohnbare") Etagen hoch sein
@@ -121,7 +122,7 @@ Gate Frame                        | -      | 12        | -        | 20      | -
 
 # Flag Pole
 
-Der Flag Pole (Flaggenmast) ist das **neueste Bauobjekt aus DayZ Vanilla**, dem Standalone Grundspiel. Der Mast **verhindert** bei voller Ausbaustufe durch volles Hissen der Flagge das **Despawnen anderer Elemente in einem Umkreis von 60 Metern**. Die Flaggenposition sinkt dabei langsam über die Zeit, kann jedoch jederzeit vom Spieler geändert werden, also weiter gehisst bzw. heruntergelassen werden. Befindet sich die Flagge in der niedrigsten Position erlischt der Despawn-Schutz (und muss neu gehisst werden).
+Der Flag Pole (Flaggenmast) ist ein **neues Bauobjekt aus DayZ Vanilla**, dem Standalone Grundspiel. Der Mast **verhindert** bei voller Ausbaustufe durch volles Hissen der Flagge das **Despawnen anderer Elemente in einem Umkreis von 60 Metern**. Die Flaggenposition sinkt dabei langsam über die Zeit, kann jedoch jederzeit vom Spieler geändert werden, also weiter gehisst bzw. heruntergelassen werden. Befindet sich die Flagge in der niedrigsten Position erlischt der Despawn-Schutz (und muss neu gehisst werden). 
 
 Der Flaggenmast wird in mehreren Schritten gebaut und besteht aus folgenden Komponenten:
 
@@ -134,8 +135,14 @@ Flag Pole **Support** | Schaufel oder Spitzhacke | 6 Logs + 32 Steine (groß)
 Flag Pole **Pole**    | Hammer oder Beil         | 3 Logs + 60 Nägel + 1 Metalldraht + 1 Seil
 
 
-Weitere Infos bei [Gamepedia](https://dayz.gamepedia.com/Flag_Pole).
+Weitere Details zu Flag Poles bei [Gamepedia](https://dayz.gamepedia.com/Flag_Pole).
 
+**Flaggen Design**
+
+Die Standard-Flaggenmotive sind soweit ganz nett, aber Du möchtest lieber Deine **eigene Flagge**? Kein Problem: es ist bei Wunsch auch möglich, **Flaggen individuell zu gestalten bzw. zu personalisieren**. Dazu einfach in den Channel *#fahnenbestellungen* unseres [Discord-Servers](https://discord.gg/Sfzfmut) schauen und direkt bestellen!
+
+
+***
 
 
 
