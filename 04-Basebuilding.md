@@ -102,9 +102,9 @@ Gate Frame                        | -      | 12        | -        | 20      | -
 
 **DPC Türen & Tore** ([Vollbild](https://i.imgur.com/UsAmVU1.jpeg))<img src="https://i.imgur.com/UsAmVU1.jpeg" width="300" align="right" style="vertical-align:middle;margin:100px 50px">
 
-* "DPC_Doorkit"s können **nicht gecraftet** oder beim Trader gekauft, sondern **nur auf der Map gefunden** werden: ein Pappkarton mit charakteristisch gelben Klebestreifen.
+* "DPC_Doorkit" Boxes können **nicht gecraftet** oder beim Trader gekauft, sondern **nur auf der Map gefunden** werden: ein Pappkarton mit charakteristisch gelben Klebestreifen.
 * **Crafting**: um daraus eine platzierbare Tür oder ein Tor zu machen, muss entsprechendes Material (s. Tabelle oben bzw. Itembeschreibung) in die dafür vorgesehenen Slots der Box hinzugefügt werden.
-* **Platzieren** der Tür/des Tores mit der linken Maustaste, Drehen via Mausrad - es zeigt grundsätzlich die Innenseite der Tür/des Tores zum Charakter.
+* **Platzieren** der Tür/des Tores mit der linken Maustaste, Drehen via Mausrad - es zeigt grundsätzlich immer die Innenseite zum Charakter.
 * **Sichern**: das Inventar auf der Innenseite der Tür mit "Tab" öffnen, um dort in den entsprechenden Slot ein **Codelock** anzubringen und die Tür mit einem Passwort **verschließen**. 
 * **Abbauen** der Tür (nur ohne Codelock und von der Innenseite) mittels Schraubenzieher - das "DPC_Doorkit" wird mit einem Teil der Materialien zurückerhalten.
 
