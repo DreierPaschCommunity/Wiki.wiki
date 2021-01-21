@@ -29,6 +29,7 @@ Die Bauverbotszonen sind auf der Karte "[Serverzonen](https://i.imgur.com/wQS2zr
 * um auf der sicheren Seite zu bleiben bitte im **Zweifelsfall** einfach kurz den Admin kontaktieren!
 * Basebaugrundstoffe können **nur gefunden bzw. abgebaut** werden und sind bei Tradern **nicht handelbar**
 * Die **Basebauelemente** aus dem DayZ Grundspiel (Vanilla) bzw. Simple Base und DPC_Doors verfügen standardmäßig über eine **Lifetime von 45 Tagen**.
+  * Normalerweise hat **jedes Element** eine bestimmte Zeit nachdem es **despawnt**. Wird ein [**Flaggenmast**](https://github.com/DreierPaschCommunity/Wiki/wiki/04-Basebuilding#flag-pole) aufgestellt und regelmäßig die Flagge gehisst, läuft diese Zeit nicht ab, wenn ein Element im Radius von 60 Metern einer Flagge ist. Ob Items oder Elemente im Radius der gehissten Flagge sind, ist an einem **kleinen Flaggensymbol neben dem Namen** erkennbar.
 
 ## Speichermedien
 Diese Vorgaben gelten für die GESAMTE Karte und das Umgehen dieser Regelung inkl. der [Fahrzeugregelung](https://github.com/DreierPaschCommunity/Wiki/wiki/08-fahrzeuge#fahrzeugregelung) mittels mehrfachen Accounts ist verboten!
@@ -67,7 +68,7 @@ Window Bars                       | -      | -         | 2        | 20      | -
 Gate Frame                        | -      | 12        | -        | 20      | - 
 +Log Gate Reinforcements          | 2      | -         | -        | 40      | -         
 +Metal Gate Reinforcements        | -      | -         | 6        | 40      | -       
-**DPC_Doorkitbox**   		  | -      | -         | -        | -       | kann nur gefunden werden         
+**DPC_Doorkitbox**   		      | -      | -         | -        | -       | kann nur gefunden werden         
 +DPC_DoorSmall_Blue               | -      | 10        | -        | 25      | 1 Metalldraht
 +DPC_DoorWood_White               | -      | 15        | -        | 35      | 1 Metalldraht
 +DPC_DoorWood_Green               | -      | 15        | -        | 35      | 1 Metalldraht
@@ -163,9 +164,6 @@ Kein Problem: es ist bei Wunsch auch möglich, **Flaggen individuell zu gestalte
 * **MunghardsItempack** by Munghard - https://steamcommunity.com/sharedfiles/filedetails/?id=1734713776
 * **MuchStuffPack** by Helkhiana - https://steamcommunity.com/sharedfiles/filedetails/?id=1991570984
 * **DPC_ServerpackV4** by Forrester - https://steamcommunity.com/sharedfiles/filedetails/?id=2020982132
-
-
-
 
 
 
