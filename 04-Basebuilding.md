@@ -29,7 +29,7 @@ Die Bauverbotszonen sind auf der Karte "[Serverzonen](https://i.imgur.com/wQS2zr
 * um auf der sicheren Seite zu bleiben bitte im **Zweifelsfall** einfach kurz den Admin kontaktieren!
 * Basebaugrundstoffe können **nur gefunden bzw. abgebaut** werden und sind bei Tradern **nicht handelbar**
 * Die **Basebauelemente** aus dem DayZ Grundspiel (Vanilla) bzw. Simple Base und DPC_Doors verfügen standardmäßig über eine **Lifetime von 45 Tagen**.
-  * Normalerweise hat **jedes Element** eine bestimmte Zeit nachdem es **despawnt**. Wird ein [**Flaggenmast**](https://github.com/DreierPaschCommunity/Wiki/wiki/04-Basebuilding#flag-pole) aufgestellt und regelmäßig die Flagge gehisst, läuft diese Zeit nicht ab, wenn ein Element im Radius von 60 Metern einer Flagge ist. Ob Items oder Elemente im Radius der gehissten Flagge sind, ist an einem **kleinen Flaggensymbol neben dem Namen** erkennbar.
+  * Normalerweise hat **jedes Element** eine bestimmte Zeit nachdem es **despawnt** ("Lifetime"). Wird ein [**Flaggenmast**](https://github.com/DreierPaschCommunity/Wiki/wiki/04-Basebuilding#flag-pole) aufgestellt und regelmäßig die Flagge gehisst, läuft diese Zeit nicht ab, wenn ein Element im Radius von 60 Metern einer Flagge ist. Ob Items oder Elemente im Radius der gehissten Flagge sind, ist an einem **kleinen Flaggensymbol neben dem Namen** erkennbar.
 
 ## Speichermedien
 Diese Vorgaben gelten für die GESAMTE Karte und das Umgehen dieser Regelung inkl. der [Fahrzeugregelung](https://github.com/DreierPaschCommunity/Wiki/wiki/08-fahrzeuge#fahrzeugregelung) mittels mehrfachen Accounts ist verboten!
