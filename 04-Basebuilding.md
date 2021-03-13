@@ -35,7 +35,7 @@ Die Bauverbotszonen sind auf der Karte "[Serverzonen](https://i.imgur.com/wQS2zr
 Diese Vorgaben gelten für die GESAMTE Karte und das Umgehen dieser Regelung inkl. der [Fahrzeugregelung](https://github.com/DreierPaschCommunity/Wiki/wiki/08-fahrzeuge#fahrzeugregelung) mittels mehrfachen Accounts ist verboten!
  
 * **pro Spieler** sind 1 Zelt, 2 Fässer und eine craftbare Waffenwand erlaubt
-* **pro Spieler** sind zusätzlich 5 beliebige **[Basegestaltungselemente](https://i.imgur.com/reXL38H.jpg)** (Kühlschranke, Mülltonnen, Gunracks, Militärschränke, Werkbänke, Spinde, Wasserfässer) erlaubt
+* **pro Spieler** sind zusätzlich 5 beliebige **[Basegestaltungselemente](https://i.imgur.com/reXL38H.jpg)** (Kühlschränke, Holzschränke, Mülltonnen, Gunracks, Militärschränke, Werkbänke, Spinde, Wasserfässer) erlaubt
 * **pro Base** sind folgende **[Baseerweiterungselemente](https://i.imgur.com/reXL38H.jpg)** erlaubt: 1 Gewächshaus, 1 Pavillon sowie 1 Steinkamin 
 
 Speichermedien incl. Protectorbox, Ammobox und vergrabene Speicher verfügen über eine **Lifetime von 45 Tagen**. 
