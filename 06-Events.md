@@ -63,7 +63,7 @@ folgenden **Einschränkungen**:
 * **Keine Beschädigungen an geparkten, unbesetzten Fahrzeugen**, das beinhaltet auch die Entwendung von für den Betrieb der Fahrzeuge notwendigen Anbauteile!
   * Fahrzeuginsassen dürfen beschossen, Fahrzeuginhalte geplündert, aber die **Fahrzeuge selbst dürfen nicht entwendet** werden!
   * **Schlüssel** müssen nach eventueller Plünderung eines Fahrzeuges immer **in der Base bleiben** oder gleich nach dem Purge Day **an einen Admin oder Supporter** übergeben werden!
-* **Keine permanenten Übernahmen kompletter Basen**! Aufgesägte Codelocks dürfen nicht mit eigenen Codelocks ersetzt werden, etwa aus taktischen Gründen. Fremde Basen sind spätestens zum Ende des Purge Days wieder zu verlassen! 
+* **Keine permanenten Übernahmen kompletter Basen**! Aufgesägte Codelocks dürfen nicht (mehr) mit eigenen Codelocks ersetzt werden, etwa aus taktischen Gründen. Fremde Basen sind spätestens zum Ende des Purge Days wieder zu verlassen! 
 * **Kein Zurückbauen** der Tore oder Eingänge zum Purge Day - jede Base muss **mindestens einen raidbaren/legitimen Eingang** besitzen!
   * Während des Purge Day dürfen innerhalb einer Base **maximal 5 Tore mit angebrachten Codelocks** vorhanden sein, weitere gebaute Tore dürfen keine Codelocks oder Combinationsschlösser haben. Codelocks an Zelten fallen nicht unter diese Regelung.
   * Codelocks sind nur innerhalb der Purge Days mit einer Säge zerstörbar. Die Sägezeit beträgt ca. 15 Minuten.
