@@ -3,7 +3,7 @@
 <table border="0"><tr><td><b>Inhalt</b><br />
 <a href="#allgemeine-infos-zu-fahrzeugen">Allgemeine Infos zu Fahrzeugen</a><br />
 &nbsp;&nbsp;&nbsp;<a href="#fahrzeugregelung">Fahrzeugregelung</a><br />
-&nbsp;&nbsp;&nbsp;<a href="#fahrzeugkauf">Fahrzeugkauf</a><br />
+&nbsp;&nbsp;&nbsp;<a href="#fahrzeugerwerb">Fahrzeugerwerb</a><br />
 &nbsp;&nbsp;&nbsp;<a href="#auto-fahren">Auto fahren</a><br />
 &nbsp;&nbsp;&nbsp;<a href="#sicher-parken">Sicher parken</a><br />
 <a href="#erhältliche-fahrzeuge">Erhältliche Fahrzeuge</a><br />
