@@ -152,11 +152,16 @@ Oder unsere Steamgruppe [DreierPasch Community](https://steamcommunity.com/profi
 | **C** | kurz: ducken, lang: hinlegen |
 | **K** | blendet Mapmarker ein/aus |
 | **L** | kurz: Licht ein/aus, lang: Nachtsicht ein/aus |
+| **M** | Ingamekarte ein/aus |
+| **N** | Earplug ein/aus |
+| **P** | blendet das Party-System für Spielergruppen ein/aus |
+| **U** | Übersicht verfügbare Bauelemente und Speichermedien pro Spieler |
 | **V** | Wechsel 1st/3rd Person |
 | **X** | Wechsel Schußmodus Automatik/Halbautomatik |
 | **Z** | Wechseln von Global Chat (blaue Schriftfarbe) zu Local Chat (weisse Schriftfarbe) und umgekeht |
 | **Ü** | Chat Schriftgröße verkleinern |
 | **+** | Chat Schriftgröße vergrößern |
+| **+ NUMBLOCK** | Auto Run ein/aus |
 | **.** | Emote Rad |
 
 ## Teamspeak Push-To-Mute
@@ -184,11 +189,8 @@ Oder unsere Steamgruppe [DreierPasch Community](https://steamcommunity.com/profi
 ***
 
 #### Mods
-* **DPC_ServerpackV4** by Forrester - https://steamcommunity.com/sharedfiles/filedetails/?id=2020982132
 * **MunghardsItempack** by Munghard - https://steamcommunity.com/sharedfiles/filedetails/?id=1734713776
-
-
-
+* **DPC_ServerpackV5** by Forrester - https://steamcommunity.com/sharedfiles/filedetails/?id=2501505975
 
 
 
