@@ -158,7 +158,7 @@ Oder unsere Steamgruppe [DreierPasch Community](https://steamcommunity.com/profi
 | **U** | Übersicht verfügbare Bauelemente und Speichermedien pro Spieler |
 | **V** | Wechsel 1st/3rd Person |
 | **X** | Wechsel Schußmodus Automatik/Halbautomatik |
-| **Z** | Wechseln von Global Chat (blaue Schriftfarbe) zu Local Chat (weisse Schriftfarbe) und umgekeht |
+| **Z** | Wechseln von Global Chat (blaue Schriftfarbe) zu Local Chat (weisse Schriftfarbe) und umgekehrt |
 | **Ü** | Chat Schriftgröße verkleinern |
 | **+** | Chat Schriftgröße vergrößern |
 | **+ NUMBLOCK** | Auto Run ein/aus |
