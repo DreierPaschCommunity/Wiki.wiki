@@ -31,17 +31,17 @@ Von wem, für wen oder warum genau die Hilfslieferungen abgeworfen werden ist zw
 
 # Infos zu Careboxes, Crashsites & Bonfires <img src="https://i.imgur.com/11rhfj6.png" width="300" align="right" style="vertical-align:middle;margin:100px 50px">
 
-**Careboxes**
+**Careboxes**<br />
 Ähnlich wie bei den Helikopter Crashsites im PVP Gebiet, kann man **bei Ortschaften, Miltärbereichen und Straßensperren auf der gesamten Karte** Carepackages finden.
 
 * **15 Carepackages bei 220 möglichen Spawnpunkten** im PVP und PVE Gebiet
 * Careboxes **wechseln jede Stunde** 
 * Carepackages beinhalten **Nahrung, Munition, Medizin oder kleinere Speichermedien** 
 
-**Crashsites**
+**Crashsites**<br />
 Seit Anbeginn von DayZ bekannte **Helikopterabstürze**, welche bei uns nur im PVP Bereich zu finden sind und ausgewähltes besseres Loot und Speichermedien enthält. **Toxic-Zone-Ausrüstung ist nur hier** zu bekommen!
 
-**Bonfires**
+**Bonfires**<br />
 Ein großer **brennender Holzhaufen**, der an verschiedenen Punkten auf der gesamten Karte zu finden ist und **themenentsprechenden Loot** enthält... schaut einfach mal vorbei!
 
 
