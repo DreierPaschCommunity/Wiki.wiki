@@ -3,7 +3,7 @@
 <table border="0"><tr><td><b>Inhalt</b><br />
 <a href="#infos-zu-airdrops">Infos zu Airdrops</a><br />
 &nbsp;&nbsp;&nbsp;<a href="#briefing">Briefing</a><br />
-<a href="#infos-zu-careboxes-">Infos zu Careboxes</a><br />
+<a href="#infos-zu-careboxes-">Infos zu Careboxes, Crashsites und Bonfires</a><br />
 <a href="#mods">Mods</a></td></tr></table>
 
 
@@ -29,13 +29,21 @@ Von wem, für wen oder warum genau die Hilfslieferungen abgeworfen werden ist zw
 
 
 
-# Infos zu Careboxes <img src="https://i.imgur.com/11rhfj6.png" width="300" align="right" style="vertical-align:middle;margin:100px 50px">
+# Infos zu Careboxes, Crashsites und Bonfires <img src="https://i.imgur.com/11rhfj6.png" width="300" align="right" style="vertical-align:middle;margin:100px 50px">
 
+**Careboxes**
 Ähnlich wie bei den Helikopter Crashsites im PVP Gebiet, kann man **bei Ortschaften, Miltärbereichen und Straßensperren auf der gesamten Karte** Carepackages finden.
 
 * **15 Carepackages bei 220 möglichen Spawnpunkten** im PVP und PVE Gebiet
 * Careboxes **wechseln jede Stunde** 
-* Carepackages beinhalten **Basegestaltungs- bzw. Erweiterungselemente** sowie **Waffen**, die nicht in Toxic-Zone und Airdrops gefunden werden können 
+* Carepackages beinhalten **Nahrung, Munition, Medizin oder kleinere Speichermedien** 
+
+**Crashsites**
+Seit Anbeginn von DayZ bekannte **Helikopterabstürze**, welche bei uns nur im PVP Bereich zu finden sind und ausgewähltes besseres Loot und Speichermedien enthält. **Toxic-Zone-Ausrüstung ist nur hier** zu bekommen!
+
+**Bonfires**
+Ein großer **brennender Holzhaufen**, der an verschiedenen Punkten auf der gesamten Karte zu finden ist und **themenentsprechenden Loot** enthält... schaut einfach mal vorbei!
+
 
 
 Viel Glück- und: Waidmann's heil!
@@ -48,4 +56,4 @@ Viel Glück- und: Waidmann's heil!
 
 #### Mods
 * **Airdrop-Upgraded** by DiGiaComTech - https://steamcommunity.com/sharedfiles/filedetails/?id=1870524790
-* **DPC_ServerpackV4** by Forrester - https://steamcommunity.com/sharedfiles/filedetails/?id=2020982132
+* **DPC_ServerpackV5** by Forrester - https://steamcommunity.com/sharedfiles/filedetails/?id=2501505975
