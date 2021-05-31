@@ -40,8 +40,8 @@ Da **Schlüssel NICHT von Admins/Supportern erstellt oder ersetzt** werden könn
 
 * beim Eintausch der Marken für ein Autos möglichst **keinen Gegenstand in der Hand** halten, sonst kann es passieren, dass trotz Kauf kein Schlüssel im Inventar erscheint
 * wenigstens **2 Slots frei** haben, optimalerweise im Hoseninventar
-* es wird empfohlen, auch gleich einen **Ersatzschlüssel** zu einzutauschen
-  * dazu den Originalschlüssel in die Hand nehmen und im Tradermenü einen '**Duplicated Key**' kaufen.
+* **Ersatzschlüssel**!
+  * dazu den Originalschlüssel in die Hand nehmen und im Tradermenü '**Duplicated Key**' auswählen.
 
 ## Auto fahren
 
@@ -151,9 +151,4 @@ Infos folgen
 
 #### Mods
 * **DPC_ServerpackV5** by Forrester - https://steamcommunity.com/sharedfiles/filedetails/?id=2501505975
-
-
-
-
-
 
