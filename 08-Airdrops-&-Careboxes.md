@@ -3,7 +3,7 @@
 <table border="0"><tr><td><b>Inhalt</b><br />
 <a href="#infos-zu-airdrops">Infos zu Airdrops</a><br />
 &nbsp;&nbsp;&nbsp;<a href="#briefing">Briefing</a><br />
-<a href="#infos-zu-careboxes-">Infos zu Careboxes, Crashsites und Bonfires</a><br />
+<a href="#infos-zu-careboxes-crashsites--bonfires-">Infos zu Careboxes, Crashsites & Bonfires</a><br />
 <a href="#mods">Mods</a></td></tr></table>
 
 
@@ -29,7 +29,7 @@ Von wem, für wen oder warum genau die Hilfslieferungen abgeworfen werden ist zw
 
 
 
-# Infos zu Careboxes, Crashsites und Bonfires <img src="https://i.imgur.com/11rhfj6.png" width="300" align="right" style="vertical-align:middle;margin:100px 50px">
+# Infos zu Careboxes, Crashsites & Bonfires <img src="https://i.imgur.com/11rhfj6.png" width="300" align="right" style="vertical-align:middle;margin:100px 50px">
 
 **Careboxes**
 Ähnlich wie bei den Helikopter Crashsites im PVP Gebiet, kann man **bei Ortschaften, Miltärbereichen und Straßensperren auf der gesamten Karte** Carepackages finden.
