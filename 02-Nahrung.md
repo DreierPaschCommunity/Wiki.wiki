@@ -96,7 +96,7 @@ Aber beachte, dass das Salz abhängig von der Menge an hinzugefügter Nahrung im
 * Einzig **saubere Wasserquellen** in Chernarus sind Brunnen
   * nur mit sauberen Händen trinken (besser mittels Flasche oder Handschuhen)
   * ggfs. vor dem Trinken die Hände am Brunnen waschen
-* Würstchen können aus Fleisch und Innereien zubereitet werden
+* Nahrhafte **Würstchen** können aus Fleisch und Innereien zubereitet werden
 
 ***
 
@@ -104,7 +104,6 @@ Aber beachte, dass das Salz abhängig von der Menge an hinzugefügter Nahrung im
 * **PerishableFood** by Lucian - https://steamcommunity.com/sharedfiles/filedetails/?id=2001339014
 * **Zeroy-FishingZ** by ZeRoY - https://steamcommunity.com/sharedfiles/filedetails/?id=1850623448
 * **DPC_ServerpackV5** by Forrester - https://steamcommunity.com/sharedfiles/filedetails/?id=2501505975
-
 
 
 
