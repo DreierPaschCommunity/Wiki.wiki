@@ -11,8 +11,9 @@
 &nbsp;&nbsp;&nbsp;<a href="#golf-ii-">Golf II</a><br />
 &nbsp;&nbsp;&nbsp;<a href="#sedan-">Sedan</a><br />
 &nbsp;&nbsp;&nbsp;<a href="#buhanka-">Buhanka</a><br />
-&nbsp;&nbsp;&nbsp;<a href="#bmw-525i-e34-">BMW 525i E34 '90</a><br />
 &nbsp;&nbsp;&nbsp;<a href="#v3s-">V3S</a><br />
+&nbsp;&nbsp;&nbsp;<a href="#uaz-3303-">UAZ 3303</a><br />
+&nbsp;&nbsp;&nbsp;<a href="#gettys-partybus-">Gettys Partybus</a><br />
 <a href="#mods">Mods</a></td></tr></table>
 
 
@@ -20,27 +21,27 @@
 
 Sie sind bequem, geräumig, und alles geht schneller mit ihnen. 
 
-Fahrzeuge sind vor allem aus balancetechnischen Gründen **beim Cartrader erhältlich** und können nicht gefunden bzw. aus einzelnen Fahrzeugteilen zusammengebaut werden. Sie benötigen zum Betrieb eine **Autobatterie, Motoröl, Kühlerwasser und Benzin**. Letzteres kann üblicherweise in **Kanistern** gefunden oder gekauft werden. Zum Betanken einfach einen mit Kraftstoff gefüllten Kanister in die Hand nehmen und beim Tankdeckel des Fahrzeugs die entsprechende Option wählen. Ist ein Kanister leer, kann er bei **Tankstellen-Zapfsäulen wiederaufgefüllt** werden.
+Fahrzeuge sind vor allem aus balancetechnischen Gründen für eine bestimmte Menge an Carmarken **beim Cartrader erhältlich** und können nicht gefunden bzw. aus einzelnen Fahrzeugteilen zusammengebaut werden. Sie benötigen zum Betrieb eine **Autobatterie, Motoröl, Kühlerwasser und Benzin**. Letzteres kann üblicherweise in **Kanistern** gefunden werden. Zum Betanken einfach einen mit Kraftstoff gefüllten Kanister in die Hand nehmen und beim Tankdeckel des Fahrzeugs die entsprechende Option wählen. Ist ein Kanister leer, kann er bei **Tankstellen-Zapfsäulen wiederaufgefüllt** werden.
 
 
 ## Fahrzeugregelung
 
 * **pro Spieler ist ausnahmslos nur ein Fahrzeug** zulässig (kein Multi-Accounting!)
 * **bei Gruppen** über 3 Spielern sind **maximal 3 Fahrzeuge** erlaubt
-* **kein längeres Abstellen von Fahrzeugen in den Trader-Savezones** (länger als 2 Tage)
+* **kein längeres Abstellen von Fahrzeugen in Savezones** (länger als 2 Tage)
   * Fahrzeuge, die **dauerhaft (4 Tage) unbewegt wild auf der Karte stehen oder bei einem Trader** geparkt sind, werden **abgeschleppt** und können nur mit dem passenden Schlüssel und **gegen Gebühr wieder ausgelöst** werden.
   * Werden Fahrzeuge nicht ausgelöst, kommt es nach einer angemessenen Wartezeit samt Inhalt zur **Versteigerung oder Verschrottung**. 
 * Fahrzeuge zählen nicht als Speichermedium! Beachtet bitte zusätzlich die fahrzeugrelevanten [Purge Day Regeln](https://github.com/DreierPaschCommunity/Wiki/wiki/06-Events#purge-day)!
 
 
-## Fahrzeugkauf
+## Fahrzeugerwerb
 
 Da **Schlüssel NICHT von Admins/Supportern erstellt oder ersetzt** werden können, folgende Empfehlungen:
 
-* beim Kauf eines Autos möglichst **keinen Gegenstand in der Hand** halten, sonst kann es passieren, dass trotz Kauf kein Schlüssel im Inventar erscheint
+* beim Eintausch der Marken für ein Autos möglichst **keinen Gegenstand in der Hand** halten, sonst kann es passieren, dass trotz Kauf kein Schlüssel im Inventar erscheint
 * wenigstens **2 Slots frei** haben, optimalerweise im Hoseninventar
-* es wird beim Kauf eines Fahrzeuges empfohlen, auch gleich einen **Ersatzschlüssel** zu erwerben
-  * zum Kauf eines Ersatzschlüssels den Originalschlüssel in die Hand nehmen und im Tradermenü einen '**Duplicated Key**' kaufen.
+* es wird empfohlen, auch gleich einen **Ersatzschlüssel** zu einzutauschen
+  * dazu den Originalschlüssel in die Hand nehmen und im Tradermenü einen '**Duplicated Key**' kaufen.
 
 ## Auto fahren
 
@@ -109,18 +110,6 @@ Fahrzeug mit dem größten Fassungsvermögen.
 * Verfügbare Lackierungen: CamoBlue, **CamoGreen**
 * Zusatzinfo: leichte Verbesserung der Haltbarkeit der Zündkerze
 
-### BMW 525i E34 <img src="https://i.imgur.com/OeO3AfL.png" width="250" align="right" style="vertical-align:middle;margin:100px 50px">
-
-Ebenfalls deutsche Wertarbeit aus der Zeit *davor*. Seit 1990 luxuriöses Statussymbol, spiegelt sich das entsprechend im Kaufpreis wider.
-
-* Vorteile: Geschwindigkeit
-* Nachteile: Preis
-* Sitzplätze: 4
-* Inventarslots: 400
-* Geschwindigkeit: sehr schnell
-* Verfügbare Lackierungen: Schwarz, **Kitty**, Blau, Weiss
-* Zusatzinfo: leichte Verbesserung der Haltbarkeit der Frontscheibe 
-
 ### V3S <img src="https://i.imgur.com/ICTipQN.png" width="250" align="right" style="vertical-align:middle;margin:100px 50px">
 
 DAS Arbeitstier mit kraftvollem Getriebe und sehr guter Geländefähigkeit.
@@ -133,13 +122,36 @@ DAS Arbeitstier mit kraftvollem Getriebe und sehr guter Geländefähigkeit.
 * Verfügbare Lackierungen: Camo, **Desert**, Blau, Grau
 * Zusatzinfo: zusätzlich anbringbar sind 2 Holzkisten zu je 50 Slots + 40 Metallplatten + 100 Bretter + 50 Baumstämme
 
+### UAZ 3303 <img src="https://i.imgur.com/OeO3AfL.png" width="250" align="right" style="vertical-align:middle;margin:100px 50px">
 
+Dank seines Allradantriebs kämpft sich der Van mit Pritsche durch jedes Gelände, ideal für Einsätze abseits befestigter Straßen. 
+
+* Vorteile: -
+* Nachteile: -
+* Sitzplätze: -
+* Inventarslots: -
+* Geschwindigkeit: -
+* Verfügbare Lackierungen: -
+* Zusatzinfo: -
+
+### Gettys Partybus <img src="https://i.imgur.com/OeO3AfL.png" width="250" align="right" style="vertical-align:middle;margin:100px 50px">
+
+Infos folgen
+
+* Vorteile: -
+* Nachteile: -
+* Sitzplätze: -
+* Inventarslots: -
+* Geschwindigkeit: -
+* Verfügbare Lackierungen: -
+* Zusatzinfo: -
 
 
 ***
 
 #### Mods
-* **DPC_ServerpackV4** by Forrester - https://steamcommunity.com/sharedfiles/filedetails/?id=2020982132
+* **DPC_ServerpackV5** by Forrester - https://steamcommunity.com/sharedfiles/filedetails/?id=2501505975
+
 
 
 
