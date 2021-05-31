@@ -17,7 +17,7 @@ Wer möchte, kann auf der gesamten Karte im Rahmen der Möglichkeiten RolePlay (
 
 # RP-Rollen
 
-Es gibt auf DreierPasch vorgefertigte RP-Rollen, die Spieler **auf Wunsch übernehmen** können. Nachfolgend die einzelnen Rollen im Überblick - diese werden laufend erweitert. Bei Interesse an der Übernahme einer Rolle setzt Ihr Euch am Besten über Teamspeak mit aktuellen Vertretern Eurer Wunschrolle ins Einvernehmen bzw. mit dem Admin.
+Es gibt auf DreierPasch vorgefertigte RP-Rollen, die Spieler **auf Wunsch übernehmen** können. Nachfolgend die einzelnen Rollen im Überblick - diese werden laufend erweitert. Bei Interesse an der Übernahme einer dieser Rollen (oder einer neuen) setzt Ihr Euch am Besten über Teamspeak mit aktuellen Vertretern Eurer Wunschrolle ins Einvernehmen bzw. mit dem Admin.
 
 ## Serverpolizei
 
@@ -29,7 +29,7 @@ Es gibt auf DreierPasch vorgefertigte RP-Rollen, die Spieler **auf Wunsch übern
 
 ## Sanitäter
 
-* Für eine schnelle und **kompetente medizinischen (Erst-)Versorgung** sind unsere Sanitäter zur Stelle. Dabei werden nicht selten lebensrettende Maßnahmen in ganz Chernarus lege artis durchgeführt, also sowohl im PVE- wie auch PVP-Gebiet. Ihr könnt die medizinische Hilfe der Sanitäter in Anspruch nehmen oder aber **auch Medikamente** beim Sanitäter selbst erwerben. Solltet Ihr dringend medizinische Hilfe benötigen, fragt einfach im Ingame-Chat oder auf Teamspeak nach einem Sanitäter.
+* Für eine schnelle und **kompetente medizinischen (Erst-)Versorgung** sind unsere Sanitäter zur Stelle. Dabei werden nicht selten lebensrettende Maßnahmen in ganz Chernarus lege artis durchgeführt, also sowohl im PVE- wie auch PVP-Gebiet. Ihr könnt die medizinische Hilfe der Sanitäter in Anspruch nehmen oder aber **auch Medikamente** bei Sanitätern erwerben. Solltet Ihr dringend medizinische Hilfe benötigen, fragt einfach im Ingame-Chat oder auf Teamspeak nach einem Sanitäter.
 
 ## Grill-Oase
 
@@ -43,8 +43,16 @@ Es gibt auf DreierPasch vorgefertigte RP-Rollen, die Spieler **auf Wunsch übern
 
 * Ein neues, schon jetzt gerüchteumranktes, Etablissement **eröffnet in Kürze** seine Pforten ausgerechnet im Hafen von Berezino: der Fight Club Pub! Was Euch dabei genau erwartet, erfahrt Ihr spätestens bei seiner - hoffentlich reibungslosen - Eröffnung!
 
+## Alcatraz
+
+* Infos folgen
+
+## Motortechnik
+
+* Infos folgen
+
 ***
 
 #### Mods
-* **DPC_ServerpackV4** by Forrester - https://steamcommunity.com/sharedfiles/filedetails/?id=2020982132
+* **DPC_ServerpackV5** by Forrester - https://steamcommunity.com/sharedfiles/filedetails/?id=2501505975
 
