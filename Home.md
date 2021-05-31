@@ -1,6 +1,6 @@
 ![](https://i.imgur.com/vJSXq84.png)
 
-# DreierPasch Community Chernarus Server PVE/PVP/RP
+# [EU] DREIERPASCH CHERNARUS |PVE/PVP/RP|CUSTOM CONCEPT|NO TRADER
 
 **Play your game as you want**:<br />
 Unser Serverkonzept erlaubt Euch **alle Aspekte von DayZ** zu spielen und zu erleben.
