@@ -17,10 +17,9 @@
 * in Militärbereichen, Feriencamps, Feuerwachen, Polizeistationen, Krankenhäusern oder Loot-Hotspots
 * ebenfalls nicht gestattet ist das Anlegen von Feldern und Plantagen im Umkreis von 500m um die Trader
 
-Die Bauverbotszonen sind auf der Karte "[Serverzonen](https://i.imgur.com/wQS2zrg.jpg)" eingezeichnet.
+Die Bauverbotszonen sind auf der Karte "[Serverzonen](https://i.imgur.com/wQS2zrg.jpg)" eingezeichnet und automatisiert. Das bedeutet, dass alle Military-Gebiete und Feriendörfer mit einer Art Savezone versehen sind, in der keine platzierbaren Items gebaut werden können. Beim Platzieren von Zelten o.ä. in einer solchen Zone erscheint eine entsprechende Hinweisnachricht.
 
 ### Beachtet bitte
-* Bases (und sei es auch nur ein Zelt) müssen **beim Admin angemeldet** werden
 * **überdimensionale Basen** schaden der Performance des Servers
 * **Zäune** dürfen maximal **2 Elemente hoch** sein und doppelte Zäune um Basen sind verboten
 * Gebäude aus "Simple Base" Elementen dürfen **maximal 2** ("bewohnbare") **Etagen hoch** sein
@@ -132,7 +131,9 @@ Gate Frame                        | -      | 12        | -        | 20      | -
 
 # Flag Pole
 
-Der Flag Pole (Flaggenmast) ist ein **neues Bauobjekt aus DayZ Vanilla**, dem Standalone Grundspiel. Der Mast **verhindert** bei voller Ausbaustufe durch volles Hissen der Flagge das **Despawnen anderer Elemente in einem Umkreis von 60 Metern**. Die Flaggenposition sinkt dabei langsam über die Zeit, kann jedoch jederzeit vom Spieler geändert werden, also weiter gehisst bzw. heruntergelassen werden. Befindet sich die Flagge in der niedrigsten Position erlischt der Despawn-Schutz (und muss neu gehisst werden). 
+Der Flag Pole (Flaggenmast) ist ein **Bauobjekt aus DayZ Vanilla**, dem Standalone Grundspiel. Der Mast **verhindert** bei voller Ausbaustufe durch volles Hissen der Flagge das **Despawnen anderer Elemente in einem Umkreis von 30 Metern**. Die Flaggenposition sinkt dabei langsam über die Zeit, kann jedoch jederzeit vom Spieler geändert werden, also weiter gehisst bzw. heruntergelassen werden. Befindet sich die Flagge in der niedrigsten Position erlischt der Despawn-Schutz (und muss neu gehisst werden). 
+
+Der Fahnenmast bietet **zusätzlich die Möglichkeit ein Territorium im Umkreis von 30 Metern für sich und bestimmte Mitbewohner zu beanspruchen**. **Ohne Territorium despawnen alle Persistanceobjekte** wie Zelte und andere Speichermedien **nach 7 Tagen ohne Interaktion**. Ein entsprechender Warnhinweis erscheint beim Platzieren eines Speichermediums oder Basebauobjektes. Mit dem Erstellen eines Territoriums kann diese Lifetime theoretisch unendlich verlängert werden - solange die Flagge vollständig gehisst ist.
 
 Der Flaggenmast wird in mehreren Schritten gebaut und besteht aus folgenden Komponenten:
 
@@ -163,7 +164,8 @@ Kein Problem: es ist bei Wunsch auch möglich, **Flaggen individuell zu gestalte
 * **BuildAnywhere_v3** by [G.P.]NOlZZ(MC2) - https://steamcommunity.com/sharedfiles/filedetails/?id=1854626456
 * **MunghardsItempack** by Munghard - https://steamcommunity.com/sharedfiles/filedetails/?id=1734713776
 * **MuchStuffPack** by Helkhiana - https://steamcommunity.com/sharedfiles/filedetails/?id=1991570984
-* **DPC_ServerpackV4** by Forrester - https://steamcommunity.com/sharedfiles/filedetails/?id=2020982132
+* **DPC_ServerpackV5** by Forrester - https://steamcommunity.com/sharedfiles/filedetails/?id=2501505975
+
 
 
 
