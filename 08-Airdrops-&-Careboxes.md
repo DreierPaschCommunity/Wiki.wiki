@@ -3,7 +3,7 @@
 <table border="0"><tr><td><b>Inhalt</b><br />
 <a href="#infos-zu-airdrops">Infos zu Airdrops</a><br />
 &nbsp;&nbsp;&nbsp;<a href="#briefing">Briefing</a><br />
-<a href="#infos-zu-careboxes-crashsites--bonfires-">Infos zu Careboxes, Crashsites & Bonfires</a><br />
+<a href="#infos-zu-crashsites-careboxes--bonfires-">Infos zu Crashsites, Careboxes & Bonfires</a><br />
 <a href="#mods">Mods</a></td></tr></table>
 
 
@@ -29,7 +29,10 @@ Von wem, für wen oder warum genau die Hilfslieferungen abgeworfen werden ist zw
 
 
 
-# Infos zu Careboxes, Crashsites & Bonfires <img src="https://i.imgur.com/11rhfj6.png" width="300" align="right" style="vertical-align:middle;margin:100px 50px">
+# Infos zu Crashsites, Careboxes & Bonfires <img src="https://i.imgur.com/11rhfj6.png" width="300" align="right" style="vertical-align:middle;margin:100px 50px">
+
+**Crashsites**<br />
+Seit Anbeginn von DayZ bekannte **Helikopterabstürze**, welche bei uns nur im PVP Bereich zu finden sind und ausgewähltes besseres Loot und Speichermedien enthält. **Toxic-Zone-Ausrüstung ist nur hier** zu bekommen!
 
 **Careboxes**<br />
 Ähnlich wie bei den Helikopter Crashsites im PVP Gebiet, kann man **bei Ortschaften, Miltärbereichen und Straßensperren auf der gesamten Karte** Carepackages finden.
@@ -37,9 +40,6 @@ Von wem, für wen oder warum genau die Hilfslieferungen abgeworfen werden ist zw
 * **15 Carepackages bei 220 möglichen Spawnpunkten** im PVP und PVE Gebiet
 * Careboxes **wechseln jede Stunde** 
 * Carepackages beinhalten **Nahrung, Munition, Medizin oder kleinere Speichermedien** 
-
-**Crashsites**<br />
-Seit Anbeginn von DayZ bekannte **Helikopterabstürze**, welche bei uns nur im PVP Bereich zu finden sind und ausgewähltes besseres Loot und Speichermedien enthält. **Toxic-Zone-Ausrüstung ist nur hier** zu bekommen!
 
 **Bonfires**<br />
 Ein großer **brennender Holzhaufen**, der an verschiedenen Punkten auf der gesamten Karte zu finden ist und **themenentsprechenden Loot** enthält... schaut einfach mal vorbei!
@@ -57,3 +57,7 @@ Viel Glück- und: Waidmann's heil!
 #### Mods
 * **Airdrop-Upgraded** by DiGiaComTech - https://steamcommunity.com/sharedfiles/filedetails/?id=1870524790
 * **DPC_ServerpackV5** by Forrester - https://steamcommunity.com/sharedfiles/filedetails/?id=2501505975
+
+
+
+
