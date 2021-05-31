@@ -89,19 +89,22 @@ Aber beachte, dass das Salz abhängig von der Menge an hinzugefügter Nahrung im
 **Essen, Trinken & Kochen**
 * **Verwundete Tiere** können **verbluten**
 * **Rohes Fleisch** kann im Notfall folgenlos verzehrt werden, wenn zuvor eine **Vitamin**pille genommen wurde
+* **Menschenfleisch** essen und füttern ist nicht möglich
 * **Feuer kann** mithilfe einer gefüllten Wasserflasche **gelöscht** werden, ein Lagerfeuer kann jedoch danach nicht mehr neu entfacht werden
 * Geht ein Lagerfeuer von alleine aus, kann auf dessen **Glut** noch kurze Zeit **weitergekocht/-gebraten** werden
 * Alkohol oder Desinfektionsmittel kann Wasser in gefundenen Flaschen von Cholerabakterien befreien
 * Einzig **saubere Wasserquellen** in Chernarus sind Brunnen
   * nur mit sauberen Händen trinken (besser mittels Flasche oder Handschuhen)
   * ggfs. vor dem Trinken die Hände am Brunnen waschen
-
+* Würstchen können aus Fleisch und Innereien zubereitet werden
 
 ***
 
 #### Mods
 * **PerishableFood** by Lucian - https://steamcommunity.com/sharedfiles/filedetails/?id=2001339014
 * **Zeroy-FishingZ** by ZeRoY - https://steamcommunity.com/sharedfiles/filedetails/?id=1850623448
+* **DPC_ServerpackV5** by Forrester - https://steamcommunity.com/sharedfiles/filedetails/?id=2501505975
+
 
 
 
