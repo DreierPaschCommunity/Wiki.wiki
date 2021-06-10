@@ -125,13 +125,13 @@ DAS Arbeitstier mit kraftvollem Getriebe und sehr guter Geländefähigkeit.
 
 Dank seines Allradantriebs kämpft sich der Van mit Pritsche durch jedes Gelände, ideal für Einsätze abseits befestigter Straßen. 
 
-* Vorteile: -
+* Vorteile: Allradantrieb
 * Nachteile: -
-* Sitzplätze: -
-* Inventarslots: -
-* Geschwindigkeit: -
-* Verfügbare Lackierungen: -
-* Zusatzinfo: -
+* Sitzplätze: 2
+* Inventarslots: 400
+* Geschwindigkeit: schnell
+* Verfügbare Lackierungen: **grün**
+* Zusatzinfo: zusätzlich anbringbar sind 4 Fässer und 4 Holzkisten zu je 50 Slots
 
 
 
