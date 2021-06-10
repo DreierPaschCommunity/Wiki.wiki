@@ -13,7 +13,6 @@
 &nbsp;&nbsp;&nbsp;<a href="#buhanka-">Buhanka</a><br />
 &nbsp;&nbsp;&nbsp;<a href="#v3s-">V3S</a><br />
 &nbsp;&nbsp;&nbsp;<a href="#uaz-3303-">UAZ 3303</a><br />
-&nbsp;&nbsp;&nbsp;<a href="#gettys-partybus-">Gettys Partybus</a><br />
 <a href="#mods">Mods</a></td></tr></table>
 
 
@@ -122,7 +121,7 @@ DAS Arbeitstier mit kraftvollem Getriebe und sehr guter Geländefähigkeit.
 * Verfügbare Lackierungen: Camo, **Desert**, Blau, Grau
 * Zusatzinfo: zusätzlich anbringbar sind 2 Holzkisten zu je 50 Slots + 40 Metallplatten + 100 Bretter + 50 Baumstämme
 
-### UAZ 3303 <img src="https://i.imgur.com/OeO3AfL.png" width="250" align="right" style="vertical-align:middle;margin:100px 50px">
+### UAZ 3303 <img src="https://i.imgur.com/j0JWYBV.png" width="250" align="right" style="vertical-align:middle;margin:100px 50px">
 
 Dank seines Allradantriebs kämpft sich der Van mit Pritsche durch jedes Gelände, ideal für Einsätze abseits befestigter Straßen. 
 
@@ -134,17 +133,6 @@ Dank seines Allradantriebs kämpft sich der Van mit Pritsche durch jedes Geländ
 * Verfügbare Lackierungen: -
 * Zusatzinfo: -
 
-### Gettys Partybus <img src="https://i.imgur.com/OeO3AfL.png" width="250" align="right" style="vertical-align:middle;margin:100px 50px">
-
-Infos folgen
-
-* Vorteile: -
-* Nachteile: -
-* Sitzplätze: -
-* Inventarslots: -
-* Geschwindigkeit: -
-* Verfügbare Lackierungen: -
-* Zusatzinfo: -
 
 
 ***
