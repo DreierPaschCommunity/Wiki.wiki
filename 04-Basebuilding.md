@@ -113,9 +113,9 @@ Gate Frame                        | -      | 12        | -        | 20      | -
 ## Weitere Rezepte
 
 * Improvised Shelter Kit: 4 Kurze Stöcke + 1 Seil
-* Fabric Shelter: 4 Lange Stöcke + 1 Fabric (Plane)
-* Stick Shelter: 4 Lange Stöcke + 50 Kurze Stöcke
-* Leather Shelter: 4 Lange Stöcke + 1 Tanned Leather (Gegerbtes Leder)
+  * Fabric Shelter: 4 Lange Stöcke + 1 Fabric (Plane)
+  * Stick Shelter: 4 Lange Stöcke + 50 Kurze Stöcke
+  * Leather Shelter: 4 Lange Stöcke + 1 Tanned Leather (Gegerbtes Leder)
 * Tanned Leather: 1 Tierpelz + 1 Gartenkalk
 * Gunwall wood&metal: 10 Bretter + 5 Metallplatten
 * Makeshift Tent 1&2: 2 Kurze Stöcke + 1 Langer Stock (Lifetime Improvisiertes Zelt: 2 Tage)
